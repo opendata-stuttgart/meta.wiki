@@ -7,8 +7,8 @@ vorherige Seite: [Zusammenbau der Komponenten (Montage-Einzelteile)](/opendata-s
 
 ### Per WifiConfig
   
-[PC/Notebook (Windows)](#auf-pc-/-notebook-(windows))  
-[Handy (Android)](#mit-dem-handy-(android))  
+[PC/Notebook (Windows)](#auf-pc-/-notebook-windows)  
+[Handy (Android)](#mit-dem-handy-android)  
   
 Wenn der Feinstaub-Sensor keine Verbindung zum vorkonfigurierten WLAN aufbauen kann, wird der Sensor selbst zum Hotspot. Der Name dieses Hotspots ist "Feinstaubsensor-_chipid_". Die Chip-ID sollte man bei dieser Gelegenheit gleich notieren, da diese für den Eintrag in der Sensor-Datenbank benötigt wird. Mit diesem Hotspot kann sich jedes WLAN-fähige Gerät (Tablet, Handy,...) verbinden.
 
