@@ -7,7 +7,7 @@ vorherige Seite: [Zusammenbau der Komponenten (Montage-Einzelteile)](/opendata-s
 
 ### Per WifiConfig
   
-[PC/Notebook (Windows)](#auf-pc-/-notebook-windows)  
+[PC/Notebook (Windows)](#auf-pc--notebook-windows)  
 [Handy (Android)](#mit-dem-handy-android)  
   
 Wenn der Feinstaub-Sensor keine Verbindung zum vorkonfigurierten WLAN aufbauen kann, wird der Sensor selbst zum Hotspot. Der Name dieses Hotspots ist "Feinstaubsensor-_chipid_". Die Chip-ID sollte man bei dieser Gelegenheit gleich notieren, da diese für den Eintrag in der Sensor-Datenbank benötigt wird. Mit diesem Hotspot kann sich jedes WLAN-fähige Gerät (Tablet, Handy,...) verbinden.
@@ -15,12 +15,20 @@ Wenn der Feinstaub-Sensor keine Verbindung zum vorkonfigurierten WLAN aufbauen k
 #### Auf PC / Notebook (Windows)
 Für die Konfiguration sollte sich der Sensor am Besten in der Nähe des Routers befinden, damit das WLAN sicher erkannt wird. Nach der Konfiguration sollte der Sensor dann noch ca. eine halbe Stunde an diesem Ort aktiv bleiben, um sich mit evtl. vorhandenen Updates versorgen zu können.  
   
-Bitte auf PCs/Notebooks für die Konfiguration folgende Schritte durchführen:
+Bitte auf PCs/Notebooks mit Windows für die Konfiguration folgende Schritte durchführen:
 * Browser öffnen (dieser blockiert wohl manchmal, wenn keine Internet-Verbindung funktioniert)
 * danach den Sensor durch kurzes Herausziehen und Wiedereinstecken des Netzteils neu starten
 * ca. 1 Minute warten (manchmal braucht der Sensor etwas länger zum Starten)
 * PC/Notebook mit dem Hotspot "Feinstaubsensor-XXXXXX" verbinden, kurz warten bis die Verbindung hergestellt ist
-* Dann im Browser http://192.168.4.1/ öffnen und den Sensor konfigurieren
+* Dann im Browser http://192.168.4.1/ öffnen und den Sensor konfigurieren, Konfiguration speichern
+  
+#### Auf PC / Notebook (MacOS)
+Wie bei Windows sollte sich der Sensor in der Nähe des Routers befinden, damit das WLAN sicher erkannt wird.
+Folgende Schritte durchführen:
+* Sensor durch kurzes Herausziehen und Wiedereinstecken des Netzteils neu starten
+* ca. 1 Minute warten (manchmal braucht der Sensor etwas länger zum Starten)
+* PC/Notebook mit dem Hotspot "Feinstaubsensor-XXXXXX" verbinden, kurz warten bis die Verbindung hergestellt ist
+* Nach dem Herstellen der Verbindung sollte sich automatisch ein Fenster mit der Konfigurations-Seite des Sensors öffnen. Dort den Sensor konfigurieren und die Konfiguration speichern.
   
 #### Mit dem Handy (Android)
 Unter Android sieht dies z.B. so aus:  
