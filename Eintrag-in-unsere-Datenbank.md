@@ -9,5 +9,5 @@ Für den Eintrag eines Sensors in die Datenbank benötigen wir ein paar Informat
 * GPS-Position des Sensors: bevorzugt als Adresse, falls nicht gewünscht als reine GPS Daten, 
 * Beschreibung, wo der Sensor angebracht ist: Vorder- oder Rückseite des Hauses, Stockwerk, Balkon ja/nein (zur Abschätzung wie exponiert der Sensor ist)
 
-Senden Sie uns diese Daten via EMail z.B. an rz@madavi.de.
+Senden Sie uns diese Daten via EMail z.B. an rajko@codefor.de.
 Wenn der Sensor in der Datenbank eingetragen ist, erhalten Sie die entsprechenden IDs der einzelnen Messwerte, mit denen Sie dann z.B. auf unserer Karte Ihren Sensor finden können.
