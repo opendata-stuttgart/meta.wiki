@@ -10,4 +10,8 @@ Für den Eintrag eines Sensors in die Datenbank benötigen wir ein paar Informat
 * Beschreibung, wo der Sensor angebracht ist: Vorder- oder Rückseite des Hauses, Stockwerk, Balkon ja/nein (zur Abschätzung wie exponiert der Sensor ist)
 
 Senden Sie uns diese Daten via EMail z.B. an rajko@codefor.de.
-Wenn der Sensor in der Datenbank eingetragen ist, erhalten Sie die entsprechenden IDs der einzelnen Messwerte, mit denen Sie dann z.B. auf unserer Karte Ihren Sensor finden können.
+Wenn der Sensor in der Datenbank eingetragen ist, erhalten Sie die entsprechenden IDs der einzelnen Messwerte, mit denen Sie dann z.B. auf unserer Karte Ihren Sensor finden können.  
+  
+Für die PGP-verschlüsselte Übertragung an rajko@codefor.de:
+PGP-Key ID: B1B3 DC43  
+Fingerprint: E2A8 CB72 6317 9CD6 BEC9 152A 1107 6ACC B1B3 DC43  
