@@ -7,5 +7,5 @@ Karte mit den SDS011-Sensoren: (https://www.madavi.de/sensor/feinstaub-map-sds/)
 Karte mit Temperatur/Luftfeuchte: (https://www.madavi.de/sensor/feinstaub-map-dht/)  
 
 diverse grafische Auswertungen je Sensor: (https://www.madavi.de/sensor/graph.php)  
-Darstellung der WLAN-Qualität am Sensorstandort: (https://www.madavi.de/sensor/signal.php)  
-Liste der Sensoren mit Angabe der aktuell installierten Firmware-Version: (https://www.madavi.de/sensor/versions.php)  
+WLAN-Qualität am Sensorstandort: (https://www.madavi.de/sensor/signal.php)  
+Installierte Firmware-Version je Sensor: (https://www.madavi.de/sensor/versions.php)  
