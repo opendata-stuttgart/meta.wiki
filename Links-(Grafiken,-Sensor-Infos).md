@@ -11,7 +11,7 @@ Karte mit Temperatur/Luftfeuchte: (https://www.madavi.de/sensor/feinstaub-map-dh
 
 ###Grafische Auswertungen  
 diverse grafische Auswertungen je Sensor: (https://www.madavi.de/sensor/graph.php)  
-grafische Auswertung über alle Sensorwerte: (http://10ter-mai.de/feinstaub/chart/)
+grafische Auswertung über alle Sensorwerte: (http://fritzmielert.de/feinstaub/chart/)
 
 ###Tools:  
 WLAN-Signal-Qualität am Sensorstandort: (https://www.madavi.de/sensor/signal.php)  
