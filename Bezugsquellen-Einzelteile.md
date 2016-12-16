@@ -1,4 +1,4 @@
-vorherige Seite: [Home](/opendata-stuttgart/meta/wiki) - nächste Seite: [Firmware einspielen](/opendata-stuttgart/meta/wiki/Firmware-einspielen)
+vorherige Seite: [Home](/opendata-stuttgart/meta/wiki) - nächste Seite: [Firmware einspielen](Firmware-einspielen)
   
 Wenn Sie für einen der Sensoren auf BetterPlace.de gespendet haben, nehmen Sie mit uns Kontakt auf () oder besuchen Sie uns bei einem unserer Treffen im [shackspace](http://shackspace.de) jeden 2. Dienstag im Monat.  
 Für alle anderen empfehlen wir die unten angegebenen Links zur Bestellung der Teile über AliExpress.  
