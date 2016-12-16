@@ -37,7 +37,7 @@ Beispiel: http://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-
 USB Kabel z.B: flach 2m Micro-USB: http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+kabel+flach
 
 Steckernetzteil USB: 5V Spannungsversorgung für den kleinen Computer. Bitte nicht die günstigsten Modelle beschaffen, weil der Gleichrichter usw. Störungen auf die Schaltung gibt.
-Beispiel: http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb
+Beispiel: [http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb](http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb)
 
 Kabelbinder zur Befestigung der Platinen den Rohren und etwas Heißkleber oder Panzerband (Ducktape)
   
