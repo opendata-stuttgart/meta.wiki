@@ -87,6 +87,8 @@ II. Konfiguration löschen
 * Unter "Werkzeuge" "ESP8266 Sketch Data upload" auswählen, die Meldung, daß keine Daten gefunden wurden, mit Ja/Yes bestätigen
 * Die IDE sollte jetzt Daten auf den ESP8266 schreiben. Sollte eine Fehlermeldung erscheinen, den Vorgang wiederholen, evtl nochmals mit gedrücktem Flash-Button
 
+Ein script für Linux gibt es im Softwarerepository unter [utils/flash](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
+
 ### Ablaufschema der Konfiguration  
   
 ![Ablaufschema der Konfiguration](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/wificonfig_schema.png)
