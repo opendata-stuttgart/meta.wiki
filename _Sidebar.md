@@ -43,7 +43,7 @@
 
 * [[2017-01-24|]] Stadtbücherei
 * [[2017-01-10|]] Shackspace
-* [[2016-12-27|]] Stadtbücherei
+* [[2016-12-20|]] Stadtbücherei
 * [[2016-12-13|]] Shackspace
 * [[2016-11-22|]] Stadtbücherei
 * [[2016-11-08|]] Shackspace
