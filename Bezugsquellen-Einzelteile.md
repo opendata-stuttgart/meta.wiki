@@ -11,7 +11,7 @@ Für alle anderen empfehlen wir die unten angegebenen Links zur Bestellung der T
 
 **NodeMCU** (ESP8266, CPU/WLAN)  
 Preis ca. 2,60 Euro (Stand 06.04.2016):  
-[http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=nodemcu+v3&CatId=400103](http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=nodemcu+v3&CatId=400103)  
+[http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=nodemcu+v3+esp8266+ch340&CatId=400103](http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=nodemcu+v3+esp8266+ch340&CatId=400103)  
   
 **SDS011** (**bevorzugter** Feinstaubsensor zum PPD42NS, teurer)  
 Preis ca. 23 Euro (Stand 06.04.2016):  
