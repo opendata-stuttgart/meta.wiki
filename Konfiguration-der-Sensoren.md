@@ -22,6 +22,7 @@ Bitte auf PCs/Notebooks mit Windows für die Konfiguration folgende Schritte dur
 * ca. 1 Minute warten (manchmal braucht der Sensor etwas länger zum Starten)
 * PC/Notebook mit dem Hotspot "Feinstaubsensor-XXXXXX" verbinden, kurz warten bis die Verbindung hergestellt ist
 * Dann im Browser http://192.168.4.1/ öffnen und den Sensor konfigurieren, Konfiguration speichern
+* nach ca. 4-5 Minuten schaltet sich der Webserver des Sensors ab, bis dahin sollte die Konfiguration durchgeführt sein
   
 #### Auf PC / Notebook (MacOS)
 Wie bei Windows sollte sich der Sensor in der Nähe des Routers befinden, damit das WLAN sicher erkannt wird.
@@ -30,6 +31,7 @@ Folgende Schritte durchführen:
 * ca. 1 Minute warten (manchmal braucht der Sensor etwas länger zum Starten)
 * PC/Notebook mit dem Hotspot "Feinstaubsensor-XXXXXX" verbinden, kurz warten bis die Verbindung hergestellt ist
 * Nach dem Herstellen der Verbindung sollte sich automatisch ein Fenster mit der Konfigurations-Seite des Sensors öffnen. Dort den Sensor konfigurieren und die Konfiguration speichern.
+* nach ca. 4-5 Minuten schaltet sich der Webserver des Sensors ab, bis dahin sollte die Konfiguration durchgeführt sein
   
 #### Mit dem Handy (Android)
 Unter Android sieht dies z.B. so aus:  
