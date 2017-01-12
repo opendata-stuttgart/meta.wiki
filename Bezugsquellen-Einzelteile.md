@@ -32,6 +32,8 @@ USB Kabel z.B: flach 2m Micro-USB: http://de.aliexpress.com/wholesale?catId=0&in
 
 Steckernetzteil USB: 5V Spannungsversorgung für den kleinen Computer. Bitte nicht die günstigsten Modelle beschaffen, weil der Gleichrichter usw. Störungen auf die Schaltung gibt.
 Beispiel: [http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb](http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb)
-
+  
+2x HT Bogen 87° DN 75 ("Gehäuse") am Besten im nächstgelegenen Baumarkt, Preis ca. 1,50 - 2 Euro  
+  
 Kabelbinder zur Befestigung der Platinen den Rohren und etwas Heißkleber oder Panzerband (Ducktape)
   
