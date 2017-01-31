@@ -1,7 +1,18 @@
 vorherige Seite: [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile) - nächste Seite: [Zusammenbau der Komponenten (Schaltung)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
 
+## USB2serial Treiber installieren
+
+Unter dem gentutzen Betriebssystem muss der Treiber/das Modul für den usb2serial Chip installiert sein, der auf dem nodemcu verbaut ist, sonst kann der Rechner nicht mit dem ESP8266 kommunizieren: flashen, debug output ansehen etc. ist dann nicht möglich.
+Der Chipsatz ist bei NocdeMCUs normalerweise CH341: [Treiberseite des Herstellers (chinesisch)](http://www.wch.cn/download/CH341SER_ZIP.html).
+
+* Linux: keine Installation erforderlich, Chip sollte direkt unterstützt werden (mit dmesg überprüfbar)
+* MacOS: für Sierrra siehe diese erfolgreich getesteten Instruktionen: https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver
+* Windows: TBA (evtl. Herstellertreiber versuchen, s.o.)
+* Raspberry Pi: try https://github.com/aperepel/raspberrypi-ch340-driver
+
 ## Firmware einspielen und Konfig löschen
-  
+
+
 Variante 1:
 
 * Arduino IDE unter <https://www.arduino.cc/en/Main/Software> downloaden und installieren.  
