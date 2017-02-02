@@ -5,10 +5,6 @@ Für alle anderen empfehlen wir die unten angegebenen Links zur Bestellung der T
   
 ###Liste mit Hardware die man braucht um loszulegen (mit AliExpress-Links)  
 
-**Netzteil USB**, 5V (nicht das billigste nehmen)
-
-**Dupont-Kabel 4-adrig**, female-female, min. 20cm als Verbindung NodeMCU zu Sensor (kommt meistens als 20er oder 40er Variante, Rest wird gern genommen)
-
 **NodeMCU** (ESP8266, CPU/WLAN)  
 Preis ca. 2,60 Euro (Stand 06.04.2016):  
 [http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=nodemcu+v3+esp8266+ch340&CatId=400103](http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=nodemcu+v3+esp8266+ch340&CatId=400103)  
@@ -25,7 +21,7 @@ DHT22/AM2302 (Temperatur/Luftfeuchte, **freiwillig**)
 Preis ca. 2,30 Euro (Stand 06.04.2016):  
 [http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523](http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523)  
   
-kleine Kabel, Käbelchen female-female, ca. 20cm oder wie ihr wollt </br>
+**Dupont-Kabel 4-adrig**, female-female, ca. 20cm als Verbindung NodeMCU zu den Sensoren (kommt meistens als 20er oder 40er Variante, Rest wird gern genommen)  
 Beispiel: http://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html
 
 USB Kabel z.B: flach 2m Micro-USB: http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+kabel+flach
@@ -34,6 +30,8 @@ Steckernetzteil USB: 5V Spannungsversorgung für den kleinen Computer. Bitte nic
 Beispiel: [http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb](http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb)
   
 2x HT Bogen 87° DN 75 ("Gehäuse") am Besten im nächstgelegenen Baumarkt, Preis ca. 1,50 - 2 Euro  
+  
+20cm Plastikschlauch, Innendurchmesser mindestens 6mm, z.B im Baumarkt  
   
 Kabelbinder zur Befestigung der Platinen den Rohren und etwas Heißkleber oder Panzerband (Ducktape)
   
