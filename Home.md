@@ -33,6 +33,7 @@ Homepage: http://luftdaten.info/
 * Stromversorgung (MicroUSB/Handy-Netzteil oder Akku)
 * Spannungsregelung (3.3V & 5V)
 * Rohr als Gehäuse (2x HT Bogen 87°, DN75)
+* Plastikschlauch (ca. 20cm, Innen-ø mind. 6mm)
 * Kleinkram (Käbelchen, Stecker, Lochrasterplatine, Breadboard, ...)
 
 optional:
