@@ -27,7 +27,7 @@ Beispiel: http://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-
 USB Kabel z.B: flach 2m Micro-USB: http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+kabel+flach
 
 Steckernetzteil USB: 5V Spannungsversorgung für den kleinen Computer. Bitte nicht die günstigsten Modelle beschaffen, weil der Gleichrichter usw. Störungen auf die Schaltung gibt.  
-Die Geräte auf Aliexpress entsprechen moglicherweise nicht der CE-Norm. Im Zweifelsfall kann man jedes USB-Netzteil aus dem nächsten Elektronikmarkt nutzen, welches mindestens 5V/1A liefert.  
+**Die Geräte auf Aliexpress entsprechen moglicherweise nicht der CE-Norm.** Im Zweifelsfall kann man jedes USB-Netzteil aus dem nächsten Elektronikmarkt nutzen, welches mindestens 5V/1A liefert.  
 Beispiel: [http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb](http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005634&SearchText=steckernetzteil+usb)
   
 2x HT Bogen 87° DN 75 ("Gehäuse") am Besten im nächstgelegenen Baumarkt, Preis ca. 1,50 - 2 Euro  
