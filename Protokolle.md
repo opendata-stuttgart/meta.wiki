@@ -27,6 +27,7 @@ Organisiert via [[letsmeet.click|https://www.letsmeet.click/c/ok-lab-stuttgart/]
 * [[2017-05-23|]] Stadtbücherei
 * [[2017-05-09|]] Shackspace
 * [[2017-04-25|]] Stadtbücherei
+-->
 * [[2017-04-11|]] Shackspace
 * [[2017-03-28|]] Stadtbücherei
 * [[2017-03-14|]] Shackspace
@@ -50,8 +51,6 @@ Organisiert via [[letsmeet.click|https://www.letsmeet.click/c/ok-lab-stuttgart/]
 * [[2016-06-14|]] Shackspace
 * [[2016-05-24|]] Stadtbücherei
 * [[2016-05-10|]] Shackspace
--->
-
 * [[2016-04-26|]] Stadtbücherei
 * [[2016-04-12|]] Shackspace 
 * [[2016-04-05|]] Shackspace (zusätzlicher Termin: MQTT)
