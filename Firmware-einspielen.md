@@ -2,7 +2,7 @@ vorherige Seite: [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezug
 
 ## USB2serial Treiber installieren
 
-Unter dem gentutzen Betriebssystem muss der Treiber/das Modul für den usb2serial Chip installiert sein, der auf dem nodemcu verbaut ist, sonst kann der Rechner nicht mit dem ESP8266 kommunizieren: flashen, debug output ansehen etc. ist dann nicht möglich.
+Unter dem genutzten Betriebssystem muss der Treiber/das Modul für den usb2serial Chip installiert sein, der auf dem nodemcu verbaut ist, sonst kann der Rechner nicht mit dem ESP8266 kommunizieren: flashen, debug output ansehen etc. ist dann nicht möglich.
 Der Chipsatz ist bei NodeMCUs normalerweise CH341: [Treiberseite des Herstellers (chinesisch)](http://www.wch.cn/download/CH341SER_ZIP.html).
 
 * Linux: keine Installation erforderlich, Chip sollte direkt unterstützt werden (mit dmesg überprüfbar)
