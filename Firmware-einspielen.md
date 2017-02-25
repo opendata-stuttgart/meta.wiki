@@ -11,8 +11,9 @@ Der Chipsatz ist bei NodeMCUs normalerweise CH341: [Treiberseite des Herstellers
 * Raspberry Pi: try https://github.com/aperepel/raspberrypi-ch340-driver
 
 ## Firmware einspielen und Konfig löschen
-
-
+  
+**Achtung:** Für das Flashen der NodeMCU ein USB-Kabel mit nicht mehr als 1m Länge benutzen.  
+  
 Variante 1:
 
 * Arduino IDE unter <https://www.arduino.cc/en/Main/Software> downloaden und installieren.  
