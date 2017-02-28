@@ -27,6 +27,7 @@
 * [[2017-09-12|]] Shackspace
 * [[2017-08-22|]] Stadtbücherei
 * [[2017-08-08|]] Shackspace
+-->
 * [[2017-07-25|]] Stadtbücherei
 * [[2017-07-11|]] Shackspace
 * [[2017-06-27|]] Stadtbücherei
@@ -39,8 +40,6 @@
 * [[2017-03-14|]] Shackspace
 * [[2017-02-28|]] Stadtbücherei
 * [[2017-02-14|]] Shackspace
--->
-
 * [[2017-01-24|]] Stadtbücherei
 * [[2017-01-10|]] Shackspace
 * [[2016-12-20|]] Stadtbücherei
