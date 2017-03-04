@@ -38,6 +38,7 @@
 * [[2017-04-11|]] Shackspace
 * [[2017-03-28|]] Stadtbücherei
 * [[2017-03-14|]] Shackspace
+* [[2017-03-04|]] Open Data Day 2017
 * [[2017-02-28|]] Stadtbücherei
 * [[2017-02-14|]] Shackspace
 * [[2017-01-24|]] Stadtbücherei
