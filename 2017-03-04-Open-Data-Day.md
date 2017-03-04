@@ -1,1 +1,3 @@
-# 2017 03 04 Open Data Day
+# Mini Barcamp: Visualisierung
+
+Pad: http://pad.wazong.de/p/odds2017
