@@ -1,18 +1,18 @@
 # Seiten
 
-* [Wiki home] (/opendata-stuttgart/meta/wiki)
-* [Bezugsquellen Einzelteile] (/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)  
-* [Firmware einspielen] (/opendata-stuttgart/meta/wiki/Firmware-einspielen)
-* [Zusammenbau der Komponenten (Schaltung)] (/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
-* [Zusammenbau der Komponenten (Montage Einzelteile)] (/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))
-* [Sensor-Konfiguration] (/opendata-stuttgart/meta/wiki/Konfiguration-der-Sensoren)
-* [Eintrag in der Datenbank] (/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank)
+* [Wiki home](/opendata-stuttgart/meta/wiki)
+* [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)  
+* [Firmware einspielen](/opendata-stuttgart/meta/wiki/Firmware-einspielen)
+* [Zusammenbau der Komponenten (Schaltung)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
+* [Zusammenbau der Komponenten (Montage Einzelteile)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))
+* [Sensor-Konfiguration](/opendata-stuttgart/meta/wiki/Konfiguration-der-Sensoren)
+* [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank)
 * [Links (Grafiken, Sensor-Infos)](/opendata-stuttgart/meta/wiki/Links-(Grafiken,-Sensor-Infos)) 
-* [APIs] (/opendata-stuttgart/meta/wiki/APIs)
-* [NodeMCU Pinouts v2, v3] (/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3)
-* [Datenblätter, Spezifikationen] (/opendata-stuttgart/meta/wiki/Datenbl%C3%A4tter-Spezifikationen)
-* [Studien] (/opendata-stuttgart/meta/wiki/Studien)
-* [ähnliche Projekte] (/opendata-stuttgart/meta/wiki/%C3%A4hnliche-Projekte)
+* [APIs](/opendata-stuttgart/meta/wiki/APIs)
+* [NodeMCU Pinouts v2, v3](/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3)
+* [Datenblätter, Spezifikationen](/opendata-stuttgart/meta/wiki/Datenbl%C3%A4tter-Spezifikationen)
+* [Studien](/opendata-stuttgart/meta/wiki/Studien)
+* [ähnliche Projekte](/opendata-stuttgart/meta/wiki/%C3%A4hnliche-Projekte)
   
 # Protokolle
 
