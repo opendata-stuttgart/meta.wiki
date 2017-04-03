@@ -36,6 +36,8 @@ Variante 2:
   
 * Erweiterung für ESP8266 installieren. Anleitung unter <https://github.com/esp8266/Arduino>.  
   
+* Arduino IDE beenden.
+  
 * Download der fertig übersetzten Firmware von <https://www.madavi.de/sensor/update/data/latest.bin>  
   
 * Unter Windows die Kommandozeile, unter Linux/MacOS ein Terminal öffnen  
@@ -47,7 +49,7 @@ Je nach Version der Arduino-IDE kann sich die Version des ESPTools unterscheiden
   
 * Linux/MacOS: ~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.9/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/cu.wchusbserial1410 -cf _Pfad_zur_heruntergeladenen_Firmwaredatei_ (der Port hinter '-cp' muss gegebenenfalls angepasst werden). Eventuell muss man dies als root ausführen. Dann muss im Pfad '~/' durch das Home-Verzeichnis ersetzt werden. Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es ein script in [sensors-software/utils/flash/](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash), das auch die Konfiguration löschen kann (s.u.).
 
-* Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünschten Port anschließt und danach die Arduino IDE startet. Unter 'Werkzeuge -> Port' sind die verfügbaren Port zu sehen, meist ist recht einfach der Port mit der NodeMCU erkennbar. Die IDE danach wieder schließen, da sonst dieser Port blockiert ist.  
+* Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünschten Port anschließt und danach die Arduino IDE startet. Unter 'Werkzeuge -> Port' sind die verfügbaren Port zu sehen, meist ist recht einfach der Port mit der NodeMCU erkennbar. Einen Port auswählen und dann 'Werkzeuge -> Boardinformationen holen' ausführen. Ist der richtige Port gewählt, erscheinen Codes bei VID und PID. Die IDE danach wieder schließen, da sonst dieser Port blockiert ist.  
 
 Löschen der Konfiguration:  
   
