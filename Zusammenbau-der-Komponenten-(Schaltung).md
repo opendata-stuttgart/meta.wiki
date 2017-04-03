@@ -1,10 +1,12 @@
 vorherige Seite: [Firmware einspielen](/opendata-stuttgart/meta/wiki/Firmware-einspielen) - nächste Seite: [Zusammenbau der Komponenten (Montage Einzelteile)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))  
   
+Diese Anleitung bezieht sich auf Version 3 der NodeMCU. Für die Versionen 1 und 2 sind als VU und G die Anschlüsse VIN und GND neben dem MicroUSB-Anschluß zu nutzen.   
+  
 Für die Montage der einzelnen Komponenten empfehlen sich Dupont-Kabel mit ca. 20 cm Länge (siehe Bestellliste).
  
 ## WICHTIG !! Bei Verwendung des SDS011 unbedingt vor dem Zusammenbau die Firmware aufspielen !!  
   
-Es scheint so, als ob die "Original-Firmware" nach Auslieferung auf einen der Pins D1 oder D2 5V schaltet, die zur Beschädigung des SDS011 führen können.  
+Damit haben dann die Ausgänge definierte Pegel.  
   
 ![Schaltplan SDS011 + DHT22](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/files/nodemcu-v3-schaltplan-sds011.jpg)
 
@@ -16,7 +18,7 @@ SDS011 Pin 1 -> Pin D1 / GPIO5
 SDS011 Pin 2 -> Pin D2 / GPIO4  
 SDS011 Pin 3 -> GND  
 SDS011 Pin 4 -> unused  
-SDS011 Pin 5 -> VU (NodeMCU v3) / VIN (NodeMCU v2)  
+SDS011 Pin 5 -> VU (NodeMCU v3) / VIN (NodeMCU v1,v2)  
 SDS011 Pin 6 -> unused  
 SDS011 Pin 7 -> unused  
   
@@ -33,7 +35,7 @@ DHT22 Pin 4 -> Pin GND
 Pins sind von RECHTS nach LINKS nummeriert  
 PPD42NS Pin 1 => GND  
 PPD42NS Pin 2 => Pin D5 /GPIO14  
-PPD42NS Pin 3 => VU (NodeMCU v3) / VIN (NodeMCU v2)  
+PPD42NS Pin 3 => VU (NodeMCU v3) / VIN (NodeMCU v1,v2)  
 PPD42NS Pin 4 => Pin D6 / GPIO12  
 PPD42NS Pin 5 => unused  
   
