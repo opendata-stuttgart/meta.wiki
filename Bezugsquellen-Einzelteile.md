@@ -1,6 +1,6 @@
 vorherige Seite: [Home](/opendata-stuttgart/meta/wiki) - nächste Seite: [Firmware einspielen](Firmware-einspielen)
   
-Wenn Sie für einen der Sensoren auf BetterPlace.de gespendet haben, nehmen Sie mit uns Kontakt auf () oder besuchen Sie uns bei einem unserer Treffen im [shackspace](http://shackspace.de) jeden 2. Dienstag im Monat.  
+Wenn Sie für einen der Sensoren auf BetterPlace.de gespendet haben, nehmen Sie mit uns Kontakt auf (https://github.com/orgs/opendata-stuttgart/people) oder besuchen Sie uns bei einem unserer Treffen im [shackspace](http://shackspace.de) jeden 2. Dienstag im Monat.  
 Für alle anderen empfehlen wir die unten angegebenen Links zur Bestellung der Teile über AliExpress.  
   
 ###Liste mit Hardware die man braucht um loszulegen (mit AliExpress-Links)  
@@ -34,5 +34,5 @@ Beispiel: [http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_201608280
   
 20cm Plastikschlauch, Innendurchmesser mindestens 6mm, z.B im Baumarkt  
   
-Kabelbinder zur Befestigung der Platinen den Rohren und etwas Heißkleber oder Panzerband (Ducktape)
+Kabelbinder zur Befestigung der Platinen in den Rohren und etwas Heißkleber oder Panzerband (Ducktape)
   
