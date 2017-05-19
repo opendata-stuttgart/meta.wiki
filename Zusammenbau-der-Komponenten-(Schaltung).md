@@ -13,7 +13,7 @@ Damit haben dann die Ausgänge definierte Pegel.
 Optional, aber besser: DHT22-Pin1 (+) auch an 5V(VU an ESP), z.B. mit doppelt männlichem Dupont-Kabel auf VU Dupontbuchse hinten aufstecken (neben das Kabel, es ist eng und kann schwierig sein).
 
 ### Anschluß SDS011  
-Pins sind von RECHTS nach LINKS nummeriert, beim Verbinden darauf achten, das die Kabel wirklich auf den Pins stecken, da die meisten Dupont-Kabel auch "neben" die Pins passen  
+Pins sind von RECHTS nach LINKS nummeriert, beim Verbinden darauf achten, dass die Kabel wirklich auf den Pins stecken, da die meisten Dupont-Kabel auch "neben" die Pins passen  
 SDS011 Pin 1 -> Pin D1 / GPIO5  
 SDS011 Pin 2 -> Pin D2 / GPIO4  
 SDS011 Pin 3 -> GND  
@@ -51,7 +51,7 @@ Variante SDS011:
   
 Variante PPD42NS:  
   
-Bei der Montage in der Röhre ist darauf zu achten, das der PPD42NS im Betrieb möglichst senkrecht steht. Nur so ist ein maximaler Luftstrom durch den PPD42NS gegeben. Für unsere bisher montierten Geräte wurde dieser dafür im waagerechten Teil mit einem schmalen (3,2mm) Kabelbinder durch zwei Bohrungen befestigt. Die beiden Bohrungen liegen dabei oben mittig ca. 2 cm auseinander.  
+Bei der Montage in der Röhre ist darauf zu achten, dass der PPD42NS im Betrieb möglichst senkrecht steht. Nur so ist ein maximaler Luftstrom durch den PPD42NS gegeben. Für unsere bisher montierten Geräte wurde dieser dafür im waagerechten Teil mit einem schmalen (3,2mm) Kabelbinder durch zwei Bohrungen befestigt. Die beiden Bohrungen liegen dabei oben mittig ca. 2 cm auseinander.  
   
 Nach der Montage von NodeMCU und Sensor sollten die Bohrungen und Kabelbinder mit Gaffa-Tape/Gewebeklebeband möglichst wasserdicht verklebt werden.  
   
