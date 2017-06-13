@@ -19,5 +19,8 @@
 + Thomas: war beim Basteln in Herrenberg, braucht Unterstützung
 
 # Basteln
++ 2 Sensoren Bausätze wurden gebastelt, andere Teile sind nicht rechtzeitig eingetroffen
 
 # Ideen, Anregungen
++ in Würzburg wird unser Projekt mitgenommen
++ Männergruppe in Esslingen will bestellen und im Herbst basteln
