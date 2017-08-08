@@ -12,12 +12,12 @@ Organisiert via [[letsmeet.click|https://www.letsmeet.click/c/ok-lab-stuttgart/]
 <!--
 * [[2017-12-26|]] Stadtbücherei
 * [[2017-12-12|]] Shackspace
+-->
 * [[2017-11-28|]] Stadtbücherei
 * [[2017-11-14|]] Shackspace
 * [[2017-10-24|]] Stadtbücherei
 * [[2017-10-10|]] Shackspace
 * [[2017-09-26|]] Stadtbücherei
--->
 * [[2017-09-12|]] Shackspace
 * [[2017-08-22|]] Stadtbücherei
 * [[2017-08-08|]] Shackspace
