@@ -22,7 +22,7 @@ Preis ca. 2,30 Euro (Stand 06.04.2016):
 [http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523](http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523)  
   
 **Dupont-Kabel 4-adrig**, female-female, ca. 20cm als Verbindung NodeMCU zu den Sensoren (kommt meistens als 20er oder 40er Variante, Rest wird gern genommen)  
-Beispiel: http://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html
+Beispiel: https://de.aliexpress.com/item/New-40PCS-in-Row-Jumper-Wire-Dupont-Cable-line-3P-3P-2-54mm-feMale-to-feMale/32758485009.html
 
 USB Kabel z.B: flach 2m Micro-USB: http://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+kabel+flach
 
