@@ -1,10 +1,10 @@
 vorherige Seite: [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank)
   
-###Seiten des Projekts  
+### Seiten des Projekts  
 Offizielle Projekt-Homepage: (http://luftdaten.info)  
 Archiv der Messwerte: (http://archive.luftdaten.info)  
   
-###Kartendarstellungen  
+### Kartendarstellungen  
 Offizielle Kartendarstellung: (http://opendata-stuttgart.github.io/feinstaub-map/)  
 Karte mit den SDS011-Sensoren: (https://www.madavi.de/sensor/feinstaub-map-sds/)  
 Karte mit Temperatur/Luftfeuchte: (https://www.madavi.de/sensor/feinstaub-map-dht/)  
