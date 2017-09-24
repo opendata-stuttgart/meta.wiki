@@ -27,15 +27,8 @@ Die Messdaten stehen als .csv-Dateien zur Verfügung. Achtung beim Import z.b. n
 Da ein Punkt und kein Komma als Dezimaltrenner verwendet wird, interpretiert ein deutsches Excel Teile der
 Daten als Datum. Entweder stellt man nach dem Import die betroffene Spalte manuell ein oder benennt die .csv-Datei erst in eine Text-Datei .txt um und stellt die Importregeln dementsprechend ein. 
 
-Die Daten können auf einem lokalen Webserver wie einem Raspberry Pi im lokalen Netzwerk gespeichert werden.
-Der Menüpunkt "An eigene API senden" auf der Konfigurationsseite des Feinstaubsensors muss entsprechend aktiviert und die Zieladresse mit Server, Pfad, Port sowie optional Benutzer und Passwort eingetragen werden. 
-Zum Speichern und späteren Auswerten der Daten steht ein einfaches PHP-Script bereit:
-
-https://github.com/opendata-stuttgart/madavi-api/blob/master/data_simple.php
-
-Das speichert die gelieferten Daten in einer täglichen .csv-Datei ab. 
-Die Daten werden im .json-Format und nicht im $_post-Format geliefert!
-Dieses Script kann auch Grundlage zur Speicherung in einer eigenen Datenbank verwendet werden (selbst programmieren).
+Die Daten können auch zu einem eigenen Server/API übertragen werden. Eine Beschreibung dazu im Themenbereich API:<br>
+https://github.com/opendata-stuttgart/meta/wiki/APIs#an-eigene-api-senden
 
 Die Firmware liefert ebenfalls auf Abruf die letzten gemessenen Daten im .json Format. Unter der Adresse<br>
 http://"Ip-Adresse-Sensor"/data.json <br>
