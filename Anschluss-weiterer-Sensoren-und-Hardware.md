@@ -1,4 +1,47 @@
-DRAFT!!!
+# +++ Noch in Arbeit +++
+
+Die Firmware des Feinstaubsensors unterstützt neben dem SDS011 und dem DHT22 eine ganze Reihe weitere Hardware.
+Messwertaufnehmer (Sensoren) und Displays können per I2C-Bus angebunden werden.
+Eine Beschreibung I2C-Bus ist bei Wikipedia: https://de.wikipedia.org/wiki/I%C2%B2C 
+
+### allgemein zum I2C
+Der I2C-Bus ist ein 4-Draht Bus für serielle bidirektionale Kommunikation. Neben VCC (Versorgungspannung) und GND (Masse) werden zwei Leitungen zur Kommunikation verwenden. Auf der Leitung SDA werden die Daten übertragen, die Leistung SCL bestimmt den Takt und damit die Geschwindigkeit der Übertragung. 
+Alle 4 Leitungen werden an allen Geräten am Bus angeschlossen. Jedes Gerät am Bus hat eine eigene Adresse und kann vom Master direkt angesprochen werden. 
+Die Firmware des Feinstaubsensors unterstützt mehrere Geräte auf einem Bus. Alle Leitungen zu den jeweiligen Sensoren werden einfach zusammengesteckt. Also alle GND, alle SCA und alle SCL sind zusammenzustecken. Bei der Stromversorgung ist zu beachten, ob die Hardware 3,3V oder 5V benötigt! <br>
+Am Feinstaubsensor ist der I2C-Bus an folgenden Pins verfügbar:
+
+- SDA -> Pin D3 (GPIO0)
+- SCL -> Pin D4 (GPIO2)
+- GND -> Pin GND
+
+Dazu kommt für die meisten Busgeräte auch VCC mit 3,3Volt.
+Eine Ausnahme bildet das Display LCD1602 als I2C-Ausführung mit benötigten 5V. 
+
+***
+### I2C: BME280 (BMP180, BMP280)
+BME280: Temperatur, rel. Luftfeuchte und Luftdruck<br>
+BMP180, BMP280: Temperatur und Luftdruck
+***
+### I2C: HTU21D
+Temperatur, rel. Luftfeuchte
+***
+### I2C: OLED-Display mit 128x64 Pixeln
+Ein kleines Display zur direkten Anzeige der Messwerte sowie Anzeige des Status
+***
+### I2C: LCD-Display 1602 als I2C-Version!
+Ein LCD-Display 1602 kann als I2C-Version ebenfalls zur Anzeige von Messwerten angeschlossen werden.
+Bitte die Adressierung beachten!
+***
+### OneWire: DS18B20
+Statt DHT22 kann am Pin 7 auch ein DS18B20 angeschlossen werden. 
+***
+
+### seriell: GPS NEO6M
+Seriell über zweiten RX/TX-Bus:
+***
+### Alternative Feinstaubsensoren: PMS1003, PMS5003, PMS6003, PMS7003 sowie PMS3003
+Ebenfalls unterstützt werden diese Sensoren.
+***
 
 By now the following Sensors are supported:
 * SDS011
