@@ -10,15 +10,17 @@ ausgeliefert.
 - Luftfeuchte in rel Prozent
 - Luftdruck in Pascal
 
-Hinweis:<br>
+**Hinweis zum Luftdruck:**<br>
 Der Luftdruck wird als gemessener Wert ausgegeben und nicht auf Meeresniveau umgerechnet. 
 Der ausgegebene Luftdruck weicht damit bei einer Aufstellhöhe ungleich Meeresniveau unter Umständen deutlich von
 den Angaben der Wetterdienste ab. Abhängig von Temperatur, Aufstellhöhe und Luftfeuchte muss ein für den Sensor individueller Korrekturfaktor berechnet werden. Diese Berechnung ist komplex, für die Firmware ist die Aufstellhöhe nicht bekannt. Daher wird keine Korrektur berechnet. 
 Weiterführende Infos zum Thema: <br>
-https://de.wikipedia.org/wiki/Luftdruck#Variabilit.C3.A4t_und_Extremwerte
+https://de.wikipedia.org/wiki/Luftdruck#Variabilit.C3.A4t_und_Extremwerte<br>
 
- 
+** Opensensemap und Luftdruck **<br>
+Die Daten werden in Pascal (Pa) ausgeliefert. Opensensemap kann Werte in Pascal (Pa) sowie in Hektopascal (hPa) verarbeiten. Bei der Darstellung der Daten in Opensensemap ist daher die Einstellung Pa nötig. 
 
+***
 Die Daten des Feinstaubsensor können über verschiedene Wege gelesen und lokal gespeichert werden.
 Die Messdaten stehen als .csv-Dateien zur Verfügung. Achtung beim Import z.b. nach Excel:
 Da ein Punkt und kein Komma als Dezimaltrenner verwendet wird, interpretiert ein deutsches Excel Teile der
