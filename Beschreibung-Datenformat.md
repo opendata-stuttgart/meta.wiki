@@ -18,7 +18,8 @@ Weiterführende Infos zum Thema: <br>
 https://de.wikipedia.org/wiki/Luftdruck#Variabilit.C3.A4t_und_Extremwerte<br>
 
 ** Opensensemap und Luftdruck **<br>
-Die Daten werden in Pascal (Pa) ausgeliefert. Opensensemap kann Werte in Pascal (Pa) sowie in Hektopascal (hPa) verarbeiten. Bei der Darstellung der Daten in Opensensemap ist daher die Einstellung Pa nötig. 
+Die Daten werden in Pascal (Pa) ausgeliefert. Opensensemap kann Werte in Pascal (Pa) sowie in Hektopascal (hPa) verarbeiten. Bei der Darstellung der Daten in Opensensemap ist daher die Einstellung Pa nötig. <br>
+(siehe weiteres hier zu opensensemap: https://github.com/opendata-stuttgart/meta/wiki/APIs#opensensemap )
 
 ***
 Die Daten des Feinstaubsensor können über verschiedene Wege gelesen und lokal gespeichert werden.
