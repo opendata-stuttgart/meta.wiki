@@ -1,8 +1,10 @@
 # +++ Noch in Arbeit +++
 
 Die Firmware des Feinstaubsensors unterstützt neben dem SDS011 und dem DHT22 eine ganze Reihe weitere Hardware.
-Messwertaufnehmer (Sensoren) und Displays können per I2C-Bus angebunden werden.
-Eine Beschreibung I2C-Bus ist bei Wikipedia: https://de.wikipedia.org/wiki/I%C2%B2C 
+Messwertaufnehmer (Sensoren) und Displays können per I2C-Bus angebunden werden.<br>
+Eine Beschreibung I2C-Bus ist bei Wikipedia: https://de.wikipedia.org/wiki/I%C2%B2C
+
+Angeschlossene Geräte müssen über die Konfigurationsseite des Sensors erst aktiviert werden! 
 
 ### allgemein zum I2C
 Der I2C-Bus ist ein 4-Draht Bus für serielle bidirektionale Kommunikation. Neben VCC (Versorgungspannung) und GND (Masse) werden zwei Leitungen zur Kommunikation verwenden. Auf der Leitung SDA werden die Daten übertragen, die Leistung SCL bestimmt den Takt und damit die Geschwindigkeit der Übertragung. 
