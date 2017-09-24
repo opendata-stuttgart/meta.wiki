@@ -4,8 +4,8 @@ Der Feinstaubsensor liefert die gemessenen Daten im json-Format aus.
 
 Generell werden die Daten seitens des Feinstaubsensors nicht weiter bearbeitet und wie gemessen 
 ausgeliefert. 
-- PM2,5 Daten
-- PM10 Daten
+- PM 2,5 in µg/m³
+- PM 10 in µg/m³
 - Temperatur in °C
 - Luftfeuchte in rel Prozent
 - Luftdruck in Pascal
