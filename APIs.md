@@ -20,5 +20,8 @@ https://github.com/opendata-stuttgart/madavi-api/blob/master/data_simple.php
 
 Das speichert die gelieferten Daten in einer täglichen .csv-Datei ab. Die Daten werden im .json-Format und nicht im $_post-Format geliefert! Dieses Script kann auch Grundlage zur Speicherung in einer eigenen Datenbank verwendet werden (selbst programmieren).
 
+Issue #69 gibt weitere Hinweise und Codebeispiele für PHP: <br>
+https://github.com/opendata-stuttgart/meta/issues/69#issuecomment-314222830
+
 ### InfluxDB
 +++ Infos folgen +++
