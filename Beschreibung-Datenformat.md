@@ -43,4 +43,15 @@ Wird eine Ausgabe in dieser Form generiert.
 
 `{"software_version": "NRZ-2017-099", "age":"97", "sensordatavalues":[{"value_type":"SDS_P1","value":"26.83"},{"value_type":"SDS_P2","value":"22.60"},{"value_type":"temperature","value":"19.00"},{"value_type":"humidity","value":"73.10"},{"value_type":"BME280_temperature","value":"21.53"},{"value_type":"BME280_humidity","value":"53.64"},{"value_type":"BME280_pressure","value":"97224.53"},{"value_type":"samples","value":"588824"},{"value_type":"min_micro","value":"243"},{"value_type":"max_micro","value":"27694"},{"value_type":"signal","value":"-50"}]}`
 
-
+Dabei stehen die 'value_types' für folgende Werte:  
+* SDS_P1: PM10
+* SDS_P2: PM2.5
+* temperature: Temperaturwert DHT22
+* humidity: Luftfeuchtewert DHT22
+* BME280_temperature: Temperaturwert BME280
+* BME280_humidity: Luftfeuchtewert BME280
+* BME280_pressure: Luftdruckwert BME280
+* samples: Anzahl der Durchläufe durch die Hauptschleife
+* min_micro: minimale Zeit für einen Schleifendurchlauf in Mikrosekunden
+* max_micro: maximale Zeit für einen Schleifendurchlauf in Mikrosekunden
+* signal: RSSI-Wert (WLAN-Signalstärke) in dBa
