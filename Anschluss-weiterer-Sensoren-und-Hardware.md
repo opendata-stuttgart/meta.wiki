@@ -23,6 +23,11 @@ Eine Ausnahme bildet das Display LCD1602 als I2C-Ausführung mit benötigten 5V.
 ### I2C: BME280 (BMP180, BMP280)
 BME280: Temperatur, rel. Luftfeuchte und Luftdruck<br>
 BMP180, BMP280: Temperatur und Luftdruck
+
+**Lötarbeiten nötig!**<br>
+Diese Sensoren werden typischerweise auf einer kleinen Platine aufgebracht geliefert. Dabei liegt eine Stiftleiste. 
+Zum Anschließen von Verbindungsleitungen müssen die 4 Leitungen direkt auf der Platine angelötet werden. Soll wie beim Anschluss von Sensor DHT22 oder SDS011 das Dumont-Kabel verwendet werden, so kann die Stiftleiste auf der Platine angelötet werden. 
+(Bild folgt)
 ***
 ### I2C: HTU21D
 Temperatur, rel. Luftfeuchte
