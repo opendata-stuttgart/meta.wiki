@@ -6,7 +6,7 @@ Eine Beschreibung I2C-Bus ist bei Wikipedia: https://de.wikipedia.org/wiki/I%C2%
 
 ### allgemein zum I2C
 Der I2C-Bus ist ein 4-Draht Bus für serielle bidirektionale Kommunikation. Neben VCC (Versorgungspannung) und GND (Masse) werden zwei Leitungen zur Kommunikation verwenden. Auf der Leitung SDA werden die Daten übertragen, die Leistung SCL bestimmt den Takt und damit die Geschwindigkeit der Übertragung. 
-Alle 4 Leitungen werden an allen Geräten am Bus angeschlossen. Jedes Gerät am Bus hat eine eigene Adresse und kann vom Master direkt angesprochen werden. 
+Alle 4 Leitungen werden an allen Geräten am Bus angeschlossen. Jedes Gerät am Bus hat eine eigene Adresse und kann vom Master (unsere nodeMCU) direkt angesprochen werden. 
 Die Firmware des Feinstaubsensors unterstützt mehrere Geräte auf einem Bus. Alle Leitungen zu den jeweiligen Sensoren werden einfach zusammengesteckt. Also alle GND, alle SCA und alle SCL sind zusammenzustecken. Bei der Stromversorgung ist zu beachten, ob die Hardware 3,3V oder 5V benötigt! <br>
 Am Feinstaubsensor ist der I2C-Bus an folgenden Pins verfügbar:
 
