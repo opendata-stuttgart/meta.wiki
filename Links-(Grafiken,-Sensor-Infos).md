@@ -1,4 +1,4 @@
-vorherige Seite: [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank) - nächste Seite: [APIs](/opendata-stuttgart/meta/wiki/APIs)  
+vorherige Seite: [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank)
   
 ###Seiten des Projekts  
 Offizielle Projekt-Homepage: (http://luftdaten.info)  
