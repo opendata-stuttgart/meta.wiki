@@ -1,12 +1,12 @@
-vorherige Seite: [Links (Grafiken, Sensor-Infos)](/opendata-stuttgart/meta/wiki/Links-(Grafiken,-Sensor-Infos))  - nächste Seite: [Pinouts NodeMCU v2, v3](/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3)  
+nächste Seite: [Pinouts NodeMCU v2, v3](/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3)  
 
-### api.luftdaten.info (aka dusti.api)  
-Die API nimmt die Sensordaten entgegen und dient als Basis für die grafische Darstellung auf http://opendata-stuttgart.github.io/feinstaub-map/ . Zudem werden die Daten der "öffentlichen" Sensoren einmal täglich (gegen 8:00 Uhr) als CSV exportiert und unter http://archive.luftdaten.info/ zur Verfügung gestellt.  
+### API Luftdaten.info (aka dusti.api)  
+Die API nimmt die Sensordaten entgegen und dient als Basis für die grafische Darstellung auf http://maps.luftdaten.info/ . Zudem werden die Daten der "öffentlichen" Sensoren einmal täglich (gegen 8:00 Uhr) als CSV exportiert und unter http://archive.luftdaten.info/ zur Verfügung gestellt.  
 
-### madavi-API  
+### API Madavi.de  
 Die API nimmt ebenfalls die Sensordaten entgegen und speichert diese in ein CSV-Dateien (jeweils eine Datei pro Sensor und Tag). Desweiteren werden die Daten in einer RoundRobin-Datenbank abgelegt und via RRDTools grafisch aufbereitet. Das Dateiarchiv kann unter https://www.madavi.de/sensor/csvfiles.php abgerufen werden, die grafische Darstellung unter https://www.madavi.de/sensor/graph.php .  
 
-### opensensemap
+### OpenSenseMap
 Opensensemap ist eine freie Plattform für offene Sensordaten. Webseite sowie API sind quelloffen.
 Neben zahlreichen Projekten, welche Daten an diese Plattform liefern, kann auch der Feinstaubsensor seine 
 Daten dorthin übertragen. Nutzer können dort ihre Werte anzeigen und als Graph aufbereiten lassen.
@@ -24,4 +24,4 @@ Issue #69 gibt weitere Hinweise und Codebeispiele für PHP: <br>
 https://github.com/opendata-stuttgart/meta/issues/69#issuecomment-314222830
 
 ### InfluxDB
-+++ Infos folgen +++
+Ist ein eigener InfluxDB-Server vorhanden, können die Daten des Sensors auch direkt an diesen geschickt werden. Bei Aktivierung dieses Punktes sollte man also zumindest wissen, was InfluxDB ist.
