@@ -40,11 +40,28 @@ Ein LCD-Display 1602 kann als I2C-Version ebenfalls zur Anzeige von Messwerten a
 Bitte die Adressierung beachten!
 ***
 ### OneWire: DS18B20
-Statt DHT22 kann am Pin 7 auch ein DS18B20 angeschlossen werden. 
+Alternativ zum vorgesehenen DHT22-Sensor kann auch der Temperatursensor DS18B20 verwendet werden. Eine gleichzeitige Nutzung beider Sensoren ist nicht vorgesehen! <br>
+Der DS18B20 ist ein weit verbreiteter Temperatursensor. Er wird mit 3 Leitungen angeschlossen: 
+VCC, GND, DATA. Die gängige Ausführung ist in einem wasserdichten Gehäuse mit 80-100cm langem Kabel. 
+Dadurch kann der Temperatursensor auch Umwelteinflüssen ausgesetzt werden.
+Dieser Sensor hat im Gegensatz zum DHT22 keine Luftfeuchtemessung. 
+- GND -> GND
+- VCC -> VCC 3,3V
+- DATA -> PIN 7 (GPIO 13)
+ 
+Der DS18B20 wird in der Regel mit blanken Kabelenden geliefert. Möglicherweise müssen Lötarbeiten durchgeführt werden. 
 ***
 
 ### seriell: GPS NEO6M
-Seriell über zweiten RX/TX-Bus:
+Für den mobilen Betrieb eines Feinstaubsensor ist der Anschluss eines GPS-Moduls möglich. 
+Die Firmware unterstützt das gängige günstige GPS-Modul NEO6M mit einem seriellen Anschluss. 
+Dazu wird der folgende Serielle Anschluss am nodeMCU verwendet:
+
+- RX-Pin vom NEO -> PIN D5
+- TX-Pin vom NEO -> PIN D6
+- GND -> GND
+
+Stromversorgung beachten! Typischerweise 3,3V
 ***
 ### Alternative Feinstaubsensoren: PMS1003, PMS5003, PMS6003, PMS7003 sowie PMS3003
 Ebenfalls unterstützt werden diese Sensoren.
