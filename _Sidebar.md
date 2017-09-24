@@ -58,32 +58,5 @@
 * [[2016-08-09|]] Shackspace
 * [[2016-07-26|]] Stadtbücherei
 * [[2016-07-12|]] Shackspace
-* [[2016-06-28|]] Stadtbücherei
-* [[2016-06-14|]] Shackspace
-* [[2016-05-24|]] Stadtbücherei
-* [[2016-05-10|]] Shackspace
-* [[2016-04-26|]] Stadtbücherei
-* [[2016-04-12|]] Shackspace 
-* [[2016-04-05|]] Shackspace
-* [[2016-03-22|ok lab stuttgart März 2016 Meetup Stadtbücherei]] Stadtbücherei 
-* [[2016-03-08|ok-lab-stuttgart---März-2016-Hardware-Meetup-shackspace]] Shackspace
-* [[2016-02-23|ok lab stuttgart Februar 2016 Meetup Stadtbücherei]] Stadtbücherei
-* [[2016-02-09|ok lab stuttgart  Februar 2016 Hardware Meetup shackspace]] Shackspace
-* [[2016-01-26|Protokoll OK Lab Treffen Januar 2016 Stadtbücherei]] Stadtbücherei
-* [[2016-01-12|ok lab stuttgart   Januar 2016 Hardware Meetup shackspace]] Shackspace
-* [[2015-12-22|Protokoll OK Lab Treffen Dezember 2015 Stadtbücherei]] Stadtbücherei
-* [[2015-11-24|Protokoll OK Lab Treffen November 2015 Stadtbücherei]] Stadtbücherei
-* [[2015-11-10|OK Lab Stuttgart Hardware Meeting November 2015]] Shackspace
-* [[2015-10-27|Protokoll OK Lab Treffen Oktober 2015 Stadtbücherei]] Stadtbücherei
-* [[2015-10-13|OK Lab Stuttgart Hardware Meeting Oktober 2015]] Shackspace
-* [[2015-09-22|ok lab stuttgart   September 2015 Meetup Stadtbücherei]] Stadtbücherei
-* [[2015-09-08|OK Lab Stuttgart Hardware Meeting September 2015]] Shackspace
-* [[2015-08-25|Protokoll OK Lab Treffen August 2015 Stadtbücherei]] Stadtbücherei
-* [[2015-08-11|Protokoll OK Lab Lua hacking August 2015 shackspace]] Shackspace
-* [[2015-07-28|Protokoll OK Lab Treffen Juli 2015 Stadtbücherei]] Stadtbücherei
-* [[2015-06-23|Protokoll OK Lab Treffen   Juni 2015   Stadtbücherei]] Stadtbücherei
-* [[2015-06-09|Protokoll Hardwaretreffen 09.06.2015]] Shackspace
-* [[2015-05-12|OK Lab Stuttgart Hardware Meeting   Mai 2015]] Shackspace
-* [[2015-04-28|Agenda OK Lab Stuttgart Treffen April 2015]] Stadtbücherei
-
+  
 for more, see [[Protokolle]]
