@@ -24,4 +24,8 @@ Issue #69 gibt weitere Hinweise und Codebeispiele für PHP: <br>
 https://github.com/opendata-stuttgart/meta/issues/69#issuecomment-314222830
 
 ### InfluxDB
-Ist ein eigener InfluxDB-Server vorhanden, können die Daten des Sensors auch direkt an diesen geschickt werden. Bei Aktivierung dieses Punktes sollte man also zumindest wissen, was InfluxDB ist.
+InfluxDB ist eine spezielle Datenbank für zeitbasierte Messungen oder Events. Ist ein eigener InfluxDB-Server vorhanden, können die Daten des Sensors auch direkt an diesen geschickt werden. 
+Die Voreinstellungen müssen für eigene Anwendung entsprechend angepasst werden. (Server, Port, Pfad, Benutzer)<br>
+Weitergehende Infos zu InfluxDB<br>
+https://www.influxdata.com/
+
