@@ -12,6 +12,7 @@
 # Dokumentation
 * [APIs](/opendata-stuttgart/meta/wiki/APIs)
 * [Anschluss weitere Sensoren und Hardware](/opendata-stuttgart/meta/wiki/Anschluss-weiterer-Sensoren-und-Hardware)
+* [Senden an Luftdaten.info (z.B. mit Raspberry Pi)](/opendata-stuttgart/meta/wiki/Senden-an-Luftdaten.info-(z.B.-mit-Raspberry-Pi))
 * [NodeMCU Pinouts v2, v3](/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3)
 * [Datenblätter, Spezifikationen](/opendata-stuttgart/meta/wiki/Datenbl%C3%A4tter-Spezifikationen)
 * [Studien](/opendata-stuttgart/meta/wiki/Studien)
