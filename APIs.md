@@ -28,4 +28,23 @@ InfluxDB ist eine spezielle Datenbank für zeitbasierte Messungen oder Events. I
 Die Voreinstellungen müssen für eigene Anwendung entsprechend angepasst werden. (Server, Port, Pfad, Benutzer)<br>
 Weitergehende Infos zu InfluxDB<br>
 https://www.influxdata.com/
-
+  
+## Ausfürhrlichere Beschreibung
+### API Luftdaten.info
+Beispiel POST für SDS011:  
+** Header **
+Content-Type: application/json
+X-Pin: 1
+X-Sensor: esp8266-12345678
+  
+** Data **  
+{"software_version": "your_version", "sensordatavalues":[{"value_type":"P1","value":"66.04"},{"value_type":"P2","value":"53.32"}]}
+  
+Beispiel POST für DHT22:
+**Header**  
+Content-Type: application/json
+X-Pin: 1
+X-Sensor: esp8266-12345678
+  
+**Data**  
+{"software_version": "your_version", "sensordatavalues":[{"value_type":"temperature","value":"22.30"},{"value_type":"humidity","value":"34.70"},]}
