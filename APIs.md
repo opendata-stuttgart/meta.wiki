@@ -70,7 +70,7 @@ http://api.luftdaten.info/v1/filter/{query} - all measurements of the last 5 min
   
 http://api.luftdaten.info/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors  
 http://api.luftdaten.info/static/v2/data.1h.json - average of all measurements per sensor of the last hour  
-http://api.luftdaten.info/static/v2/data.24h.json - average of all measurements per sensor of the last hour  
+http://api.luftdaten.info/static/v2/data.24h.json - average of all measurements per sensor of the 24 hours  
 http://api.luftdaten.info/static/v2/data.dust.min.json - same as data.json but dust sensors only  
 http://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only  
 
