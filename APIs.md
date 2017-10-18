@@ -29,7 +29,7 @@ Die Voreinstellungen müssen für eigene Anwendung entsprechend angepasst werden
 Weitergehende Infos zu InfluxDB<br>
 https://www.influxdata.com/
   
-## Ausfürhrlichere Beschreibung
+## Ausführlichere Beschreibung
 ### API Luftdaten.info
 Für die NodeMCU wird als ID die chipID genutzt. Für andere Systeme setzt sich X-Sensor aus einem Namen für das System (z.B. raspi für Raspberry) und einer eindeutigen ID zusammen (Raspberry: Serial in /proc/cpuinfo) zusammen.  
   
@@ -58,16 +58,15 @@ PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 7
   
   
   
-Accessing the API data:
+###Accessing the API data:###
 
 We have some 'API' endpoints to access the sensor data. The data is saved once per minute due to performance reasons:  
 http://api.luftdaten.info/static/v1/data.json - all measurements of the last 5 minutes for all sensors  
-http://api.luftdaten.info/v1/sensor/<apiID>/ - all measurements of the last 5 minutes for one sensor  
-http://api.luftdaten.info/v1/filter/<query> - all measurements of the last 5 minutes filtered by query
-* type=<sensor type> : comma separated list of sensor types, i.e. 'SDS011,BME280'  
-* area=<lat,lon,distance> : all sensors within a max. radius  
-* box=<lat1,lon1,lat2,lon2> : all sensors in a 'box' with the given coordinates
-This filters 
+http://api.luftdaten.info/v1/sensor/{apiID}/ - all measurements of the last 5 minutes for one sensor  
+http://api.luftdaten.info/v1/filter/{query} - all measurements of the last 5 minutes filtered by query
+* type={sensor type} : comma separated list of sensor types, i.e. 'SDS011,BME280'  
+* area={lat,lon,distance} : all sensors within a max. radius  
+* box={lat1,lon1,lat2,lon2} : all sensors in a 'box' with the given coordinates
   
 http://api.luftdaten.info/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors  
 http://api.luftdaten.info/static/v2/data.1h.json - average of all measurements per sensor of the last hour  
