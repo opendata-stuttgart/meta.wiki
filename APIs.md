@@ -58,7 +58,7 @@ PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 7
   
   
   
-###Accessing the API data:###
+### Accessing the API data:
 
 We have some 'API' endpoints to access the sensor data. The data is saved once per minute due to performance reasons:  
 http://api.luftdaten.info/static/v1/data.json - all measurements of the last 5 minutes for all sensors  
