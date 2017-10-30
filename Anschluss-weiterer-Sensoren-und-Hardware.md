@@ -57,11 +57,14 @@ Für den mobilen Betrieb eines Feinstaubsensor ist der Anschluss eines GPS-Modul
 Die Firmware unterstützt das gängige günstige GPS-Modul NEO6M mit einem seriellen Anschluss. 
 Dazu wird der folgende Serielle Anschluss am nodeMCU verwendet:
 
-- RX-Pin vom NEO -> PIN D5
-- TX-Pin vom NEO -> PIN D6
-- GND -> GND
+Am Airrohr wird Pin D5 als RX und Pin D6 als TX definiert. Bei seriellen Verbindungen werden RX und TX (Empfangen und Senden) gekreuzt miteinander verbunden. Also eine Seite Senden (TX) an Empfangen (RX) des Partners verbunden.
 
-Stromversorgung beachten! Typischerweise 3,3V
+- Pin D5: RX  -> An TX vom GPS
+- Pin D5: TX  -> An RX vom GPS
+
+- GND -> GND
+- VCC Stromversorgung beachten! Typischerweise 3,3V
+
 ***
 ### Alternative Feinstaubsensoren: PMS1003, PMS5003, PMS6003, PMS7003 sowie PMS3003
 Ebenfalls unterstützt werden diese Sensoren.
