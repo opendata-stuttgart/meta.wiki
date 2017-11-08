@@ -1,4 +1,4 @@
-# +++ Noch in Arbeit +++
+
 
 Die Firmware des Feinstaubsensors unterstützt neben dem SDS011 und dem DHT22 eine ganze Reihe weitere Hardware.
 Messwertaufnehmer (Sensoren) und Displays können per I2C-Bus angebunden werden.<br>
@@ -64,6 +64,11 @@ Am Airrohr wird Pin D5 als RX und Pin D6 als TX definiert. Bei seriellen Verbind
 
 - GND -> GND
 - VCC Stromversorgung beachten! Typischerweise 3,3V
+
+Im Gegensatz zu den anderen Sensoren muss der serielle Port fortwährend abgefragt werden.
+Das führt dazu, dass die Daten des GPS sofort auf der values-Page angezeigt werden und bei
+jedem Abruf von Daten stetig aktualisiert sind. Die Daten der anderen Sensoren werden nur alle 
+145 Sekunden (Standard) abgefragt, um eine entsprechende Lebensdauer des SDS011 zu gewährleisten.
 
 ***
 ### Alternative Feinstaubsensoren: PMS1003, PMS5003, PMS6003, PMS7003 sowie PMS3003
