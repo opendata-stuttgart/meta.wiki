@@ -60,7 +60,7 @@ Dazu wird der folgende Serielle Anschluss am nodeMCU verwendet:
 Am Airrohr wird Pin D5 als RX und Pin D6 als TX definiert. Bei seriellen Verbindungen werden RX und TX (Empfangen und Senden) gekreuzt miteinander verbunden. Also eine Seite Senden (TX) an Empfangen (RX) des Partners verbunden.
 
 - Pin D5: RX  -> An TX vom GPS
-- Pin D5: TX  -> An RX vom GPS
+- Pin D6: TX  -> An RX vom GPS
 
 - GND -> GND
 - VCC Stromversorgung beachten! Typischerweise 3,3V
