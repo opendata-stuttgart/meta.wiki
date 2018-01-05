@@ -25,23 +25,28 @@ Homepage: http://luftdaten.info/
 
 ->  https://github.com/opendata-stuttgart/meta/issues
 
-# Voraussichtlich für einen Sensor benötigte Bauteile
+# Für einen Sensor empfohlene Bauteile
 
-* ESP8266 (WLAN, Prozessor)  
-* ~~PPD42NS (Feinstaub messen)~~  
-* SDS011 (Feinstaub messen), ersetzt PPD42NS da bessere Ergebnisse  
-* Stromversorgung (MicroUSB/Handy-Netzteil oder Akku)
+* Entwicklerboard: NodeMCU ESP8266, (WLAN, Prozessor)  
+* Sensor: SDS011 Feinstaub messen, (vorherigess Modell PPD42NS)
+* Verbindungskäbelchen: 8x Dupont Kabelbrücken, 20cm, Buchse/Buchse  
+* Stromversorgung: Steckernetzteil mit USB 2.0 Buchse, 5V, 1A (Minimum)
+* USB-Kabel: USB 2.0-Stecker auf Micro-USB Stecker z.B: flach 3m, (7m Maximum)
+  * (Alternativ USB/Handy-Netzteil mit MicroUSB-Anschluss oder Akku)
 * Spannungsregelung (3.3V & 5V)
-* Rohr als Gehäuse (2x HT Bogen 87°, DN75)
-* Plastikschlauch (ca. 20cm, Innen-ø mind. 6mm)
-* Kleinkram (Käbelchen, Stecker, Lochrasterplatine, Breadboard, ...)
+* Wetterschutz: Gehäuse aus zwei Marley Silent HT Rohr-Bogen (DN 75 87°)
+* Schutz vor Tierchen: Luftdurchlässiges Netz/Gitter, das die Rohrbogen abschließt
+* Plastikschlauch, z.B. aus PVC, ca. 20cm, Innen-Durchmesser mindestens 6mm, möglichst nicht transparent
+* Hilfreich: Kabelbinder 2-3 Stück (Länge und Breite?), Gaffatape, Heißklebepistole.
 
-optional:
+[Weitere Informationen zu Bauteilen und Bezugsquellen](https://github.com/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)
 
-* DHT22/SHTxx o.ä. (Temperatur & Luftfeuchtigkeit)
-* BMP180 (Luftdruck, Temperatur(?), Feuchtigkeit(?))
-* MQ135 (Gas-Messung (CO2, etc))
+## optionale Bauteile
+
+* Sensor: DHT22, Temperatur und Luftfeuchtigkeit messen (alternativ SHT xx)
+* Sensor: BME280, Luftdruck, Temperatur, Feuchtigkeit messen
+* Sensor: MQ135, Gas-Messung (CO2, etc.)
 
 Zum programmieren:
-* FTDI (3.3V/5V Quelle aus USB + Serial)
+*  FTDI USB-RS232-Schnittstelle (3.3V/5V Quelle aus USB + Serial)
 
