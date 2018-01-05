@@ -33,7 +33,7 @@ Preis ca. 17,50 Euro (Stand 05.01.2018)
 * [PPD42NS (**altes Modell** des Staubsensors)](http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=ppd42ns&CatId=523)  
 Preis ca. 4,00 Euro (Stand 05.01.2018)
 
-* [DHT22/AM2302 (Temperatur/Luftfeuchte, **optional**)] (http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523)
+* [DHT22/AM2302 (Temperatur/Luftfeuchte, **optional**)](http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523)
 Preis ca. 2,40 Euro (Stand 05.01.2018)
   
 * [**Dupont-Kabel 4-adrig**, female-female, ca. 20cm als Verbindung NodeMCU zu den Sensoren](https://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html)
