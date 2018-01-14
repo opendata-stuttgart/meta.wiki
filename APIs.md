@@ -25,7 +25,7 @@ https://github.com/opendata-stuttgart/meta/issues/69#issuecomment-314222830
 
 ### InfluxDB
 InfluxDB ist eine spezielle Datenbank für zeitbasierte Messungen oder Events. Ist ein eigener InfluxDB-Server vorhanden, können die Daten des Sensors auch direkt an diesen geschickt werden. 
-Die Voreinstellungen müssen für eigene Anwendung entsprechend angepasst werden. (Server, Port, Pfad, Benutzer)<br>
+Die Voreinstellungen müssen für eigene Anwendung entsprechend angepasst werden. (Server, Port, Pfad, Benutzer) Dabei muss beim Server lediglich die Adresse, ohne Zusätze wie HTTP oder HTTPS eingegeben werden, wobei letzteres eh nicht unterstützt wird. <br>
 Weitergehende Infos zu InfluxDB<br>
 https://www.influxdata.com/
   
