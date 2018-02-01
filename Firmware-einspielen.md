@@ -53,7 +53,7 @@ Je nach Version der Arduino-IDE kann sich die Version des ESPTools unterscheiden
 
 * Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünschten Port anschließt und danach die Arduino IDE startet. Unter 'Werkzeuge -> Port' sind die verfügbaren Port zu sehen, meist ist recht einfach der Port mit der NodeMCU erkennbar. Einen Port auswählen und dann 'Werkzeuge -> Boardinformationen holen' ausführen. Ist der richtige Port gewählt, erscheinen Codes bei VID und PID. Die IDE danach wieder schließen, da sonst dieser Port blockiert ist.  
 
-###Löschen der Konfiguration:  
+### Löschen der Konfiguration:  
   
 Variante 1:  
 
