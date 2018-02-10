@@ -45,6 +45,7 @@ Unter Android sieht dies z.B. so aus:
 ![Android über Einstellungen->WLAN](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/WLAN%20Auswahl%202.png)  
   
 HINWEIS: Die folgenden Schritte sollten dann zeitnah nach dem Verbinden mit dem Sensor vorgenommen werden. Nach ca. 5 Minuten schaltet sich der Access Point für die Konfigurationsseite ab, um unberechtigte Zugriffe zu vermeiden.  
+Falls die Verbindung sofort wieder getrennt wird muss evtl. unter Verbindungen-WLAN-Erweitert die Option Intelligenter Netzwechsel (englisch Smart network switch) deaktiviert werden.  
   
 Nach dem Verbinden mit dem WLAN kann die Konfigurationsseite im Browser über die Adresse http://192.168.4.1/ geöffnet werden. Es sollte die folgende Seite angezeigt werden, auf der auch noch einmal die Chip-ID erscheint (spätestens jetzt notieren für den Eintrag in der Datenbank):  
 ![Startseite WifiKonfig](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/Startbild%20WLAN%20Config.png)  
