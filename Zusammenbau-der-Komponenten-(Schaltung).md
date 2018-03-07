@@ -1,6 +1,6 @@
 vorherige Seite: [Firmware einspielen](/opendata-stuttgart/meta/wiki/Firmware-einspielen) - nächste Seite: [Zusammenbau der Komponenten (Montage Einzelteile)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))  
   
-Diese Anleitung bezieht sich auf Version 3 der NodeMCU. Für die Versionen 1 und 2 sind als VU und G die Anschlüsse VIN und GND neben dem MicroUSB-Anschluß zu nutzen.   
+Diese Anleitung bezieht sich auf Version 3 der NodeMCU ([Hinweise zur Identifikation der NodeMCU Version](https://github.com/opendata-stuttgart/sensors-software/blob/master/BeginnersGuide/Guide.md#identifizieren-des-nodemcus)). Für die Versionen 1 und 2 sind als VU und G die Anschlüsse VIN und GND neben dem MicroUSB-Anschluß zu nutzen.   
   
 Für die Montage der einzelnen Komponenten empfehlen sich Dupont-Kabel mit ca. 20 cm Länge (siehe Bestellliste).
  
