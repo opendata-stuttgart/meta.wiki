@@ -4,16 +4,16 @@ vorherige Seite: [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezug
 Das Betriebssystem des Rechners, welches zum Übertragen ("flashen") des Sensors-Programms ("Firmware") auf den NodeMCU verwendet wird, benötigt einen Treiber / ein Modul um mit dem NodeMCU kommunizieren zu können. Der Rechner kommuniziert mit dem USB2Serial Chip, welcher auf der NodeMCU verbaut ist. Je nach Version des NodeMCU muss ein entsprechender Treiber installiert sein. Bei Linux Betriebssystemen ist in der Regel bereits ein passender Treiber vorhanden.
 
 ### Identifizieren der Version des NodeMCU
-NodeMCU umdrehen und schauen, ob da `CP2102` oder `CH340G` steht. Ist alternativ auch (mit einer Lupe) auf einem der Chips auf dem NodeMCU zu finden.
+Wenn man die Version der vorliegenden NodeMCU nicht kennt, kann man sie umdrehen und nachschauen, ob da `CP2102` oder `CH340G` steht. Der Schriftzug ist alternativ auch (mit einer Lupe) auf einem der Chips auf dem NodeMCU zu finden.
 
 [comment]: # "CP2102 und CH340G sind jeweils UART zu USB Transciever"
 
-#### CP2102 (NodeMCU v2)
+### Für CP2102 (NodeMCU v2)
 CP210x USB TO UART Bridge Treiber
 
 * [Treiber für Mac / Win](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
 
-#### CH340G (NodeMCU v3)
+### Für CH340G (NodeMCU v3)
 CH340G Bridge Treiber
 
 * [Treiberseite des Herstellers (chinesisch)](http://www.wch.cn/download/CH341SER_ZIP.html)
