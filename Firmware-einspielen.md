@@ -36,6 +36,15 @@ Es werden im Folgenden zwei Varianten beschrieben, mit denen sich dir Firmware a
 3. Arduino IDE beenden.
 
 *Fortsetzung siehe Variante...*
+
+### Port identifizieren
+Die Kommunikation zwischen Rechner und NodeMCU erfolgt über einen Anschluss ("Port"), welcher vom Betriebssystem unter einem bestimmten Namen angesprochen wird. Den Namen des Ports muss man wissen um die Software übertragen zu können.
+
+Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünschten Port anschließt und danach die Arduino IDE startet. Unter 'Werkzeuge → Port' sind die verfügbaren Port zu sehen, meist ist recht einfach der Port mit der NodeMCU erkennbar. Einen Port auswählen und dann 'Werkzeuge -> Boardinformationen holen' ausführen. Ist der richtige Port gewählt, erscheinen Codes in der Statusleiste der IDE bei `VID` und `PID`. Die IDE danach wieder schließen, da sonst dieser Port blockiert ist.  
+
+* MAC: Beim `CP2102` wäre das auf der `/dev/cu.SLAB_USBTOUART`, für den `CH340G` ist es der Port `/dev/cu.wchusbserialXXXXXXXX`.
+* Windows: Windows `COM3`. Wenn dies nicht der richtige ist, dann einfach den nächsten in der Liste auswählen.
+* Linux: `/dev/ttyUSB0`
   
 ### Variante 1 "Arduino IDE"
 In dieser Anleitung werden die Schritte gezeigt, um die Arduino IDE für den ESP8266 vorzubereiten.
@@ -57,7 +66,6 @@ In dieser Variante wird die Firmware per Kommandozeile hochgeladen. Die Arduino 
 6. Bitte im folgenden Schritt beachten: Je nach Version der Arduino-IDE kann sich die Version des ESPTools unterscheiden. In unserem Beispiel war Version 0.4.12 aktuell. Gegebenenfalls muss dann im Pfad die Versionsnummer angepasst werden:
     * Windows: `"%USERPROFILE%\AppData\Local\Arduino15\packages\esp8266\tools\esptool\0.4.12\esptool.exe" -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf "_Pfad_zur_heruntergeladenen_Firmwaredatei_"` (der Port hinter `-cp` muss gegebenenfalls angepasst werden, die Anführungszeichen sollten mit eingegeben werden)  
     * Linux/MacOS: `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.12/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/cu.wchusbserial1410 -cf _Pfad_zur_heruntergeladenen_Firmwaredatei_` (der Port hinter `-cp` muss gegebenenfalls angepasst werden). Eventuell muss man dies als root ausführen. Dann muss im Pfad `~/` durch das Home-Verzeichnis ersetzt werden. Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) ein Skript, das auch die Konfiguration löschen kann (s.u.).
-7. Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünschten Port anschließt und danach die Arduino IDE startet. Unter 'Werkzeuge -> Port' sind die verfügbaren Port zu sehen, meist ist recht einfach der Port mit der NodeMCU erkennbar. Einen Port auswählen und dann 'Werkzeuge -> Boardinformationen holen' ausführen. Ist der richtige Port gewählt, erscheinen Codes bei VID und PID. Die IDE danach wieder schließen, da sonst dieser Port blockiert ist.  
 
 ## Löschen der Konfiguration:  
 ### Variante 1
