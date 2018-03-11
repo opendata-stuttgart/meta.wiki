@@ -1,7 +1,7 @@
 vorherige Seite: [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile) - nächste Seite: [Zusammenbau der Komponenten (Schaltung)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
 
 ## USB2serial Treiber installieren
-Das Betriebssystem des Rechners, welches zum Übertragen ("flashen") des Sensors-Programms ("Firmware") benötigt einen Treiber / ein Modul um mit dem NodeMCU kommunizieren zu können. Der Rechner kommuniziert mit dem USB2Serial Chip, welcher auf der NodeMCU verbaut ist. Je nach Version des NodeMCU muss ein entsprechender Treiber installiert sein. Bei Linux Betriebssystemen ist in der Regel bereits ein passender Treiber vorhanden.
+Das Betriebssystem des Rechners, welches zum Übertragen ("flashen") des Sensors-Programms ("Firmware") auf den NodeMCU verwendet wird, benötigt einen Treiber / ein Modul um mit dem NodeMCU kommunizieren zu können. Der Rechner kommuniziert mit dem USB2Serial Chip, welcher auf der NodeMCU verbaut ist. Je nach Version des NodeMCU muss ein entsprechender Treiber installiert sein. Bei Linux Betriebssystemen ist in der Regel bereits ein passender Treiber vorhanden.
 
 ### Identifizieren der Version des NodeMCU
 NodeMCU umdrehen und schauen, ob da `CP2102` oder `CH340G` steht. Ist alternativ auch (mit einer Lupe) auf einem der Chips auf dem NodeMCU zu finden.
@@ -25,32 +25,39 @@ Nach der Installation der Treiber Rechner neu starten.
 
 Bemerkung für MacOS 10.9 oder neuer: Wenn ein nicht-signierter Treiber installiert wird, muss dies in MacOS explizit erlaubt werden. Eine gute Beschreibung gibt es bei [tzapu.com](https://tzapu.com/making-ch340-ch341-serial-adapters-work-under-el-capitan-os-x/)
 
-## Firmware einspielen und Konfiguration löschen
+## Firmware einspielen
   
 **Achtung:** Für das Flashen (Aufspielen des Sensor-Programms) der NodeMCU ein USB-Kabel mit nicht mehr als 1m Länge benutzen.  
+
+Es werden im Folgenden zwei Varianten beschrieben, mit denen sich dir Firmware auf den NodeMCU übertragen lassen. Beide beginnen mit den gleichen Schritten:
+
+1. [Arduino IDE](https://www.arduino.cc/en/Main/Software) downloaden und installieren.
+2. Erweiterung für ESP8266 nach [Anleitung](https://github.com/esp8266/Arduino) installieren.
+3. Arduino IDE beenden.
+
+*Fortsetzung siehe Variante...*
   
-### Variante 1
-Anstelle den ESP8266 oder NodeMCU mit dem Terminal zu programmieren, kann die Arduino IDE genutzt werden. In dieser Anleitung werden die Schritte gezeigt, um die Arduino IDE für den ESP8266 vorzubereiten.
+### Variante 1 "Arduino IDE"
+In dieser Anleitung werden die Schritte gezeigt, um die Arduino IDE für den ESP8266 vorzubereiten.
 
-* [Arduino IDE](https://www.arduino.cc/en/Main/Software) downloaden und installieren.
-* Erweiterung für ESP8266 nach [Anleitung](https://github.com/esp8266/Arduino) installieren.
-* In der IDE unter "Werkzeuge -> Board: ..." "NodeMCU 1.0 (ESP-12E Module)" auswählen.
-* Die `bin`-Dateien der zu installierenden [Firmware](https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware) in ein Verzeichnis kopieren. Achtung, GitHub zeigt im Browser zunächst eine HTML-Version an, zuerst oben rechts über dem Sourcecode auf "Raw" klicken, dann das Ergebnis speichern.  
-* Alle [in der Readme.md aufgelisteten Bibliotheken](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Readme.md#ben%C3%B6tigte-software-in-klammern-getestete-version-und-die-art-der-lizenz) installieren. Dabei auf die angegebenen Versionen achten!
-* Die Datei `ext_def.h` an die eigenen Anforderungen anpassen (WLAN-Einstellungen, Sensoren, wohin mit den Daten, ...)  
-* Nach einem Neustart der IDE sollte sich die `.INO`-Datei ohne Fehlermeldung auf die NodeMCU hochladen lassen.  
+4. Arduino IDE starten (die IDE soll nach der Installation der Erweiterungen neu gestartet werden).
+5. In der IDE unter "Werkzeuge -> Board: ..." auswählen: 
+    - NodeMCU 0.9 (ESP-12 Module) **für NodeMCU v1**
+    - NodeMCU 1.0 (ESP-12E Module) **für NodeMCU v2 und v3**
+6. Die `bin`-Dateien der zu installierenden [Firmware](https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware) in ein Verzeichnis kopieren. Achtung, GitHub zeigt im Browser zunächst eine HTML-Version an, zuerst oben rechts über dem Sourcecode auf "Raw" klicken, dann das Ergebnis speichern.  
+7. Alle [in der Readme.md aufgelisteten Bibliotheken](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Readme.md#ben%C3%B6tigte-software-in-klammern-getestete-version-und-die-art-der-lizenz) installieren. Dabei auf die angegebenen Versionen achten!
+8. Die Datei `ext_def.h` an die eigenen Anforderungen anpassen (WLAN-Einstellungen, Sensoren, wohin mit den Daten, ...)  
+9. Nach einem Neustart der IDE sollte sich die `.INO`-Datei ohne Fehlermeldung auf die NodeMCU hochladen lassen.  
 
-### Variante 2
-* [Arduino IDE](https://www.arduino.cc/en/Main/Software) downloaden und installieren.
-* Erweiterung für ESP8266 nach [Anleitung](https://github.com/esp8266/Arduino) installieren.
-* Arduino IDE beenden.
-* Download der [fertig übersetzten Firmware](https://www.madavi.de/sensor/update/data/latest.bin)
-* Unter Windows die Kommandozeile, unter Linux/MacOS ein Terminal öffnen 
-* Bitte im folgenden Schritt beachten: \
-Je nach Version der Arduino-IDE kann sich die Version des ESPTools unterscheiden. In unserem Beispiel war Version 0.4.12 aktuell. Gegebenenfalls muss dann im Pfad die Versionsnummer angepasst werden.  
-* Windows: `"%USERPROFILE%\AppData\Local\Arduino15\packages\esp8266\tools\esptool\0.4.12\esptool.exe" -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf "_Pfad_zur_heruntergeladenen_Firmwaredatei_"` (der Port hinter `-cp` muss gegebenenfalls angepasst werden, die Anführungszeichen sollten mit eingegeben werden)  
-* Linux/MacOS: `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.12/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/cu.wchusbserial1410 -cf _Pfad_zur_heruntergeladenen_Firmwaredatei_` (der Port hinter `-cp` muss gegebenenfalls angepasst werden). Eventuell muss man dies als root ausführen. Dann muss im Pfad `~/` durch das Home-Verzeichnis ersetzt werden. Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) ein Skript, das auch die Konfiguration löschen kann (s.u.).
-* Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünschten Port anschließt und danach die Arduino IDE startet. Unter 'Werkzeuge -> Port' sind die verfügbaren Port zu sehen, meist ist recht einfach der Port mit der NodeMCU erkennbar. Einen Port auswählen und dann 'Werkzeuge -> Boardinformationen holen' ausführen. Ist der richtige Port gewählt, erscheinen Codes bei VID und PID. Die IDE danach wieder schließen, da sonst dieser Port blockiert ist.  
+### Variante 2 "Kommandozeile"
+In dieser Variante wird die Firmware per Kommandozeile hochgeladen. Die Arduino IDE muss trotzdem installiert sein.
+
+4. Download der [fertig übersetzten Firmware](https://www.madavi.de/sensor/update/data/latest.bin)
+5. Unter Windows die Kommandozeile, unter Linux/MacOS ein Terminal öffnen 
+6. Bitte im folgenden Schritt beachten: Je nach Version der Arduino-IDE kann sich die Version des ESPTools unterscheiden. In unserem Beispiel war Version 0.4.12 aktuell. Gegebenenfalls muss dann im Pfad die Versionsnummer angepasst werden:
+    * Windows: `"%USERPROFILE%\AppData\Local\Arduino15\packages\esp8266\tools\esptool\0.4.12\esptool.exe" -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf "_Pfad_zur_heruntergeladenen_Firmwaredatei_"` (der Port hinter `-cp` muss gegebenenfalls angepasst werden, die Anführungszeichen sollten mit eingegeben werden)  
+    * Linux/MacOS: `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.12/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/cu.wchusbserial1410 -cf _Pfad_zur_heruntergeladenen_Firmwaredatei_` (der Port hinter `-cp` muss gegebenenfalls angepasst werden). Eventuell muss man dies als root ausführen. Dann muss im Pfad `~/` durch das Home-Verzeichnis ersetzt werden. Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) ein Skript, das auch die Konfiguration löschen kann (s.u.).
+7. Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünschten Port anschließt und danach die Arduino IDE startet. Unter 'Werkzeuge -> Port' sind die verfügbaren Port zu sehen, meist ist recht einfach der Port mit der NodeMCU erkennbar. Einen Port auswählen und dann 'Werkzeuge -> Boardinformationen holen' ausführen. Ist der richtige Port gewählt, erscheinen Codes bei VID und PID. Die IDE danach wieder schließen, da sonst dieser Port blockiert ist.  
 
 ## Löschen der Konfiguration:  
 ### Variante 1
