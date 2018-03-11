@@ -47,16 +47,23 @@ Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünsch
 * Linux: `/dev/ttyUSB0`
   
 ### Variante 1 "Arduino IDE"
-In dieser Anleitung werden die Schritte gezeigt, um die Arduino IDE für den ESP8266 vorzubereiten.
+In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firmware selber zu kompilieren zu übertragen.
 
 4. Arduino IDE starten (die IDE soll nach der Installation der Erweiterungen neu gestartet werden).
+7. Alle [in der Readme.md aufgelisteten Bibliotheken](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Readme.md#ben%C3%B6tigte-software-in-klammern-getestete-version-und-die-art-der-lizenz) installieren. *Dabei auf die angegebenen Versionen achten.*
 5. In der IDE unter <kbd>Werkzeuge</kbd> → <kbd>Board: ...</kbd> auswählen: 
     - <kbd>NodeMCU 0.9 (ESP-12 Module)</kbd> für NodeMCU v1
     - <kbd>NodeMCU 1.0 (ESP-12E Module)</kbd> für NodeMCU v2 und v3
-6. Die `bin`-Dateien der zu installierenden [Firmware](https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware) in ein Verzeichnis kopieren. Achtung, GitHub zeigt im Browser zunächst eine HTML-Version an, zuerst oben rechts über dem Sourcecode auf <kbd>Raw</kbd> klicken, dann das Ergebnis speichern.  
-7. Alle [in der Readme.md aufgelisteten Bibliotheken](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Readme.md#ben%C3%B6tigte-software-in-klammern-getestete-version-und-die-art-der-lizenz) installieren. Dabei auf die angegebenen Versionen achten!
+6. Spätestens jetzt NodeMCU per USB-Kabel anschließen und den Port auswählen: <kbd>Werkzeuge</kbd> → <kbd>Port</kbd>.
+6. Quelltext in ein Verzeichnis auf dem Rechner kopieren. Den [Quelltext][] bekommt man am einfachsten, in dem man das [Repository][] klont oder das [Repository als Archiv][] herunterlädt und entpackt. Alternativ können alle Dateien aus dem [Quelltext][]-Verzeichnis einzeln in ein lokales Verzeichnis kopiert werden.
+*Tipp: um den Code von einzelnen Dateien über das GitHub Webinterface besser zu kopieren jeweils auf <kbd>RAW</kbd> Button klicken*
+8. Als nächstes das sogenannte Sketch (`INO`) Datei in der Arduino IDE öffnen.
 8. Die Datei `ext_def.h` an die eigenen Anforderungen anpassen (WLAN-Einstellungen, Sensoren, wohin mit den Daten, ...)  
-9. Nach einem Neustart der IDE sollte sich die `.INO`-Datei ohne Fehlermeldung auf die NodeMCU hochladen lassen.  
+9. NodeMCU flashen: Im Menü <kbd>Sketch</kbd> → <kbd>Hochladen</kbd> klicken.
+
+[Quelltext]: https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware
+[Repository]: https://github.com/opendata-stuttgart/sensors-software/
+[Repository als Archiv]: https://github.com/opendata-stuttgart/sensors-software/archive/master.zip
 
 ### Variante 2 "Kommandozeile"
 In dieser Variante wird die Firmware per Kommandozeile hochgeladen. Die Arduino IDE muss trotzdem installiert sein.
