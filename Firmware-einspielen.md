@@ -32,7 +32,7 @@ Bemerkung für MacOS 10.9 oder neuer: Wenn ein nicht-signierter Treiber installi
 Es werden im Folgenden zwei Varianten beschrieben, mit denen sich dir Firmware auf den NodeMCU übertragen lassen. Beide beginnen mit den gleichen Schritten:
 
 1. [Arduino IDE](https://www.arduino.cc/en/Main/Software) downloaden und installieren.
-2. Erweiterung für ESP8266 nach [Anleitung](https://github.com/esp8266/Arduino) installieren.
+2. Erweiterung für ESP8266 gemäß [Anleitung zur Installation mit Boards Manager](https://github.com/esp8266/Arduino#installing-with-boards-manager) installieren.
 3. Arduino IDE beenden.
 
 *Fortsetzung siehe Variante...*
@@ -60,6 +60,7 @@ In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firm
 8. Als nächstes das sogenannte Sketch (`INO`) Datei in der Arduino IDE öffnen.
 8. Die Datei `ext_def.h` an die eigenen Anforderungen anpassen (WLAN-Einstellungen, Sensoren, wohin mit den Daten, ...)  
 9. NodeMCU flashen: Im Menü <kbd>Sketch</kbd> → <kbd>Hochladen</kbd> klicken.
+<p align="center"><img src="https://github.com/opendata-stuttgart/sensors-software/raw/deployed-version-11-2015/BeginnersGuide/img/Uberspielen.jpg" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>
 
 [Quelltext]: https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware
 [Repository]: https://github.com/opendata-stuttgart/sensors-software/
