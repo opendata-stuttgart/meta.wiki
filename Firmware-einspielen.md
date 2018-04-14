@@ -59,8 +59,15 @@ In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firm
 *Tipp: um den Code von einzelnen Dateien über das GitHub Webinterface besser zu kopieren jeweils auf <kbd>RAW</kbd> Button klicken*
 8. Als nächstes das sogenannte Sketch (`INO`) Datei in der Arduino IDE öffnen.
 8. Die Datei `ext_def.h` an die eigenen Anforderungen anpassen (WLAN-Einstellungen, Sensoren, wohin mit den Daten, ...)  
-9. NodeMCU flashen: Im Menü <kbd>Sketch</kbd> → <kbd>Hochladen</kbd> klicken.
-<p align="center"><img src="https://github.com/opendata-stuttgart/sensors-software/raw/deployed-version-11-2015/BeginnersGuide/img/Uberspielen.jpg" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>
+9. NodeMCU flashen: Im Menü <kbd>Sketch</kbd> → <kbd>Hochladen</kbd> klicken. <p align="center"><img src="https://github.com/opendata-stuttgart/sensors-software/raw/deployed-version-11-2015/BeginnersGuide/img/Uberspielen.jpg" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>Die folgende Fehlermeldung kann bedeuten, dass der Arduino IDE die Berechtigung für den Zugriff auf den USB-Port fehlt: 
+    ```
+    An error occurred while uploading the sketch
+    error: cannot access /dev/ttyUSB0
+    
+    error: espcomm_open failed
+    error: espcomm_upload_mem failed
+    ```
+    In diesem Fall kann z.B. die Variante 2 mit dem erzeugten Kompilat, unter Verwendung von `sudo`, verwendet werden.
 
 [Quelltext]: https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware
 [Repository]: https://github.com/opendata-stuttgart/sensors-software/
