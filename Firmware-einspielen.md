@@ -84,7 +84,11 @@ In dieser Variante wird die Firmware per Kommandozeile hochgeladen. Die Arduino 
       * `$PFAD_ZU_ESPTOOL` der Pfad zum ESP Tool ist (z.B. `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` oder `~/.arduino15/packages/esp8266/tools/esptool/0.4.13/esptool`)
       * `$USBPORT` der Pfad zum USB-Port ist (z.B. `/dev/cu.wchusbserial1410` oder `/dev/ttyUSB0`) 
       * `$BINARY` der Pfad zum Kompilat ist (z.B. `latest.bin` oder `sensors-software/airrohr-firmware/airrohr-firmware.ino.nodemcu.bin`)
-      * Eventuell muss man dies als root ausführen. Dann muss im Pfad `~` durch das Home-Verzeichnis (z.B. `/home/MaxMustermann`) ersetzt werden.
+      * Eventuell muss man dies als root ausführen. Dann muss im Pfad `~` durch das Home-Verzeichnis (z.B. `/home/MaxMustermann`) ersetzt werden.  
+      * Der zusammengesetzte Aufruf kann dann so aussehen:
+        * `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.13/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/cu.wchusbserial1410 -cf latest.bin`  
+        _oder_
+        * `sudo /home/dhebbeker/.arduino15/packages/esp8266/tools/esptool/0.4.12/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/ttyUSB0 -cf airrohr-firmware.ino.nodemcu.bin`
 
 Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) ein Skript, das auch die Konfiguration löschen kann (s.u.).
 
