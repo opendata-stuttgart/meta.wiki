@@ -45,7 +45,20 @@ Den passenden Port erfährt man zum Beispiel, indem man die NodeMCU am gewünsch
 * MAC: Beim `CP2102` wäre das auf der `/dev/cu.SLAB_USBTOUART`, für den `CH340G` ist es der Port `/dev/cu.wchusbserialXXXXXXXX`.
 * Windows: Windows `COM3`. Wenn dies nicht der richtige ist, dann einfach den nächsten in der Liste auswählen.
 * Linux: `/dev/ttyUSB0`
-  
+
+### Benutzerrechte auf USB-Port unter Linux
+
+Die folgende Fehlermeldung kann bedeuten, dass der Arduino IDE bzw. dem ESP-Tool die Berechtigung für den Zugriff auf den USB-Port fehlt: 
+```
+An error occurred while uploading the sketch
+error: cannot access /dev/ttyUSB0
+    
+error: espcomm_open failed
+error: espcomm_upload_mem failed
+```
+
+Für den Fall, dass die Zugriffsrechte fehlen, kann es helfen den Benutzer zur entsprechenden Benutzergruppe hinzuzufügen (`sudo usermod -a -G dialout $USER`) und den Benutzer neu anmelden.
+
 ### Variante 1 "Arduino IDE"
 In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firmware selber zu kompilieren zu übertragen.
 
@@ -59,15 +72,7 @@ In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firm
 *Tipp: um den Code von einzelnen Dateien über das GitHub Webinterface besser zu kopieren jeweils auf <kbd>RAW</kbd> Button klicken*
 8. Als nächstes das sogenannte Sketch (`INO`) Datei in der Arduino IDE öffnen.
 8. Die Datei `ext_def.h` an die eigenen Anforderungen anpassen (WLAN-Einstellungen, Sensoren, wohin mit den Daten, ...)  
-9. NodeMCU flashen: Im Menü <kbd>Sketch</kbd> → <kbd>Hochladen</kbd> klicken. <p align="center"><img src="https://github.com/opendata-stuttgart/sensors-software/raw/deployed-version-11-2015/BeginnersGuide/img/Uberspielen.jpg" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>Die folgende Fehlermeldung kann bedeuten, dass der Arduino IDE die Berechtigung für den Zugriff auf den USB-Port fehlt: 
-    ```
-    An error occurred while uploading the sketch
-    error: cannot access /dev/ttyUSB0
-    
-    error: espcomm_open failed
-    error: espcomm_upload_mem failed
-    ```
-    In diesem Fall kann z.B. die Variante 2 mit dem erzeugten Kompilat, unter Verwendung von `sudo`, verwendet werden.
+9. NodeMCU flashen: Im Menü <kbd>Sketch</kbd> → <kbd>Hochladen</kbd> klicken. <p align="center"><img src="https://github.com/opendata-stuttgart/sensors-software/raw/deployed-version-11-2015/BeginnersGuide/img/Uberspielen.jpg" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>
 
 [Quelltext]: https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware
 [Repository]: https://github.com/opendata-stuttgart/sensors-software/
@@ -88,7 +93,7 @@ In dieser Variante wird die Firmware per Kommandozeile hochgeladen. Die Arduino 
       * Der zusammengesetzte Aufruf kann dann so aussehen:
         * `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.13/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/cu.wchusbserial1410 -cf latest.bin`  
         _oder_
-        * `sudo /home/dhebbeker/.arduino15/packages/esp8266/tools/esptool/0.4.12/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/ttyUSB0 -cf airrohr-firmware.ino.nodemcu.bin`
+        * `~/.arduino15/packages/esp8266/tools/esptool/0.4.12/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/ttyUSB0 -cf airrohr-firmware.ino.nodemcu.bin`
 
 Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) ein Skript, das auch die Konfiguration löschen kann (s.u.).
 
