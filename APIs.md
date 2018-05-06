@@ -56,7 +56,7 @@ BMP180: value_types: temperature, pressure; X-Pin: 3
 BME280: value_types: temperature, humidity, pressure; X-Pin: 11  
 PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1 
   
-  
+Die Adresse des API-Endpunkts zum Abliefern der Daten ist https://api.luftdaten.info/v1/push-sensor-data/ (bzw. https://api-rrd.madavi.de/data.php fuer Madavi.de).
   
 ### Accessing the API data:
 
