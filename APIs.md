@@ -23,6 +23,9 @@ Das speichert die gelieferten Daten in einer täglichen .csv-Datei ab. Die Daten
 Issue #69 gibt weitere Hinweise und Codebeispiele für PHP: <br>
 https://github.com/opendata-stuttgart/meta/issues/69#issuecomment-314222830
 
+Noch ein Beispiel: ein Python Script als Systemd Service empfängt die Daten und sendet sie an Domoticz: <br>
+https://github.com/joba-1/airrohr2domoticz
+
 ### InfluxDB
 InfluxDB ist eine spezielle Datenbank für zeitbasierte Messungen oder Events. Ist ein eigener InfluxDB-Server vorhanden, können die Daten des Sensors auch direkt an diesen geschickt werden. 
 Die Voreinstellungen müssen für eigene Anwendung entsprechend angepasst werden. (Server, Port, Pfad, Benutzer) Dabei muss beim Server lediglich die Adresse, ohne Zusätze wie HTTP oder HTTPS eingegeben werden, wobei letzteres eh nicht unterstützt wird. <br>
