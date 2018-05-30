@@ -1,4 +1,8 @@
-vorherige Seite: [Zusammenbau der Komponenten (Schaltung)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung)) - nächste Seite: [Sensor-Konfiguration](/opendata-stuttgart/meta/wiki/Konfiguration-der-Sensoren)  
+[EN](EN-Assembly-of-parts)
+
+| vorherige Seite | nächste Seite |
+|---|---|
+|[Zusammenbau der Komponenten (Schaltung)](Zusammenbau-der-Komponenten-(Schaltung))|[Sensor-Konfiguration](Konfiguration-der-Sensoren)  
   
 Diese Teile sollten vorhanden sein (hier mit DHT22):  
   
