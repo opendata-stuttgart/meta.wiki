@@ -29,6 +29,9 @@ Liste ähnlicher Projekte zur Messung der Luftbelastung
 * [Distributed Air Quality Monitoring (Using Taxis!)](https://www.hackster.io/james-puderer/distributed-air-quality-monitoring-using-taxis-69647e) von [James Puderer](https://twitter.com/jhpuderer) 
 * Honeywell HPM, Rpi, WiFi hotspot, GPS, BME280 
 
+**Openair Project**
+* Website http://www.openair-project.org/
+
 **PurpleAir**
 * [Website](https://www.purpleair.com/), [Map](https://www.purpleair.com/map) 
 * [PMS5003](http://www.aqmd.gov/aq-spec/product/purpleair-pa-ii), [ESP8266 (Wifi), BME280](https://www.purpleair.com/sensors) 
