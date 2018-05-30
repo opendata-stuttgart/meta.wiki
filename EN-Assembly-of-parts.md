@@ -10,11 +10,11 @@ These components should be at hand (example with DHT22):
   
 Connect SDS011 and DHT22 with NodeMCU:
 * After connecting the jumper cables, it might be best to secure them with tape. 
-* In this example the DHT22 is connected to 5V (spec 3.2V-5V) which has proven to be more sucessful because of the deviating manufacturing quality of the DHT22. And for this sort of configuration the jumper cables have to be combined. Alternatively the DHT22 can be connected to 3.3V as described in the original plans. 
+* In this example the DHT22 is connected to 5V (spec 3.2V-5V) which has proven to be more successful because of deviating manufacturing quality. And in this depicted example the jumper cables were combined. Alternatively the DHT22 can be connected to 3.3V as described in the original plans. 
   
 ![Connect SDS011 and DHT22 to NodeMCU](/opendata-stuttgart/meta/raw/master/images/zusammenbau/2_-_Sensoren_an_NodeMCU_anschliessen.jpg)  
  
-Attach NodeMCU to SDS011 with a cable tie as shown and it pull tight. Connect the plastic tubing with the diameter of 6mm and of approx. 20cm length with the SDS011. 
+Attach NodeMCU to SDS011 with a cable tie as shown and it pull tight. Connect the plastic tubing with a diameter of 6mm and of approx. 20cm length with the SDS011. 
   
 ![Tie NodeMCU SDS011 together](/opendata-stuttgart/meta/raw/master/images/zusammenbau/3_-_SDS011_und_NodeMCU_zusammensetzen.jpg)  
 
@@ -26,6 +26,6 @@ Fit the two pipe bends together:
   
 ![Fit the piping](/opendata-stuttgart/meta/raw/master/images/zusammenbau/5_-_die_beiden_Rohre_zusammenstecken.jpg) 
 
-Cut the excess of the plastic tubing to the length of the pipe. 
+Cut the excess of the plastic tubing flush to the length of the pipe. 
  
 
