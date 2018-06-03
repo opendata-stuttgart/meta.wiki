@@ -1,4 +1,8 @@
-vorherige Seite: [Firmware einspielen](/opendata-stuttgart/meta/wiki/Firmware-einspielen) - nächste Seite: [Zusammenbau der Komponenten (Montage Einzelteile)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))  
+Language: [EN](EN-Assembly-of-components-(circuit))
+
+| vorherige Seite | nächste Seite |
+|---|---|
+|[Firmware einspielen](Firmware-einspielen)|[Zusammenbau der Komponenten (Montage Einzelteile)](Zusammenbau-der-Komponenten-(Montage-Einzelteile))|
   
 Diese Anleitung bezieht sich auf Version 3 der NodeMCU ([Hinweise zur Identifikation der NodeMCU Version](https://github.com/opendata-stuttgart/meta/wiki/Firmware-einspielen#identifizieren-der-version-des-nodemcu)). Für die Versionen 1 und 2 sind als VU und G die Anschlüsse VIN und GND neben dem MicroUSB-Anschluß zu nutzen.   
   
