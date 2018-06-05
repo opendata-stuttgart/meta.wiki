@@ -2,9 +2,9 @@ Language: [DE](Zusammenbau-der-Komponenten-(Schaltung))
 
 |Previous page|Next page|
 |---|---|
-|[Installing Firmware](EN-Installing-Firmware)|[Assembly of parts](EN-Assembly-of-parts)|
+|[Installing firmware](EN-Installing-firmware)|[Assembly of parts](EN-Assembly-of-parts)|
 
-These instructions are for Version 3 of the NodeMCU (`todo: link to previous article`). In Version 1 and Version 2  you have to use _VIN_ and _GND_ next to the MicroUSB connection, instead of _VU_ and _G_. 
+These instructions are for Version 3 of the NodeMCU (identification described in [previous article](EN-Installing-firmware)). In Version 1 and Version 2  you have to use _VIN_ and _GND_ next to the MicroUSB connection, instead of _VU_ and _G_. 
 
 **!! Important !! Firmware has to be installed before using the SDS011.** Only then will the outputs have defined levels. 
 
