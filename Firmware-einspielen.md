@@ -1,4 +1,8 @@
-vorherige Seite: [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile) - nächste Seite: [Zusammenbau der Komponenten (Schaltung)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
+Language: [EN](EN-Installing-firmware)
+
+| vorherige Seite | nächste Seite |
+|---|---|
+|[Bezugsquellen Einzelteile](Bezugsquellen-Einzelteile)|[Zusammenbau der Komponenten (Schaltung)](Zusammenbau-der-Komponenten-(Schaltung))|
 
 ## USB2serial Treiber installieren
 Das Betriebssystem des Rechners, welches zum Übertragen ("flashen") des Sensors-Programms ("Firmware") auf den NodeMCU verwendet wird, benötigt einen Treiber / ein Modul um mit dem NodeMCU kommunizieren zu können. Der Rechner kommuniziert mit dem USB2Serial Chip, welcher auf der NodeMCU verbaut ist. Je nach Version des NodeMCU muss ein entsprechender Treiber installiert sein. Bei Linux Betriebssystemen ist in der Regel bereits ein passender Treiber vorhanden.
