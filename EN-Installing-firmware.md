@@ -29,7 +29,7 @@ Restart the computer after installing the drivers. _Comment MacOS >10.9_: Unsign
   
 **Caution:** Do not use USB cables longer then 1m for uploading the firmware to NodeMCU. 
 
-We will be describing _two_ variants of installing the sensor software. For both you'll need the follow these instructions: 
+We will be describing _two_ variants of installing the sensor software. _VARIANT 1_ includes compilation of the source code, whereas with _VARIANT 2_ you use the esptool of the Arduino IDE to upload binaries. _VARIANT 2_ is recommended for beginners. For both variants you'll need the follow these instructions: 
 
 1. Download and install [Arduino IDE](https://www.arduino.cc/en/Main/Software).
 2. Install platform packages for ESP8266 with Boards Manager [following these instructions](https://github.com/esp8266/Arduino#installing-with-boards-manager).
@@ -42,11 +42,11 @@ In order to upload the firmware you will need to supply information of the USB p
 * Windows: `COM3`. If its not that port, just try the next ones in the list of available ports.
 * Linux: `/dev/ttyUSB0` or similar
 
-## VARIANT 1 "Arduion IDE"
+## VARIANT 1 "Arduino IDE"
 Here we show how to compile the firmware yourself and upload it to the NodeMCU. 
 
 4. Start Arduino IDE (after previously installing platform packages and closing it). 
-5. Install the following libraries. Compare [Readme.md]((https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Readme.md#ben%C3%B6tigte-software-in-klammern-getestete-version-und-die-art-der-lizenz) and note license: 
+5. Install the following libraries. Compare [Readme.md](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Readme.md#ben%C3%B6tigte-software-in-klammern-getestete-version-und-die-art-der-lizenz) and note license: 
 * [ArduinoJson](https://github.com/bblanchon/ArduinoJson) (5.13.1) (MIT)
 * [Adafruit Unified Sensor](https://github.com/adafruit/Adafruit_Sensor) (1.0.2) (Apache)
 * [Adafruit BMP085 library](https://github.com/adafruit/Adafruit-BMP085-Library) (1.0.0) (BSD)
@@ -63,9 +63,9 @@ Here we show how to compile the firmware yourself and upload it to the NodeMCU.
     - <kbd>NodeMCU 0.9 (ESP-12 Module)</kbd> for NodeMCU v1
     - <kbd>NodeMCU 1.0 (ESP-12E Module)</kbd> for NodeMCU v2 und v3
 7. Now connect NodeMCU via USB and select the port at <kbd>Tools</kbd> → <kbd>Port</kbd>.
-8. Copy the [source code][] to your computer. Best and most convenient method is to clone the [repository][] or download the [repository as archive][] and unpack it. Alternatively all files from the [source code][] directory can be manually copied locally. If you choose the latter, the <kbd>RAW</kbd> button might help. 
+8. Copy the [source code][] to your computer. Best and most convenient method is to clone the [repository][] or download the [repository as archive][] and unpack it. Alternatively all files from the [source code][] directory can be manually copied as well. If you _do_ choose the latter, the <kbd>RAW</kbd> button might help. 
 9. Open the sketch (`INO`) file in Arduino IDE. 
-10. Change the `ext_def.h` with your requirement (WLAN configuration, sensors, ...)  
+10. Change the `ext_def.h` to meet your requirements (WLAN configuration, sensors, ...)  
 11. Now flash the NodeMCU with the upload button (right arrow). <p align="center"><img src="https://github.com/opendata-stuttgart/sensors-software/raw/deployed-version-11-2015/BeginnersGuide/img/Uberspielen.jpg" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>
 
 [source code]: https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware
