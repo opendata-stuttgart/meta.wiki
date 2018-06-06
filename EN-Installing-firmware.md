@@ -29,7 +29,7 @@ Restart the computer after installing the drivers. _Comment MacOS >10.9_: Unsign
   
 **Caution:** Do not use USB cables longer then 1m for uploading the firmware to NodeMCU. 
 
-We will be describing _two_ variants of installing the sensor software. _VARIANT 1_ includes compilation of the source code, whereas with _VARIANT 2_ you use the esptool of the Arduino IDE to upload binaries. _VARIANT 2_ is recommended for beginners. For both variants you'll need the follow these instructions: 
+We will be describing _two_ variants of installing the sensor software. _VARIANT 1_ includes compilation of the source code, whereas with _VARIANT 2_ you use the esptool of the Arduino IDE to upload binaries. [VARIANT 2](#VARIANT-2-Command-line) is recommended as fast path or for beginners. For both variants you'll need the follow these instructions: 
 
 1. Download and install [Arduino IDE](https://www.arduino.cc/en/Main/Software).
 2. Install platform packages for ESP8266 with Boards Manager [following these instructions](https://github.com/esp8266/Arduino#installing-with-boards-manager).
@@ -42,7 +42,7 @@ In order to upload the firmware you will need to supply information of the USB p
 * Windows: `COM3`. If its not that port, just try the next ones in the list of available ports.
 * Linux: `/dev/ttyUSB0` or similar
 
-## VARIANT 1 "Arduino IDE"
+## VARIANT 1 Arduino IDE
 Here we show how to compile the firmware yourself and upload it to the NodeMCU. 
 
 4. Start Arduino IDE (after previously installing platform packages and closing it). 
@@ -66,11 +66,37 @@ Here we show how to compile the firmware yourself and upload it to the NodeMCU.
 8. Copy the [source code][] to your computer. Best and most convenient method is to clone the [repository][] or download the [repository as archive][] and unpack it. Alternatively all files from the [source code][] directory can be manually copied as well. If you _do_ choose the latter, the <kbd>RAW</kbd> button might help. 
 9. Open the sketch (`INO`) file in Arduino IDE. 
 10. Change the `ext_def.h` to meet your requirements (WLAN configuration, sensors, ...)  
-11. Now flash the NodeMCU with the upload button (right arrow). <p align="center"><img src="https://github.com/opendata-stuttgart/sensors-software/raw/deployed-version-11-2015/BeginnersGuide/img/Uberspielen.jpg" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>
+11. Now flash the NodeMCU with <kbd>Sketch</kbd> → <kbd>Upload</kbd> or the upload button (right arrow). <p align="center"><img src="https://github.com/opendata-stuttgart/sensors-software/raw/deployed-version-11-2015/BeginnersGuide/img/Uberspielen.jpg" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>
 
 [source code]: https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware
 [repository]: https://github.com/opendata-stuttgart/sensors-software/
 [repository as archive]: https://github.com/opendata-stuttgart/sensors-software/archive/master.zip
 
-( ... translation to be continued ... )
+## VARIANT 2 Command line
+In this variant we will use the command line tool _esptool_, which came with the Arduino IDE installation. 
 
+4. Download the [compiled firmware](https://www.madavi.de/sensor/update/data/latest_en.bin) in English or [another language](https://www.madavi.de/sensor/update/data/)
+5. Open a command prompt or terminal in your operating system.
+6. Paths below may differ due a different version number - also the location of the esptool might have changed with your installation:
+    * Windows: `"%USERPROFILE%\AppData\Local\Arduino15\packages\esp8266\tools\esptool\0.4.13\esptool.exe" -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf "_PATH-TO-DOWNLOADED-FIRMWARE-FILE_"` 
+      * Change the port after`-cp` to yours 
+      * Use quotation marks as documented
+    * Linux/MacOS: `$PATH-TO-ESPTOOL -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp $USBPORT -cf $BINARY` 
+      * `$PATH-TO-ESPTOOL` mit look something like `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` or `~/.arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` 
+      * `$USBPORT` might look like something like this `/dev/cu.wchusbserial1410` or `/dev/ttyUSB0` 
+      * `$BINARY` is the path to the binary, eg. `latest_en.bin` or `sensors-software/airrohr-firmware/airrohr-firmware.ino.nodemcu.bin`  
+
+# Deleting the configuration
+
+For Linux, yet untested with MacOs, there's a script to delete the config [here](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
+
+## rm config VARIANT 1
+You can delete the config with Arduino IDE and the [ESP8266fs Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin). After installing and executing the plugin, you'll have to confirm that you want to upload an _empty_ SPIFFS image. The upload process (3 MB) might take a while. Once finished, the NodeMCU can be restarted.  
+  
+## rm config VARIANT 2
+Download [this image file](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2](#VARIANT-2-Command-line), but with these modifications: 
+* change `-ca 0x00000` to `-ca 0x100000` 
+* change path to just downloaded file. See above mentioned [script](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
+
+# Testing sensor activity
+In Arduino IDE activate <kbd>Tools</kbd> → <kbd>Serial Montior</kbd> to review debug information via USB. Errors such as WLAN login failures or unsuccessful upload of data can be monitored here. 
