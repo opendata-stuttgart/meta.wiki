@@ -11,7 +11,7 @@ Language: [DE](Bezugsquellen-Einzelteile)
 * **Duct tape**: Duct or gaffer tape. 
 * **Insect protection**: To avoid any insects or animals building nests or damaging the sensor, net or mesh material that allows good air flow might help. 
 
-# Electronic components (with AliExpress-Links)
+# Electronic components (links to AliExpress)
 
 _Before ordering with AliExpress, please inform yourself of how customs are handled in your country. Or even better to consult with someone who regularly buys electronics from overseas, specifically China. And lastly you could revert to local electronics distributors._
 
