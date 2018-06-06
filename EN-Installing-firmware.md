@@ -29,7 +29,7 @@ Restart the computer after installing the drivers. _Comment MacOS >10.9_: Unsign
   
 **Caution:** Do not use USB cables longer then 1m for uploading the firmware to NodeMCU. 
 
-We will be describing _two_ variants of installing the sensor software. _VARIANT 1_ includes compilation of the source code, whereas with _VARIANT 2_ you use the esptool of the Arduino IDE to upload binaries. [VARIANT 2](#VARIANT-2-Command-line) is recommended as fast path or for beginners. For both variants you'll need the follow these instructions: 
+We will be describing _two_ variants of installing the sensor software. _VARIANT 1_ includes compilation of the source code, whereas with _VARIANT 2_ you use the esptool of the Arduino IDE to upload binaries. [VARIANT 2](#variant-2-command-line) is recommended as fast path or for beginners. For both variants you'll need the follow these instructions: 
 
 1. Download and install [Arduino IDE](https://www.arduino.cc/en/Main/Software).
 2. Install platform packages for ESP8266 with Boards Manager [following these instructions](https://github.com/esp8266/Arduino#installing-with-boards-manager).
@@ -94,7 +94,7 @@ For Linux, yet untested with MacOs, there's a script to delete the config [here]
 You can delete the config with Arduino IDE and the [ESP8266fs Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin). After installing and executing the plugin, you'll have to confirm that you want to upload an _empty_ SPIFFS image. The upload process (3 MB) might take a while. Once finished, the NodeMCU can be restarted.  
   
 ## rm config VARIANT 2
-Download [this image file](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2](#VARIANT-2-Command-line), but with these modifications: 
+Download [this image file](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2](#variant-2-command-line), but with these modifications: 
 * change `-ca 0x00000` to `-ca 0x100000` 
 * change path to just downloaded file. See above mentioned [script](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
 
