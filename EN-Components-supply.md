@@ -11,3 +11,18 @@ Language: [DE](Bezugsquellen-Einzelteile)
 * **Duct tape**: Duct or gaffer tape. 
 * **Insect protection**: To avoid any insects or animals building nests or damaging the sensor, net or mesh material that allows good air flow might help. 
 
+# Electronic components (with AliExpress-Links)
+
+_Before ordering with AliExpress, please inform yourself of how customs are handled in your country. Or even better to consult with someone who regularly buys electronics from overseas, specifically China. And lastly you could revert to local electronics distributors._
+
+* [**NodeMCU** (ESP8266, CPU/WLAN)](http://aliexpress.com/wholesale?SortType=price_asc&SearchText=nodemcu+v3+esp8266+ch340&CatId=400103) US $2.50 (June 2018)
+  
+* [**SDS011** (particulate matter sensor)](http://aliexpress.com/wholesale?SortType=price_asc&SearchText=sds011&CatId=523) US $17.00 (June 2018)
+
+* [**DHT22**/AM2302 (temparature and humidity, optional)](http://aliexpress.com/wholesale?SortType=price_asc&SearchText=dht22&CatId=523) US $2.60 (June 2018)
+  
+* [**Dupont cable** (female-female, approx. 20cm)](https://aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html) US $0.90 (June 2018)
+
+* [**USB Cable** (flat, 2m, Micro-USB)](http://aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+cable+flat)
+
+* **USB Power Supply** (5V, 1A minimum). Please don't go for the cheapest, because inferior electrical components could cause interferences on your circuit. Sometime products on AliExpress don't have CE certification and it's better to source one locally. 
