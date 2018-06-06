@@ -1,4 +1,9 @@
-vorherige Seite: [Home](/opendata-stuttgart/meta/wiki) - nächste Seite: [Firmware einspielen](Firmware-einspielen)
+Language: [EN](EN-Components-supply)
+
+| vorherige Seite | nächste Seite |
+|---|---|
+|[Home](/opendata-stuttgart/meta/wiki)|[Firmware einspielen](Firmware-einspielen)|
+
   
 # Betterplace.de Spender
 
