@@ -17,9 +17,9 @@ To provide a cheap and easy [particulate matter](https://en.wikipedia.org/wiki/P
 * [Links (data visualisation, sensor data)](EN-Links-(data-visualisation,-sensor-data))
 * [APIs](EN-APIs)
 * [NodeMCU Pinouts v2, v3](EN-NodeMCU-Pinouts-v2,-v3)
-* [Data sheet, specifications](Data-sheet,-specifications)
-* [Studies](Studies)
-* [Similar projects](Similar-projects)
+* [Data sheet, specifications](EN-Data-sheet,-specifications)
+* [Studies](EN-Studies)
+* [Similar projects](EN-Similar-projects)
 
 # Status
 https://github.com/opendata-stuttgart/meta/issues
