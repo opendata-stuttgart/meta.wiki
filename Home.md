@@ -1,4 +1,8 @@
-nächste Seite: [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)
+Language: [EN](EN-Home)
+
+| | nächste Seite |
+|---|---|
+||[Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)|
 
 # ZIEL
 
