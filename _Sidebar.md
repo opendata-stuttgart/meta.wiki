@@ -1,13 +1,13 @@
 # Seiten
 
-* [Wiki home](/opendata-stuttgart/meta/wiki)
-* [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)  
-* [Firmware einspielen](/opendata-stuttgart/meta/wiki/Firmware-einspielen)
-* [Zusammenbau der Komponenten (Schaltung)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
-* [Zusammenbau der Komponenten (Montage Einzelteile)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))
-* [Sensor-Konfiguration](/opendata-stuttgart/meta/wiki/Konfiguration-der-Sensoren)
-* [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank)
-* [Links (Grafiken, Sensor-Infos)](/opendata-stuttgart/meta/wiki/Links-(Grafiken,-Sensor-Infos)) 
+* [Wiki home](/opendata-stuttgart/meta/wiki), [EN](EN-Home)
+* [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile), [EN](EN-Components-supply)
+* [Firmware einspielen](/opendata-stuttgart/meta/wiki/Firmware-einspielen), [EN](EN-Installing-firmware)
+* [Zusammenbau der Komponenten (Schaltung)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung)), [EN](EN-Assembly-of-components-(circuit)) 
+* [Zusammenbau der Komponenten (Montage Einzelteile)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile)), [EN](EN-Assembly-of-parts)
+* [Sensor-Konfiguration](/opendata-stuttgart/meta/wiki/Konfiguration-der-Sensoren), [EN](EN-Sensor-configuration)
+* [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank), [EN](EN-Registering-with-database)
+* [Links (Grafiken, Sensor-Infos)](/opendata-stuttgart/meta/wiki/Links-(Grafiken,-Sensor-Infos)), [EN](EN-Links-(data-visualisation,-sensor-data))
   
 # Dokumentation
 * [APIs](/opendata-stuttgart/meta/wiki/APIs)
