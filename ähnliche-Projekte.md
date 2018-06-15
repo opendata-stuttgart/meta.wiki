@@ -6,6 +6,9 @@ Liste ähnlicher Projekte zur Messung der Luftbelastung
 * [TTN Projekt](https://www.thethingsnetwork.org/article/aelora-monitoring-air-quality-with-the-things-network) von [Fokke, Richard, Jacco, Ivo (Firma Luminis)](https://arnhem.luminis.eu/talents/)
 * GP2Y1010AU0F, Arduino Nano, RN2483 (TTN) 
 
+**Air.Air**
+* Kickstarter Projekt, endete ~2014, mit 292 Unterstützern und $21613, Sharp sensor, also wahrscheinlich GP2Y1010AU0F [Air.Air](https://www.kickstarter.com/projects/1886143677/airair-portable-air-quality-detector)
+
 **AirBeam:**  
 * Projekt basiert auf Aircasting http://aircasting.org/  
 * Android App http://aircasting.org/
