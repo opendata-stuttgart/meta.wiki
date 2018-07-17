@@ -16,7 +16,7 @@ aus Polen, genutzt bei HackAir (https://github.com/piotrkpaul/esp8266-sds011/blo
 gPM10(h) = 1 + 0.816∙h^5.83  
 gPM2.5(h) = 1 + 0.488∙h^8.60  
   
-aus der Literatur (von Norbert, er empfiehlt die Köhler-Formel, h normiert auf 0<h<1):  
+aus der Literatur (von Norbert<sup>4</sup>, er empfiehlt die Köhler-Formel, h normiert auf 0<h<1):  
 gSoneja<sup>3</sup> = 1 + α∙h²/(1-h)  
 gHänel = (1-h)-β  
 gKöhler = 1 + γ/(1/h-1)  
@@ -31,3 +31,5 @@ factorPM10 = 4.56 * (100 – PercRelHum)^-0.65 (mit DHT22 als Luftfeuchte-Sensor
 2. Day, D. E., Malm, W. C.,  [Aerosol light scattering measurements as a function of relativehumidity: a comparison between measurements made at threediﬀerent sites, Atmospheric Environment 35 (2001) 5169–5176](http://www.academia.edu/26655076/Aerosol_light_scattering_measurements_as_a_function_of_relative_humidity_a_comparison_between_measurements_made_at_three_different_sites)
 
 3. Ramachandran, G., Adgate, J. L., Pratt, G.C., Sexton, K. (2003). [Characterizing Indoor and Outdoor 15 Minute Average PM2.5 Concentrations in Urban Neighborhoods; Aerosol Science and Technology 37:1, 33 - 45](https://www.osti.gov/biblio/10149541-summary-conclusions-recommendations-from-visibility-science-workshop)
+
+4. Streibl N. [Influence of Humidity on the Accuracy of Low-Cost Particulate Matter Sensors; ResearchGate](https://www.researchgate.net/publication/320474792_Influence_of_Humidity_on_the_Accuracy_of_Low-Cost_Particulate_Matter_Sensors)
