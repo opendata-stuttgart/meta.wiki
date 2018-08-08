@@ -18,18 +18,23 @@ gPM2.5(h) = 1 + 0.488∙h^8.60
   
 aus der Literatur (von Norbert<sup>4</sup>, er empfiehlt die Köhler-Formel, h normiert auf 0<h<1):  
 gSoneja<sup>3</sup> = 1 + α∙h²/(1-h)  
-gHänel = (1-h)-β  
+gHänel = (1-h)<sup>-β</sup>  
 gKöhler = 1 + γ/(1/h-1)  
 mit α=0.25, β=0.47, γ=0.22  
   
-aus Belgien:  
-factorPM10 = 4.56 * (100 – PercRelHum)^-0.65 (mit DHT22 als Luftfeuchte-Sensor, kommt vom RIVM) 
+aus den Niederlanden vom RIVM. Formel nach Hänel mit einem Multiplikator:  
+gRIVM = δ* (1-h)<sup>-β</sup><br>
+mit verscheidenen Werten für β und δ. Die Werte für die Luftfeuchtigkeit wurden vom KNMI bezogen<sup>5</sup>.<br>
+für PM2,5 (Amsterdamm: β=0.38, δ=2.3; Amersfoort : β=0.40, δ=3.4; Venlo: β=0.43, δ=3.9)<br>
+für PM10 β=0.65, δ=4.56 (mit DHT22 als Luftfeuchte-Sensor) 
  
 ## Einzelnachweise
-1. Laulainen, N. S. (1993). (Summary of Conclusions and Recommendations from a Visibility Science Workshop; Technical Basis and Issues for a National Assessment for Visibility Impairment, Prepared for US DOE, Pacific Northwest Laboratory, PNL-8606.)[https://www.osti.gov/servlets/purl/10149541]
+1. Laulainen, N. S. (1993). [Summary of Conclusions and Recommendations from a Visibility Science Workshop; Technical Basis and Issues for a National Assessment for Visibility Impairment, Prepared for US DOE, Pacific Northwest Laboratory, PNL-8606.](https://www.osti.gov/servlets/purl/10149541)
 
 2. Day, D. E., Malm, W. C.,  [Aerosol light scattering measurements as a function of relativehumidity: a comparison between measurements made at threediﬀerent sites, Atmospheric Environment 35 (2001) 5169–5176](http://www.academia.edu/26655076/Aerosol_light_scattering_measurements_as_a_function_of_relative_humidity_a_comparison_between_measurements_made_at_three_different_sites)
 
 3. Ramachandran, G., Adgate, J. L., Pratt, G.C., Sexton, K. (2003). [Characterizing Indoor and Outdoor 15 Minute Average PM2.5 Concentrations in Urban Neighborhoods; Aerosol Science and Technology 37:1, 33 - 45](https://www.osti.gov/biblio/10149541-summary-conclusions-recommendations-from-visibility-science-workshop)
 
-4. Streibl N. [Influence of Humidity on the Accuracy of Low-Cost Particulate Matter Sensors; ResearchGate](https://www.researchgate.net/publication/320474792_Influence_of_Humidity_on_the_Accuracy_of_Low-Cost_Particulate_Matter_Sensors)
+4. Streibl Norbert [Influence of Humidity on the Accuracy of Low-Cost Particulate Matter Sensors; ResearchGate](https://www.researchgate.net/publication/320474792_Influence_of_Humidity_on_the_Accuracy_of_Low-Cost_Particulate_Matter_Sensors)
+
+5. RIVM [Ervaringen RIVM SDS011 sensor 12-7-2018](https://www.samenmetenaanluchtkwaliteit.nl/media/4151)
