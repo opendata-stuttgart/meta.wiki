@@ -1,29 +1,29 @@
 Language: [EN](EN-Correction-for-humidity)
 
 ## Theoretischer Hintergrund 
- Abhängig von der Luftfeuchtigkeit, der chemischen Beschaffenheit und der Größe, kondensiert eine bestimmte Menge Wasser an den Feinstaubpartikeln. Dadurch wird der Wirkungsquerschnitt bzw. die Streuwahrscheinlichkeit der Laserstrahlen an den Partikeln im Detektor erhöht. Das führt dazu, das Partikel, die bei geringer Luftfeuchtigkeit nicht detektiert werden, bei hoher Luftfeuchtigkeit gemessen werden. 
+ Abhängig von der Luftfeuchtigkeit, der chemischen Beschaffenheit und der Größe, kondensiert eine bestimmte Menge Wasser an den Feinstaubpartikeln. Dadurch wird der Wirkungsquerschnitt bzw. die Streuwahrscheinlichkeit der Laserstrahlen an den Partikeln im Detektor erhöht. Das führt dazu, das Partikel, die bei geringer Luftfeuchtigkeit nicht detektiert werden, bei hoher Luftfeuchtigkeit gemessen werden. Diese Erhöhung der Streuwahrscheinlichkeit wird auch <b>Wachstumsfaktor</b> mit dem Formelzeichen g genannt. Mit<br> g=Meßwert<sub>feucht</sub>/Meßwert<sub>trocken</sub>
  
- Für bestimmte Partikelsorten wurde die Änderung des Streuwahrscheinlichkeit im Detektor in Abhängigkeit von der Luftfeuchtigkeit vermessen und veröffentlicht siehe z.B.<sup>1</sup>,<sup>2</sup>.
- Der Effekt ist nicht linear und macht sich in ab etwa 70 % Luftfeuchtigkeit deutlich bemerkbar. Dies ist der Grund warum im Datenblatt des SDS011 steht, dass der Arbeitsbereich des Sensor bei maximal 70 % Luftfeuchtigkeit endet. Das bedeutet, dass alle Messungen, die bei einer Luftfeuchtigkeit von mehr als 70 % gemacht wurden, teilweise stark erhöhte Messwerte aufweisen und aufgrund dieses Fehlers, streng genommen, nicht verwendet werden dürfen. 
+ Für bestimmte Partikelsorten wurde der Wachstumsfaktor in Abhängigkeit von der Luftfeuchtigkeit vermessen und veröffentlicht siehe z.B.<sup>1</sup>,<sup>2</sup>.
+ Der Wachstumsfaktorist nicht linear und macht sich in ab etwa 70 % Luftfeuchtigkeit deutlich bemerkbar. Dies ist der Grund warum im Datenblatt des SDS011 steht, dass der Arbeitsbereich des Sensor bei maximal 70 % Luftfeuchtigkeit endet. Das bedeutet, dass alle Messungen, die bei einer Luftfeuchtigkeit von mehr als 70 % gemacht wurden, teilweise stark erhöhte Messwerte aufweisen und aufgrund dieses Fehlers, streng genommen, nicht verwendet werden dürfen. 
 
-Mit einer Korrekturformel kann dieser Effekt, zumindest teilweise, berücksichticht werden um dann auch Messwerte, die außerhalb des Arbeitsbereichs liegen, zu verwenden. Da sowohl die chemische Beschaffenheit, als auch die Größenverteilung  der Partikel eine Rolle spielt, und man diese in der Regel nicht kennt, lässt sich der Effekt nicht allgemeingültig mit einer nur von der Luftfeuchtigkeit abhängenden Formel beschreiben<sup>2</sup>. 
-Wenn man jedoch von einer gegebenen Partikelzusammenstzung ausgeht und einen gewissen Fehler in Kauf nimmt, kann man versuchen empirisch eine Korrekturformel zu finden, die den Einfluss nur abhängig von der Luftfeuchtigkeit, einigermaßen beschreibt.
+Mit Hilfe des Wachstumsfaktors, kann man Messwerte, die außerhalb des Arbeitsbereichs des Sensors liegen, korrigieren und diese dann verwenden. Da der Wachstumsfaktor aber neben der Luftfeuchtigkeit, auch von der chemische Beschaffenheit und der Größenverteilung der Partikel abhängt, und man diese in der Regel nicht kennt, lässt sich dieser nicht allgemeingültig mit einer nur von der Luftfeuchtigkeit abhängenden Formel beschreiben<sup>2</sup>. 
+Wenn man jedoch von einer gegebenen Partikelzusammensetzung ausgeht und einen gewissen Fehler in Kauf nimmt, kann man versuchen empirisch eine Formel für den Wachstumsfaktor zu finden, die den Einfluss von der Luftfeuchtigkeit, einigermaßen beschreibt.
 
-## Korrekturformeln
+## Formeln für den Wachstumsfaktor g(h)
 Für verschiedene gegebene Partikelzusammensetzungen wurden folgende Formeln gefunden:
 
 aus Polen, genutzt bei HackAir (https://github.com/piotrkpaul/esp8266-sds011/blob/master/sds011_nodemcu/sds011_nodemcu.ino):  
-gPM10(h) = 1 + 0.816∙h^5.83  
-gPM2.5(h) = 1 + 0.488∙h^8.60  
+g<sub>PM10</sub> = 1 + 0.816∙h^5.83  
+g<sub>PM2.5</sub> = 1 + 0.488∙h^8.60  
   
 aus der Literatur (von Norbert<sup>4</sup>, er empfiehlt die Köhler-Formel, h normiert auf 0<h<1):  
-gSoneja<sup>3</sup> = 1 + α∙h²/(1-h)  
-gHänel = (1-h)<sup>-β</sup>  
-gKöhler = 1 + γ/(1/h-1)  
+g<sub>Soneja</sub><sup>3</sup> = 1 + α∙h²/(1-h)  
+g<sub>Hänel</sub> = (1-h)<sup>-β</sup>  
+g<sub>Köhler</sub> = 1 + γ/(1/h-1)  
 mit α=0.25, β=0.47, γ=0.22  
   
 aus den Niederlanden vom RIVM. Formel nach Hänel mit einem Multiplikator:  
-gRIVM = δ* (1-h)<sup>-β</sup><br>
+g<sub>RIVM</sub> = δ* (1-h)<sup>-β</sup><br>
 mit verscheidenen Werten für β und δ. Die Werte für die Luftfeuchtigkeit wurden vom KNMI bezogen<sup>5</sup>.<br>
 für PM2,5 (Amsterdamm: β=0.38, δ=2.3; Amersfoort : β=0.40, δ=3.4; Venlo: β=0.43, δ=3.9)<br>
 für PM10 β=0.65, δ=4.56 (mit DHT22 als Luftfeuchte-Sensor) 
