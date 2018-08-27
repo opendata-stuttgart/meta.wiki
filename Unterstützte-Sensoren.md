@@ -1,5 +1,3 @@
-# Unterstützte Sensoren
-
 ## Feinstaub
 
 ### PPD42NS
