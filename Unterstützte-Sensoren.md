@@ -25,7 +25,7 @@ Messwerte: Temperatur, rel. Luftfeuchte
 Hersteller: diverse  
 Interface: OneWire  
 
-## HTU21D
+### HTU21D
 Messwerte: Temperatur, rel. Luftfeuchte  
 Hersteller:  
 Interface:  
