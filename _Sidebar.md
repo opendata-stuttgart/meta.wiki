@@ -21,6 +21,7 @@
 * [Korrektur Luftfeuchte](/opendata-stuttgart/meta/wiki/Luftfeuchte-Korrektur), [EN](EN-Correction-for-humidity)
   
 # Protokolle
+* [[2018-08-28|]] Stadtbücherei
 * [[2018-08-14|]] Shackspace
 * [[2018-07-24|]] Stadtbücherei
 * [[2018-07-10|]] Shackspace
