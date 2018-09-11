@@ -9,7 +9,7 @@ Organisiert via [[letsmeet.click|https://www.letsmeet.click/c/ok-lab-stuttgart/]
 
 ## Daten:
 
-<!-
+<!--
 -->
 * [[2018-12-25|]] Stadtbücherei - Weihnachtsferien
 * [[2018-12-11|]] Shackspace
