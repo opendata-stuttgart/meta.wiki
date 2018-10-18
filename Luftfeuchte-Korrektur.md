@@ -27,7 +27,27 @@ g<sub>RIVM</sub> = δ* (1-h)<sup>-β</sup><br>
 mit verscheidenen Werten für β und δ. Die Werte für die Luftfeuchtigkeit wurden vom KNMI bezogen<sup>5</sup>.<br>
 für PM2,5 (Amsterdamm: β=0.38, δ=2.3; Amersfoort : β=0.40, δ=3.4; Venlo: β=0.43, δ=3.9)<br>
 für PM10 β=0.65, δ=4.56 (mit DHT22 als Luftfeuchte-Sensor) 
- 
+
+Liste von Sensoren direkt an Luftmessstationen (als Rechenbasis):  
+  
+Bulgarien:  
+10001	10002	(42.669798,23.26841) Station Pavlovo  
+10003	10004	(42.655486,23.383278) Station Mladost  
+  
+Österreich  
+Linz:  
+11149, 11150	Luftprüfstation S341 Römerberg (http://www.land-oberoesterreich.gv.at/125879.htm)  
+17654, 17655	Luftprüfstation S341 Römerberg (http://www.land-oberoesterreich.gv.at/125879.htm)  
+				
+Schweiz  
+Zürich:  
+574, 575		Station Stampfenbachstr.  
+601, 602		Gerhardstrasse 1, keine Station???  
+  
+Niederlande  
+10975, 10976	Ukkel (Brüssel), Station 41R012 (	http://www.irceline.be/de/luftqualitat/messungen/feinstaub/pro-messstation)  
+  
+   
 ## Einzelnachweise
 1. Laulainen, N. S. (1993). [Summary of Conclusions and Recommendations from a Visibility Science Workshop; Technical Basis and Issues for a National Assessment for Visibility Impairment, Prepared for US DOE, Pacific Northwest Laboratory, PNL-8606.](https://www.osti.gov/servlets/purl/10149541)
 
