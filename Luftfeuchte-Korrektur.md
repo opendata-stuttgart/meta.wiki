@@ -45,7 +45,7 @@ Zürich:
 601, 602		Gerhardstrasse 1, keine Station???  
   
 Belgien  
-10975, 10976	Ukkel (Brüssel), Station 41R012 (	http://www.irceline.be/de/luftqualitat/messungen/feinstaub/pro-messstation)  
+10975, 10976	Ukkel (Brüssel), Station 41R012 (http://www.irceline.be/de/luftqualitat/messungen/feinstaub/pro-messstation)  
   
    
 ## Einzelnachweise
