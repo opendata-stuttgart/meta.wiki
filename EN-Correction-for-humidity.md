@@ -18,3 +18,24 @@ Following formulas were used so far:
 * From Belgium
    * factorPM10 = 4.56 * (100 – PercRelHum)<sup>-0.65</sup> 
    * with DHT22 as Luftfeuchte-Sensor, source: RIVM
+
+List of sensors located directly at official stations:  
+  
+Bulgaria:  
+10001	10002	(42.669798,23.26841) Station Pavlovo  
+10003	10004	(42.655486,23.383278) Station Mladost  
+  
+Austria  
+Linz:  
+11149, 11150	Luftprüfstation S341 Römerberg (http://www.land-oberoesterreich.gv.at/125879.htm)  
+17654, 17655	Luftprüfstation S341 Römerberg (http://www.land-oberoesterreich.gv.at/125879.htm)  
+				
+Suisse  
+Zürich:  
+574, 575		Station Stampfenbachstr.  
+601, 602		Gerhardstrasse 1, keine Station???  
+  
+Netherlands    
+10975, 10976	Ukkel (Brüssel), Station 41R012 (	http://www.irceline.be/de/luftqualitat/messungen/feinstaub/pro-messstation)  
+  
+   
