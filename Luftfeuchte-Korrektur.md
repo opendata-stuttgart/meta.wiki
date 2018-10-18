@@ -44,7 +44,7 @@ Zürich:
 574, 575		Station Stampfenbachstr.  
 601, 602		Gerhardstrasse 1, keine Station???  
   
-Niederlande  
+Belgien  
 10975, 10976	Ukkel (Brüssel), Station 41R012 (	http://www.irceline.be/de/luftqualitat/messungen/feinstaub/pro-messstation)  
   
    
