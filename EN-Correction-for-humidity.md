@@ -38,4 +38,9 @@ Zürich:
 Belgium  
 10975, 10976	Ukkel (Brüssel), Station 41R012 (http://www.irceline.be/de/luftqualitat/messungen/feinstaub/pro-messstation)  
   
-   
+Australia  
+Sydney:  
+17733, 17734	Located at the Environment Protection Authority's Rozelle Air Monitoring Station.  
+17735, 17736	Located at the Environment Protection Authority's Rozelle Air Monitoring Station.  
+  
+  
