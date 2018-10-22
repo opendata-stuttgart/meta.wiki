@@ -47,7 +47,11 @@ Zürich:
 Belgien  
 10975, 10976	Ukkel (Brüssel), Station 41R012 (http://www.irceline.be/de/luftqualitat/messungen/feinstaub/pro-messstation)  
   
-   
+Australia  
+17733, 17734	Located at the Environment Protection Authority's Rozelle Air Monitoring Station.  
+17735, 17736	Located at the Environment Protection Authority's Rozelle Air Monitoring Station.  
+  
+  
 ## Einzelnachweise
 1. Laulainen, N. S. (1993). [Summary of Conclusions and Recommendations from a Visibility Science Workshop; Technical Basis and Issues for a National Assessment for Visibility Impairment, Prepared for US DOE, Pacific Northwest Laboratory, PNL-8606.](https://www.osti.gov/servlets/purl/10149541)
 
