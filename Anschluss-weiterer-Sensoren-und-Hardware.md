@@ -35,7 +35,7 @@ Temperatur, rel. Luftfeuchte
 ### I2C: OLED-Display mit 128x64 Pixeln
 Ein kleines Display zur direkten Anzeige der Messwerte sowie Anzeige des Status
 ***
-### I2C: LCD-Display 1602 als I2C-Version!
+### I2C: LCD-Display 1602  oder 2004 als I2C-Version!
 Ein LCD-Display 1602 kann als I2C-Version ebenfalls zur Anzeige von Messwerten angeschlossen werden.
 Bitte die Adressierung beachten!
 ***
@@ -52,7 +52,7 @@ Dieser Sensor hat im Gegensatz zum DHT22 keine Luftfeuchtemessung.
 Der DS18B20 wird in der Regel mit blanken Kabelenden geliefert. Möglicherweise müssen Lötarbeiten durchgeführt werden. 
 ***
 
-### seriell: GPS NEO6M
+### seriell: GPS NEO6M (sehr experimentell !!!)
 Für den mobilen Betrieb eines Feinstaubsensor ist der Anschluss eines GPS-Moduls möglich. 
 Die Firmware unterstützt das gängige günstige GPS-Modul NEO6M mit einem seriellen Anschluss. 
 Dazu wird der folgende Serielle Anschluss am nodeMCU verwendet:
