@@ -2,7 +2,7 @@ Language [DE](Luftfeuchte-Korrektur)
 
 Depending on both humidity and the particle composition, a certain amount of water condenses on the particulate matter. As a result, the particle's effective cross section increases as well as the likelihood of scattering of the laser in the detector. This can lead to the effect that particles which wouldn't have usually been detected during low humidity, might well be measured in high humidity conditions. 
 
-This effect cannot be universally represented with a simple formula, because its mainly determined by the [composition of the particle](https://en.wikipedia.org/wiki/Particulates) which is usually unknown. The efforts to find a formula describing this effect empirically are ongoing<sup>1,2</sup>., which is not linear and is especially noticeable above 70% humidity. This explains the fact that the data sheet of the SDS011 specifies the work environment for the sensor at max 70%. 
+This effect cannot be universally represented with a simple formula, because its mainly determined by the [composition of the particle](https://en.wikipedia.org/wiki/Particulates) which is usually unknown. The efforts to find a formula describing this effect empirically are ongoing<sup>[1],[2]</sup>., which is not linear and is especially noticeable above 70% humidity. This explains the fact that the data sheet of the SDS011 specifies the work environment for the sensor at max 70%. 
 
 This means that all measurements taken at a humidity level of more than 70% sometimes have very high readings ​​and, strictly speaking, should be discarded. One can try and attempt to partially neutralise this effect with a correction formula to make use of those readings which were gathered outside of the specifications valid work environment.
 
@@ -10,14 +10,14 @@ Following formulas were used so far:
 * HackAir, Poland ([sds011_nodemcu.ino](https://github.com/piotrkpaul/esp8266-sds011/blob/master/sds011_nodemcu/sds011_nodemcu.ino))
    * gPM10 (h) = 1 + 0.816 ∙ h ^ 5.83 
    * gPM2.5 (h) = 1 + 0.488 ∙ h ^ 8.60
-* Norbert<sup>4</sup> recommends Köhler formula, h normalized to 0 <h <1
-   * g<sub>Soneja</sub><sup>3</sup> = 1 + α ∙ h² / (1-h) 
+* Norbert<sup>[4]</sup> recommends Köhler formula, h normalised to 0 <h <1
+   * g<sub>Soneja</sub><sup>[3]</sup> = 1 + α ∙ h² / (1-h) 
    * g<sub>Hänel</sub> = (1-h)<sup>-β</sup>
    * g<sub>Köhler</sub> = 1 + γ / (1 / h-1) 
    * with α = 0.25, β = 0.47, γ = 0.22
 * [RIVM](https://www.rivm.nl/en/), Netherlands. Formula based on Hänel with multiplier:  
    * g<sub>RIVM</sub> = δ* (1-h)<sup>-β</sup><br>
-   * with different values for β and δ. Values for humidity arer sourced from KNMI<sup>5</sup>.
+   * with different values for β and δ. Values for humidity are sourced from KNMI<sup>[5]</sup>.
       * for PM2.5 (Amsterdam: β=0.38, δ=2.3; Amersfoort : β=0.40, δ=3.4; Venlo: β=0.43, δ=3.9)
       * for PM10 β=0.65, δ=4.56 (with DHT22 as humidity sensor) 
 
