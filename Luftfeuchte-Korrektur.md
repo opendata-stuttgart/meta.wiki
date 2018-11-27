@@ -28,7 +28,7 @@ mit verscheidenen Werten für β und δ. Die Werte für die Luftfeuchtigkeit wur
 für PM2,5 (Amsterdamm: β=0.38, δ=2.3; Amersfoort : β=0.40, δ=3.4; Venlo: β=0.43, δ=3.9)<br>
 für PM10 β=0.65, δ=4.56 (mit DHT22 als Luftfeuchte-Sensor) 
 
-Liste von Sensoren direkt an Luftmessstationen (als Rechenbasis):  
+### Liste von Sensoren direkt an Luftmessstationen (als Rechenbasis):  
   
 Bulgarien:  
 10001	10002	(42.669798,23.26841) Station Pavlovo  
