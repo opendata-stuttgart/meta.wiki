@@ -109,6 +109,6 @@ Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es [hier](https://gi
 Das Vorgehen entspricht Variante 2 des Firmware Einspielens. Als "Firmware"-Datei [diese Datei](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) herunterladen. Der Aufruf des esptool muss dann geändert werden bei `-ca 0x00000` auf `-ca 0x100000` und der Pfad zur "Firmware"-Datei auf den eben erfolgten Download. Implementiert in einem Skript [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) zu finden.
 
 ## Überprüfen der Sensor-Aktivität
-In der Arduino IDE <kbd>Werkzeuge</kbd> → <kbd>Serieller Montior</kbd> aktivieren, damit man über USB Schnittstelle die aktuellen Daten lokal anschauen kann. Hierzu im Monitor die Baudrate auf 9600 stellen.  
+In der Arduino IDE <kbd>Werkzeuge</kbd> → <kbd>Serieller Monitor</kbd> aktivieren, damit man über USB Schnittstelle die aktuellen Daten lokal anschauen kann. Hierzu im Monitor die Baudrate auf 9600 stellen.  
 
 Nun kann überprüfen, ob es an einer Stelle zu Fehlern führt, z.B. NodeMCU kann sich nicht ins W-LAN einloggen, kann die Daten nicht hochladen, …
