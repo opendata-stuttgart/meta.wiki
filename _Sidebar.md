@@ -21,7 +21,7 @@
 * [Korrektur Luftfeuchte](/opendata-stuttgart/meta/wiki/Luftfeuchte-Korrektur), [EN](EN-Correction-for-humidity)
   
 # Protokolle
-* [[2018-12-25|]] Stadtbücherei - Weihnachtsferien
+* [[2018-12-18|]] Stadtbücherei - Weihnachtsferien
 * [[2018-12-11|]] Shackspace
 * [[2018-11-27|]] Stadtbücherei
 * [[2018-11-13|]] Shackspace
