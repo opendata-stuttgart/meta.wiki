@@ -75,8 +75,15 @@ jedem Abruf von Daten stetig aktualisiert sind. Die Daten der anderen Sensoren w
 Ebenfalls unterstützt werden diese Sensoren.
 ***
 
+***
+### Alternative Feinstaubsensoren: Honeywell PM sensor
+Ebenfalls unterstützt werden diese Sensoren.
+***
+
 By now the following Sensors are supported:
 * SDS011
   via SoftSerial
 * Plantower PMS1003 to PMS7003
+  via SoftSerial
+* Honeywell PM sensor
   via SoftSerial
