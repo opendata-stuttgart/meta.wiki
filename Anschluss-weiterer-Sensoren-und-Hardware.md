@@ -71,7 +71,7 @@ jedem Abruf von Daten stetig aktualisiert sind. Die Daten der anderen Sensoren w
 145 Sekunden (Standard) abgefragt, um eine entsprechende Lebensdauer des SDS011 zu gewährleisten.
 
 ***
-### Alternative Feinstaubsensoren: PMS1003, PMS5003, PMS6003, PMS7003 sowie PMS3003
+### Alternative Feinstaubsensoren: PMS1003, PMS3003, PMS5003, PMS6003, PMS7003
 Ebenfalls unterstützt werden diese Sensoren.
 ***
 
