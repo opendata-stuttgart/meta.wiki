@@ -21,6 +21,32 @@
 * [Korrektur Luftfeuchte](/opendata-stuttgart/meta/wiki/Luftfeuchte-Korrektur), [EN](EN-Correction-for-humidity)
   
 # Protokolle
+* [[2019-12-24|]] Stadtbücherei - Weihnachtsferien
+* [[2019-12-10|]] Shackspace
+* [[2019-11-26|]] Stadtbücherei
+* [[2019-11-12|]] Shackspace
+* [[2019-10-22|]] Stadtbücherei
+* [[2019-10-08|]] Shackspace
+* [[2019-09-24|]] Stadtbücherei
+* [[2019-09-10|]] Shackspace
+* [[2019-09-24|]] Stadtbücherei
+* [[2019-09-10|]] Shackspace
+* [[2019-08-27|]] Stadtbücherei
+* [[2019-08-13|]] Shackspace - Sommerferien
+* [[2019-07-23|]] Stadtbücherei
+* [[2019-07-09|]] Shackspace
+* [[2019-06-25|]] Stadtbücherei
+* [[2019-06-11|]] Shackspace - Pfingstferien
+* [[2019-05-28|]] Stadtbücherei
+* [[2019-05-14|]] Shackspace
+* [[2019-04-23|]] Stadtbücherei - Osterferien
+* [[2019-04-09|]] Shackspace
+* [[2019-03-26|]] Stadtbücherei
+* [[2019-03-12|]] Shackspace
+* [[2019-02-26|]] Stadtbücherei
+* [[2019-02-12|]] Shackspace
+* [[2019-01-22|]] Stadtbücherei
+* [[2019-01-08|]] Shackspace
 * [[2018-12-18|]] Stadtbücherei - Weihnachtsferien
 * [[2018-12-11|]] Shackspace
 * [[2018-11-27|]] Stadtbücherei
