@@ -46,10 +46,10 @@ Homepage: http://luftdaten.info/
 
 [Weitere Informationen zu Bauteilen und Bezugsquellen](https://github.com/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)
 
-## optionale Bauteile
+## wichtige Bauteile
 
 * Sensor: DHT22, Temperatur und Luftfeuchtigkeit messen (alternativ SHT xx)
-* Sensor: BME280, Luftdruck, Temperatur, Feuchtigkeit messen
+* Sensor: BME280, Luftdruck, Temperatur, Feuchtigkeit messen --> wird bevorzugt
 * Sensor: MQ135, Gas-Messung (CO2, etc.)
 
 Zum programmieren:
