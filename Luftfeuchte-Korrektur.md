@@ -46,6 +46,7 @@ Zürich:
   
 Belgien  
 10975, 10976	Ukkel (Brüssel), Station 41R012 (http://www.irceline.be/de/luftqualitat/messungen/feinstaub/pro-messstation)  
+21466	official VMM reference station R802  
   
 Australia  
 Sydney:  
