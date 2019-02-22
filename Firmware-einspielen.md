@@ -99,6 +99,16 @@ In dieser Variante wird die Firmware per Kommandozeile hochgeladen. Die Arduino 
         _oder_
         * `~/.arduino15/packages/esp8266/tools/esptool/0.4.12/esptool -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp /dev/ttyUSB0 -cf airrohr-firmware.ino.nodemcu.bin`
 
+Beschreibung der Parameter:
+```
+-vv           zeigt Informationen während des Flashens (vereinfacht die Fehlersuche)  
+-cd nodemcu   welche Reset-Methode soll genutzt werden
+-cb 57600     Baudrate, mit der geflash wird
+-ca 0x00000   Startadresse, ab der geflash wird
+-cp <pfad>    Pfad zum Port, an dem die NodeMCU angeschlossen ist
+-cf <pfad>    Pfad zur heruntergeladenen Firmwaredatei
+```
+
 Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) ein Skript, das auch die Konfiguration löschen kann (s.u.).
 
 ## Löschen der Konfiguration
