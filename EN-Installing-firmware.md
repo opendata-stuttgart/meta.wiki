@@ -85,6 +85,16 @@ In this variant we will use the command line tool _esptool_, which came with the
       * `$PATH-TO-ESPTOOL` mit look something like `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` or `~/.arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` 
       * `$USBPORT` might look like something like this `/dev/cu.wchusbserial1410` or `/dev/ttyUSB0` 
       * `$BINARY` is the path to the binary, eg. `latest_en.bin` or `sensors-software/airrohr-firmware/airrohr-firmware.ino.nodemcu.bin`  
+  
+Description of parameters:
+```
+-vv           show additional information while flashing (useful for troubleshooting)  
+-cd nodemcu   which reset method should be used
+-cb 57600     baud rate for flashing
+-ca 0x00000   start address in flash memory
+-cp <pfad>    path to the port the NodeMCU is connected to
+-cf <pfad>    path to downloaded firmware file
+```
 
 # Deleting the configuration
 
