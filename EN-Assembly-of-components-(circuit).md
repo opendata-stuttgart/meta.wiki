@@ -56,6 +56,6 @@ The firmware can read IC2 hardware that is connected as follows. It has to suppo
 |---|---|
 |Vcc|3V3|
 |Gnd|GND|
-|SDA|D3|
-|SCL|D4|
+|SDA|D3 (GPIO0)|
+|SCL|D4 (GPIO2)|
 
