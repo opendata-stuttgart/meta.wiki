@@ -14,7 +14,7 @@ Eine dort erzeugte "Box" hat eine eigene ID, diese ist auf der Konfigurationssei
 Danach ist der API-Punkt in der Konfiguration zu aktivieren. 
 
 ### An eigene API senden
-Die Daten können auf einem lokalen Webserver wie einem Raspberry Pi im lokalen Netzwerk gespeichert werden. Der Menüpunkt "An eigene API senden" auf der Konfigurationsseite des Feinstaubsensors muss entsprechend aktiviert und die Zieladresse mit Server, Pfad, Port sowie optional Benutzer und Passwort eingetragen werden. Zum Speichern und späteren Auswerten der Daten steht ein einfaches PHP-Script bereit:
+Die Daten können mit dieser Funktion auf einem Webserver gespeichert werden. Der Menüpunkt "An eigene API senden" auf der Konfigurationsseite des Feinstaubsensors muss entsprechend aktiviert und die Zieladresse mit Server, Pfad, Port sowie optional Benutzer und Passwort eingetragen werden. Zum Speichern und späteren Auswerten der Daten steht ein einfaches PHP-Script bereit:
 
 https://github.com/opendata-stuttgart/madavi-api/blob/master/data_simple.php
 
@@ -25,6 +25,8 @@ https://github.com/opendata-stuttgart/meta/issues/69#issuecomment-314222830
 
 Noch ein Beispiel: ein Python Script als Systemd Service empfängt die Daten und sendet sie an Domoticz: <br>
 https://github.com/joba-1/airrohr2domoticz
+
+**Hinweis:** Wenn eine HTTPS-Verschlüsselung genutzt werden soll, muss dies über Port 443 geschehen. Das auf dem Server verwendete SSL-Zertifikat darf max. 2048 Bit groß sein, da der Speicher der NodeMCU nicht mehr verkraftet.
 
 ### InfluxDB
 InfluxDB ist eine spezielle Datenbank für zeitbasierte Messungen oder Events. Ist ein eigener InfluxDB-Server vorhanden, können die Daten des Sensors auch direkt an diesen geschickt werden. 
