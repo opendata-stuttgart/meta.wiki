@@ -50,7 +50,6 @@ Homepage: http://luftdaten.info/
 
 * Sensor: DHT22, Temperatur und Luftfeuchtigkeit messen (alternativ SHT xx)
 * Sensor: BME280, Luftdruck, Temperatur, Feuchtigkeit messen --> wird bevorzugt
-* Sensor: MQ135, Gas-Messung (CO2, etc.)
 
 Zum programmieren:
 *  FTDI USB-RS232-Schnittstelle (3.3V/5V Quelle aus USB + Serial)
