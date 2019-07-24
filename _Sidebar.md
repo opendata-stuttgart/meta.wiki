@@ -19,6 +19,7 @@
 * [Studien](/opendata-stuttgart/meta/wiki/Studien)
 * [ähnliche Projekte](/opendata-stuttgart/meta/wiki/%C3%A4hnliche-Projekte)
 * [Korrektur Luftfeuchte](/opendata-stuttgart/meta/wiki/Luftfeuchte-Korrektur), [EN](EN-Correction-for-humidity)
+* [EN, How to use the SDS011 as a mobile sensor](/opendata-stuttgart/meta/wiki/How-to-use-SDS011-as-a-mobile-PM-sensor)
   
 # Protokolle
 * [[2019-12-24|]] Stadtbücherei - Weihnachtsferien
