@@ -1,4 +1,29 @@
-# Option 1: read the sensor with your Android device using a USB cable
+# Option 1: with a screen  
+● You can simply output the sensor data on a screen.   
+<img src="https://user-images.githubusercontent.com/15843700/61891188-67a5db00-af09-11e9-9ecc-276c8d3f0ec8.jpg" width="600px" > 
+
+● You need to choose the one you have among the 4 screens given in the configuration:  
+![](https://i.imgur.com/Gxncte0.png)  
+
+● You also need to connect the screen to the NodeMCU: 
+ 
+Screen | | NodeMCU
+--- | --- | ---
+VCC | -> | Pin 3V3
+GND | -> | Pin GND
+SCL | -> | Pin D4 (GPIO2)
+SDA | -> | Pin D3 (GPIO0)
+
+
+**Inconvenient**:
+- The screen display many different information in a loop (Wifi network, name of Sensor, temp...) so you will need to wait for the loop to complete to get your PM value
+- If there is no wifi network to which the NodeMCU can connect, it will first goes in "access point mode". By default, it will stay 10 minutes in this mode before starting to measure the PM value. The time spent in Access point mode can be set to a lower value in Configuration > "Duration router mode" (but under some circonstance, if you set a value too low, it can result in unwanted situation: cf this [issue](https://github.com/opendata-stuttgart/sensors-software/issues/430#issuecomment-514592512))
+
+**You need**:
+- an SDS011 and a NodeMCU with the Luftdaten firmware installed
+- a way to power the sensor (ex: battery, USB charger...)
+
+# Option 2: read the sensor with your Android device using a USB cable
 **How it works**:
 The SDS011 is connected via a USB cable adapter to an Android device and the data are retrieved in an app.   
 <img src="https://user-images.githubusercontent.com/15843700/61788888-8c1f8b80-ae13-11e9-821a-26f148d8d048.png" width="800px" >  
@@ -23,7 +48,7 @@ The SDS011 is connected via a USB cable adapter to an Android device and the dat
 - Open MobileFeinstaub app. If needed allow the USB connection 
 
 
-# Option 2: read the sensor data using a device with a wifi hotspot (no internet connection required)
+# Option 3: read the sensor data using a device with a wifi hotspot (no internet connection required)
 **How that work**: The SDS011 is connected to a NodeMCU with the Luftdaten software installed and the data are sent to a phone via it Wifi hotspot (a connection to the internet isn't required unless you want to save the PM values).  
 <img src="https://user-images.githubusercontent.com/15843700/61788982-c7ba5580-ae13-11e9-98ee-7473d81cd1bf.png" width="800px" >  
 
@@ -38,7 +63,7 @@ The SDS011 is connected via a USB cable adapter to an Android device and the dat
 **You need**:
 - an SDS011 and a NodeMCU with the Luftdaten firmware installed
 - a device with Wifi hotspot capacity (ex: a smartphone, a tablet, a laptop...) 
-- a way to power the sensor (ex: battery)
+- a way to power the sensor (ex: battery, USB charger...)
 
 
 **Steps**:
