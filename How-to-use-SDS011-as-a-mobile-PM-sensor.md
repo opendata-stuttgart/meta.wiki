@@ -1,3 +1,5 @@
+**Important**: when you use your sensor as a mobile sensor, if you allow on the configuration page (on the IP address) to send the data to Luftdaten.info, you should mark your sensor as an Indoor sensor at my.luftdaten.info. Otherwise the "static" location info might be used by people that want to work with the data from Luftdaten. Indoor sensors should normally be filtered out by them. 
+
 # Option 1: with a screen  
 ● You can simply output the sensor data on a screen.   
 <img src="https://user-images.githubusercontent.com/15843700/61891188-67a5db00-af09-11e9-9ecc-276c8d3f0ec8.jpg" width="600px" > 
