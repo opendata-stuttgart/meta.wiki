@@ -1,5 +1,10 @@
 **Important**: when you use your sensor as a mobile sensor, if you allow on the configuration page (on the IP address) to send the data to Luftdaten.info, you should mark your sensor as an Indoor sensor at my.luftdaten.info. Otherwise the "static" location info might be used by people that want to work with the data from Luftdaten. Indoor sensors should normally be filtered out by them. 
 
+To use your sensor as a mobile, it's better to pack the NodeMCU and the sensor into a small cube size. Here is one way of doing it using PCB standoff spacer column:   
+<img src="https://user-images.githubusercontent.com/15843700/62039550-3888b580-b1f8-11e9-90c6-754fabcd6eba.jpg" width="300px" >
+<img src="https://user-images.githubusercontent.com/15843700/62039553-39214c00-b1f8-11e9-9752-d93e7f711863.jpg" width="300px" >
+<img src="https://user-images.githubusercontent.com/15843700/62039549-3888b580-b1f8-11e9-96ad-1ff061a9e418.jpg" width="300px" >
+
 # Option 1: with a screen  
 ● You can simply output the sensor data on a screen.   
 <img src="https://user-images.githubusercontent.com/15843700/61891188-67a5db00-af09-11e9-9ecc-276c8d3f0ec8.jpg" width="600px" > 
