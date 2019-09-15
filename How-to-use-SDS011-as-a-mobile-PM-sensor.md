@@ -8,7 +8,15 @@ To use your sensor as a mobile, it's a good idea to pack the NodeMCU and the sen
 
 You can then make a box for it. Here is a simple one made with cardboard:  
 <img src="https://user-images.githubusercontent.com/15843700/63215585-fb458280-c128-11e9-9967-85f0ed52c66b.jpg" width="300px" >
-<img src="https://user-images.githubusercontent.com/15843700/63215637-e61d2380-c129-11e9-822c-169a5bea12e5.jpg" width="300px" >
+<img src="https://user-images.githubusercontent.com/15843700/64924379-65168200-d7e4-11e9-9f7a-e2ece608e81b.jpg" width="300px" >
+
+You can also add a display:
+
+
+<img src="https://user-images.githubusercontent.com/15843700/64924482-41077080-d7e5-11e9-9e0a-a4c2da71007a.jpg" width="300px" >
+<img src="https://user-images.githubusercontent.com/15843700/64924483-41a00700-d7e5-11e9-8761-5f269d9756e7.jpg" width="300px" >
+<img src="https://user-images.githubusercontent.com/15843700/64924401-9db65b80-d7e4-11e9-9c46-838cade20fce.jpg" width="300px" >
+
 
 # How to get the PM data
 ## Option 1: with a screen  
