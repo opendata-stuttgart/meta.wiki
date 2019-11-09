@@ -4,11 +4,11 @@ Language: [EN](EN-Home)
 |---|---|
 ||[Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)|
 
-# ZIEL
+# GOAL
 
-Das Ziel ist es einen massentauglichen Feinstaubsensor zu bauen.
-Dieser soll via freifunk seine Messwerte zu einem zentralen Server schicken, um eine bessere Datenabdeckung der Feinstaubbelastung unserer Umgebung zu erhalten. 
-Homepage: http://luftdaten.info/  
+The goal is to build a mass-deployable fine dust (particulate) sensor.
+This will send its measured values by WiFi to a central server, in order to obtain a better data coverage of the fine dust pollution of our environment.
+Homepage: http://luftdaten.info/
   
 # INHALT  
 
