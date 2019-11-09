@@ -5,7 +5,7 @@ Language: [DE](/opendata-stuttgart/meta/wiki)
 ||[Components supply](EN-Components-supply)|
 
 # Goal
-To provide a cheap and easy [particulate matter](https://en.wikipedia.org/wiki/Particulates) sensor build. To measure air quality as a truly grass roots citizen science project. https://luftdaten.info/en/home-en/
+To provide a cheap and easy [particulate matter](https://en.wikipedia.org/wiki/Particulates) sensor build. To measure air quality as a truly grass roots citizen science project. Each sensor sends its measurement to a server by WiFi. https://luftdaten.info/en/home-en/
 
 # Table of contents
 * [Components supply](EN-Components-supply)
