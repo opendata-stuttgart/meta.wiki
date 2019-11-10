@@ -40,22 +40,42 @@ Für die NodeMCU wird als ID die chipID genutzt. Für andere Systeme setzt sich 
   
 Beispiel POST für SDS011:  
 **Header**  
+```
 Content-Type: application/json  
 X-Pin: 1  
 X-Sensor: esp8266-12345678  
-  
-**Data**  
-{"software_version": "your_version", "sensordatavalues":[{"value_type":"P1","value":"66.04"},{"value_type":"P2","value":"53.32"}]}  
-  
+```
+
+**Data**
+```  
+{
+  "software_version": "your_version", 
+  "sensordatavalues":[
+    {"value_type":"P1","value":"66.04"},
+    {"value_type":"P2","value":"53.32"}
+  ]
+}  
+```
+
 Beispiel POST für DHT22:  
 **Header**  
+```
 Content-Type: application/json  
 X-Pin: 7  
 X-Sensor: esp8266-12345678  
-  
+```
+
 **Data**  
-{"software_version": "your_version", "sensordatavalues":[{"value_type":"temperature","value":"22.30"},{"value_type":"humidity","value":"34.70"}]}  
-  
+```
+{
+  "software_version": "your_version", 
+   "sensordatavalues":[
+     {"value_type":"temperature","value":"22.30"},
+     {"value_type":"humidity","value":"34.70"}
+  ]
+}  
+```
+
 Andere Sensoren:  
 BMP180: value_types: temperature, pressure; X-Pin: 3  
 BME280: value_types: temperature, humidity, pressure; X-Pin: 11  
