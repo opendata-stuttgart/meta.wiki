@@ -109,4 +109,4 @@ Download [this image file](https://github.com/opendata-stuttgart/sensors-softwar
 * change path to just downloaded file. See above mentioned [script](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
 
 # Testing sensor activity
-In Arduino IDE activate <kbd>Tools</kbd> → <kbd>Serial Montior</kbd> to review debug information via USB. The output can be read at a baud rate of 9600. Errors such as WLAN login failures or unsuccessful upload of data can be monitored here. 
+In Arduino IDE activate <kbd>Tools</kbd> → <kbd>Serial Monitor</kbd> to review debug information via USB. The output can be read at a baud rate of 9600. Errors such as WLAN login failures or unsuccessful upload of data can be monitored here. 
