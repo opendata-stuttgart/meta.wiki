@@ -1,6 +1,6 @@
 _Copied from: German [APIs](https://github.com/opendata-stuttgart/meta/wiki/APIs) page_ 
 
-### Accessing the API data:
+### Accessing the API data
 
 We have some 'API' endpoints to access the sensor data. The data is saved once per minute due to performance reasons.
 
@@ -20,5 +20,4 @@ We have some 'API' endpoints to access the sensor data. The data is saved once p
 - http://api.luftdaten.info/static/v2/data.1h.json - average of all measurements per sensor of the last hour  
 - http://api.luftdaten.info/static/v2/data.24h.json - average of all measurements per sensor of the 24 hours  
 - http://api.luftdaten.info/static/v2/data.dust.min.json - same as data.json but dust sensors only  
-- http://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only  
-
+- http://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only
