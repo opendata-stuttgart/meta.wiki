@@ -1,4 +1,5 @@
-  
+_Copied from: German [APIs](https://github.com/opendata-stuttgart/meta/wiki/APIs) page_ 
+
 ### Accessing the API data:
 
 We have some 'API' endpoints to access the sensor data. The data is saved once per minute due to performance reasons.
