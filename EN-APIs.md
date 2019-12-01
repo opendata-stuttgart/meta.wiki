@@ -2,14 +2,24 @@ _Copied from: German [APIs](https://github.com/opendata-stuttgart/meta/wiki/APIs
 
 ### Accessing the API data
 
+We have some API endpoints to access the sensor data using GET requests and no credentials. The endpoints are covered here.
+
+#### Domains
+
 There are two domains where the same data is served.
 
 - https://api.luftdaten.info - This is optimized for receiving data.
 - https://data.sensor.community - This is faster and more reliable for serving data, so should be used for reporting cases. Where it is not supported for a certain endpoint, the previous domain must be used.
 
-We have some API endpoints to access the sensor data. The data is updated either every 5 minutes or every one minute due to performance reasons.
+#### Update frequency
 
-#### V1
+For performance reasons, data is not immediately available.
+
+An endpoint covering data in the last minute is updated every minute. While an endpoint covering data for the last 24 hours is updated every 5 minutes.
+
+#### Endpoints
+
+##### V1
 
 - http://data.sensor.community/static/v1/data.json - all measurements of the last 5 minutes for all sensors.
 - `http://data.sensor.community/airrohr/v1/filter/{query}` - all measurements of the last 5 minutes filtered by query
@@ -19,9 +29,9 @@ We have some API endpoints to access the sensor data. The data is updated either
     * `country={country code}` : comma-separated list of country codes. Example [BE,DE,NL](http://data.sensor.community/airrohr/v1/filter/country=BE,DE,NL)
 
 Discontinued or moved:
-- _/v1/sensor/{apiID}/_ - all measurements of the last 5 minutes for one sensor.
+- `/v1/sensor/{apiID}/` - all measurements of the last 5 minutes for one sensor.
 
-#### V2
+##### V2
 
 - https://api.luftdaten.info/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors.
 - http://data.sensor.community/static/v2/data.1h.json - average of all measurements per sensor of the last hour.  
