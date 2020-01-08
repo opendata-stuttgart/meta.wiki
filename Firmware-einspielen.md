@@ -67,7 +67,7 @@ Für den Fall, dass die Zugriffsrechte fehlen, kann es helfen den Benutzer zur e
 In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firmware selber zu kompilieren zu übertragen.
 
 4. Arduino IDE starten (die IDE soll nach der Installation der Erweiterungen neu gestartet werden).
-7. Alle [in der Readme.md aufgelisteten Bibliotheken](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Readme.md#ben%C3%B6tigte-software-in-klammern-getestete-version-und-die-art-der-lizenz) installieren. *Dabei auf die angegebenen Versionen achten.*
+7. Alle [in der Contributing.md aufgelisteten Bibliotheken]([Contributing.md](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Contributing.md#build-using-arduino-ide) installieren. *Dabei auf die angegebenen Versionen achten.*
 5. In der IDE unter <kbd>Werkzeuge</kbd> → <kbd>Board: ...</kbd> auswählen: 
     - <kbd>NodeMCU 0.9 (ESP-12 Module)</kbd> für NodeMCU v1
     - <kbd>NodeMCU 1.0 (ESP-12E Module)</kbd> für NodeMCU v2 und v3
@@ -85,7 +85,7 @@ In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firm
 ### Variante 2 "Kommandozeile"
 In dieser Variante wird die Firmware per Kommandozeile hochgeladen. Die Arduino IDE muss trotzdem installiert sein.
 
-4. Download der [fertig übersetzten Firmware](https://firmware.sensor.community/airrohr/update/latest.bin)
+4. Download der [fertig übersetzten Firmware](https://firmware.sensor.community/airrohr/update/latest_de.bin)
 5. Unter Windows die Kommandozeile, unter Linux/MacOS ein Terminal öffnen 
 6. Bitte im folgenden Schritt beachten: Je nach Version der Arduino-IDE kann sich die Version des ESPTools unterscheiden. In unserem Beispiel war Version 0.4.12 aktuell. Gegebenenfalls muss dann im Pfad die Versionsnummer angepasst werden:
     * Windows: `"%USERPROFILE%\AppData\Local\Arduino15\packages\esp8266\tools\esptool\0.4.13\esptool.exe" -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf "_Pfad_zur_heruntergeladenen_Firmwaredatei_"` (der Port hinter `-cp` muss gegebenenfalls angepasst werden, die Anführungszeichen sollten mit eingegeben werden)  
