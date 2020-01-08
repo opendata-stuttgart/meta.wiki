@@ -85,7 +85,7 @@ In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firm
 ### Variante 2 "Kommandozeile"
 In dieser Variante wird die Firmware per Kommandozeile hochgeladen. Die Arduino IDE muss trotzdem installiert sein.
 
-4. Download der [fertig übersetzten Firmware](https://www.madavi.de/sensor/update/data/latest.bin)
+4. Download der [fertig übersetzten Firmware](https://firmware.sensor.community/airrohr/update/latest.bin)
 5. Unter Windows die Kommandozeile, unter Linux/MacOS ein Terminal öffnen 
 6. Bitte im folgenden Schritt beachten: Je nach Version der Arduino-IDE kann sich die Version des ESPTools unterscheiden. In unserem Beispiel war Version 0.4.12 aktuell. Gegebenenfalls muss dann im Pfad die Versionsnummer angepasst werden:
     * Windows: `"%USERPROFILE%\AppData\Local\Arduino15\packages\esp8266\tools\esptool\0.4.13\esptool.exe" -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf "_Pfad_zur_heruntergeladenen_Firmwaredatei_"` (der Port hinter `-cp` muss gegebenenfalls angepasst werden, die Anführungszeichen sollten mit eingegeben werden)  
