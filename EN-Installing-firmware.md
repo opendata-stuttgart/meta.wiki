@@ -46,19 +46,7 @@ In order to upload the firmware you will need to supply information of the USB p
 Here we show how to compile the firmware yourself and upload it to the NodeMCU. 
 
 4. Start Arduino IDE (after previously installing platform packages and closing it). 
-5. Install the following libraries. Compare [Readme.md](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Readme.md#ben%C3%B6tigte-software-in-klammern-getestete-version-und-die-art-der-lizenz) and note license: 
-* [ArduinoJson](https://github.com/bblanchon/ArduinoJson) (5.13.1) (MIT)
-* [Adafruit Unified Sensor](https://github.com/adafruit/Adafruit_Sensor) (1.0.2) (Apache)
-* [Adafruit BMP085 library](https://github.com/adafruit/Adafruit-BMP085-Library) (1.0.0) (BSD)
-* [Adafruit BMP280 library](https://github.com/adafruit/Adafruit_BMP280_Library) (1.0.2) (BSD)
-* [Adafruit BME280 library](https://github.com/adafruit/Adafruit_BME280_Library) (1.0.7) (BSD)
-* [DallasTemperature](https://github.com/milesburton/Arduino-Temperature-Control-Library) (3.8.0)
-* [DHT sensor library](https://github.com/adafruit/DHT-sensor-library) (1.1.1) (MIT)
-* [ESP8266 and ESP32 Oled driver for SSD1306 display](https://github.com/squix78/esp8266-oled-ssd1306) (4.0.0) (MIT)
-* [OneWire](www.pjrc.com/teensy/td_libs_OneWire.html) (2.3.4)
-* [LiquidCrystal I2C](https://github.com/marcoschwartz/LiquidCrystal_I2C) (1.1.2)
-* [Adafruit HTU21DF Library](https://github.com/adafruit/Adafruit_HTU21DF_Library) (1.0.1)
-* [SoftwareSerial](https://github.com/plerup/espsoftwareserial) (1.0.0) (GNU Lesser Public License >=2.1)
+5. Install the libraries mentioned in [Contributing.md](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Contributing.md#build-using-arduino-ide).
 6. In the IDE at <kbd>Tools</kbd> → <kbd>Board</kbd> select
     - <kbd>NodeMCU 0.9 (ESP-12 Module)</kbd> for NodeMCU v1
     - <kbd>NodeMCU 1.0 (ESP-12E Module)</kbd> for NodeMCU v2 und v3
