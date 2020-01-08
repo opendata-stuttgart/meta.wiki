@@ -98,15 +98,18 @@ Description of parameters:
 
 # Deleting the configuration
 
-For Linux, yet untested with MacOs, there's a script to delete the config [here](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
-
-## rm config VARIANT 1
-You can delete the config with Arduino IDE and the [ESP8266fs Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin). After installing and executing the plugin, you'll have to confirm that you want to upload an _empty_ SPIFFS image. The upload process (3 MB) might take a while. Once finished, the NodeMCU can be restarted.  
+## First way: using ESP8266fs Plugin
+You can delete the config with Arduino IDE and the [ESP8266fs Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin). 
+- First you need to install the plugin. Follow the instruction on the [plugin page](https://github.com/esp8266/arduino-esp8266fs-plugin#installation). The plugin is working with higher version of Arduino IDE than indicated (like 1.8.10)
+- Once the installation done, re-open Arduino IDE and be sure to have an empty sketch. Click on _Tools>ESP8266 Sketch Data Upload_. You'll have to confirm that you want to upload an _empty_ SPIFFS image. The upload process (3 MB) might take a while. Once finished, the NodeMCU can be restarted by pressing the RST button on the NodeMCU.  
   
-## rm config VARIANT 2
-Download [this image file](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2](#variant-2-command-line), but with these modifications: 
+## Second way: via esptool 
+Download [this image file](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2 cf. installation](#variant-2-command-line), but with these modifications: 
 * change `-ca 0x00000` to `-ca 0x100000` 
 * change path to just downloaded file. See above mentioned [script](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
+
+## For Linux
+For Linux, yet untested with MacOs, there's a script to delete the config [here](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
 
 # Testing sensor activity
 In Arduino IDE activate <kbd>Tools</kbd> → <kbd>Serial Monitor</kbd> to review debug information via USB. The output can be read at a baud rate of 9600. Errors such as WLAN login failures or unsuccessful upload of data can be monitored here. 
