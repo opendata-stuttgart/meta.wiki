@@ -75,7 +75,7 @@ Here we show how to compile the firmware yourself and upload it to the NodeMCU.
 ## VARIANT 2 Command line
 In this variant we will use the command line tool _esptool_, which came with the Arduino IDE installation. 
 
-4. Download the [compiled firmware](https://www.madavi.de/sensor/update/data/latest_en.bin) in English or [another language](https://www.madavi.de/sensor/update/data/)
+4. Download the [compiled firmware](https://firmware.sensor.community/airrohr/update/latest_en.bin) in English or [another language](https://firmware.sensor.community/airrohr/update/)
 5. Open a command prompt or terminal in your operating system.
 6. Paths below may differ due a different version number - also the location of the esptool might have changed with your installation:
     * Windows: `"%USERPROFILE%\AppData\Local\Arduino15\packages\esp8266\tools\esptool\0.4.13\esptool.exe" -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf "_PATH-TO-DOWNLOADED-FIRMWARE-FILE_"` 
