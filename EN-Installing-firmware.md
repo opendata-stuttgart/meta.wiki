@@ -100,13 +100,16 @@ Description of parameters:
 
 ## First way: using ESP8266fs Plugin
 You can delete the config with Arduino IDE and the [ESP8266fs Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin). 
-- First you need to install the plugin. Follow the instruction on the [plugin page](https://github.com/esp8266/arduino-esp8266fs-plugin#installation). The plugin is working with higher version of Arduino IDE than indicated (like 1.8.10)
+- First you need to install the plugin. Follow the instruction on the [plugin page](https://github.com/esp8266/arduino-esp8266fs-plugin#installation).
 - Once the installation done, re-open Arduino IDE and be sure to have an empty sketch. Click on _Tools>ESP8266 Sketch Data Upload_. You'll have to confirm that you want to upload an _empty_ SPIFFS image. The upload process (3 MB) might take a while. You are done when the output displays "Hard resetting via RTS pin...".
   
 ## Second way: via esptool 
-Download [this image file](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2 cf. installation](#variant-2-command-line), but with these modifications: 
-* change `-ca 0x00000` to `-ca 0x100000` 
-* change path to just downloaded file. See above mentioned [script](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
+- Download [this image file](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) 
+- Download [ESP8266 Download Tool](https://espressif.com/en/support/download/other-tools)
+- Unzip the ESP8266 Download Tool and click on flash_download_tools_vX.X.X.exe
+- Select ESP8266 DownloadTool
+- Choose the path to the bin, add `0x100000` after @, set the right COM and click start 
+![image](https://user-images.githubusercontent.com/15843700/71990364-812aad00-3233-11ea-9321-5f0ba66dfd93.png)
 
 ## For Linux
 For Linux, yet untested with MacOs, there's a script to delete the config [here](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
