@@ -101,7 +101,7 @@ Description of parameters:
 ## First way: using ESP8266fs Plugin
 You can delete the config with Arduino IDE and the [ESP8266fs Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin). 
 - First you need to install the plugin. Follow the instruction on the [plugin page](https://github.com/esp8266/arduino-esp8266fs-plugin#installation). The plugin is working with higher version of Arduino IDE than indicated (like 1.8.10)
-- Once the installation done, re-open Arduino IDE and be sure to have an empty sketch. Click on _Tools>ESP8266 Sketch Data Upload_. You'll have to confirm that you want to upload an _empty_ SPIFFS image. The upload process (3 MB) might take a while. Once finished, the NodeMCU can be restarted by pressing the RST button on the NodeMCU.  
+- Once the installation done, re-open Arduino IDE and be sure to have an empty sketch. Click on _Tools>ESP8266 Sketch Data Upload_. You'll have to confirm that you want to upload an _empty_ SPIFFS image. The upload process (3 MB) might take a while. You are done when the output displays "Hard resetting via RTS pin...".
   
 ## Second way: via esptool 
 Download [this image file](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2 cf. installation](#variant-2-command-line), but with these modifications: 
