@@ -121,5 +121,5 @@ An endpoint covering data in the last minute is updated every minute. While an e
 - https://data.sensor.community/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors.
 - https://data.sensor.community/static/v2/data.1h.json - average of all measurements per sensor of the last hour.  
 - https://data.sensor.community/static/v2/data.24h.json - average of all measurements per sensor of the 24 hours. 
-- https://api.luftdaten.info/static/v2/data.dust.min.json - same as data.json but dust sensors only .
-- https://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.
+- https://data.sensor.community/static/v2/data.dust.min.json - same as data.json but dust sensors only .
+- https://data.sensor.community/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.
