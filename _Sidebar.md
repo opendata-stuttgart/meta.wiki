@@ -22,6 +22,14 @@
 * [EN: How to use the SDS011 as a mobile sensor](/opendata-stuttgart/meta/wiki/How-to-use-SDS011-as-a-mobile-PM-sensor)
   
 # Protokolle
+* [[2020-04-0|]] Stadtbücherei - Weihnachtsferien
+* [[2020-04-0|]] Shackspace
+* [[2020-03-24|]] Stadtbücherei - Weihnachtsferien
+* [[2020-03-10|]] Shackspace
+* [[2020-02-23|]] Stadtbücherei
+* [[2020-02-09|]] Shackspace
+* [[2020-01-0|]] Stadtbücherei
+* [[2020-01-0|]] Shackspace
 * [[2019-12-24|]] Stadtbücherei - Weihnachtsferien
 * [[2019-12-10|]] Shackspace
 * [[2019-11-26|]] Stadtbücherei
