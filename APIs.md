@@ -1,3 +1,5 @@
+Change language: [EN](EN-APIs)
+
 nächste Seite: [Pinouts NodeMCU v2, v3](/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3)  
 
 ### API Luftdaten.info (aka dusti.api)  
