@@ -1,4 +1,4 @@
-_Copied from: German [APIs](https://github.com/opendata-stuttgart/meta/wiki/APIs) page_ 
+Change language: [DE](APIs)
 
 ### Accessing the API data
 
