@@ -3,7 +3,7 @@
 Please check the Readme in every repo what you need to do to add your translation.  
 (AirRohr firmware: check marks in brackets means that this language is only available in the beta branch yet)
 
-| language       | ISO code | [sensor. community website](/opendata-stuttgart/sensor.community/) | [AirRohr firmware](/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware) | [flashing tool](/opendata-stuttgart/airrohr-firmware-flasher) | [devices. sensor. community](/opendata-stuttgart/meine-luftdaten-info) | [maps. sensor. community](/opendata-stuttgart/feinstaub-map-v2)|
+| language       | ISO code | [sensor. community website](/opendata-stuttgart/sensor.community/) | [airRohr firmware](/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware) | [flashing tool](/opendata-stuttgart/airrohr-firmware-flasher) | [devices. sensor. community](/opendata-stuttgart/meine-luftdaten-info) | [maps. sensor. community](/opendata-stuttgart/feinstaub-map-v2)|
 |----------------|----|----|----|----|----|----| 
 | Deutsch        | DE | ✅ | ✅ | ✅ | ✅ | ✅ |
 | English        | EN | ✅ | ✅ | ✅ | ✅ | ✅ |
