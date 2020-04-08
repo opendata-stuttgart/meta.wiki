@@ -32,7 +32,7 @@ Homepage: http://luftdaten.info/
 
 # Übersetzungen
 
-* der aktuelle Stand der Übersetzungen ist hier zu finden: [Translations](../Translations)
+* der aktuelle Stand der Übersetzungen ist hier zu finden: [Translations](Translations)
 
 # Für einen Sensor empfohlene Bauteile
 
