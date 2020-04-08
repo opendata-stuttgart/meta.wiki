@@ -26,7 +26,7 @@ https://github.com/opendata-stuttgart/meta/issues
 
 # Translations
 
-* You can help us with translations of our tools and websites. The actual status and links to the corresponding repos can be found here: [Translations](../Translations)
+* You can help us with translations of our tools and websites. The actual status and links to the corresponding repos can be found here: [Translations](Translations)
 
 # Components
 See [Assembly of parts](EN-Assembly-of-parts). 
