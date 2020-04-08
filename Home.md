@@ -7,7 +7,7 @@ Language: [EN](EN-Home)
 # ZIEL
 
 Das Ziel ist es einen massentauglichen Feinstaubsensor zu bauen.
-Dieser soll via freifunk seine Messwerte zu einem zentralen Server schicken, um eine bessere Datenabdeckung der Feinstaubbelastung unserer Umgebung zu erhalten. 
+Dieser soll via WLAN seine Messwerte zu einem zentralen Server schicken, um eine bessere Datenabdeckung der Feinstaubbelastung unserer Umgebung zu erhalten. 
 Homepage: http://luftdaten.info/
   
 # INHALT  
@@ -29,6 +29,10 @@ Homepage: http://luftdaten.info/
 # Status
 
 ->  https://github.com/opendata-stuttgart/meta/issues
+
+# Übersetzungen
+
+* der aktuelle Stand der Übersetzungen ist hier zu finden: [Translations](../Translations)
 
 # Für einen Sensor empfohlene Bauteile
 
