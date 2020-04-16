@@ -7,8 +7,8 @@ Please check the Readme in every repo what you need to do to add your translatio
 |----------------|----|----|----|----|----|----| 
 | Deutsch        | DE | ✅ | ✅ | ✅ | ✅ | ✅ |
 | English        | EN | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Français       | FR | ✅ | ✅ | ❌ | ✅ | ❌ |
-| Bulgarian      | BG | ❌ | ✅ | ❌ | ✅ | ❌ |
+| Français       | FR | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Bulgarian      | BG | ❌ | ✅ | ✅ | ✅ | ❌ |
 | Český          | CZ | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Dansk          | DK | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Español        | ES | ❌ | ✅ | ❌ | ❌ | ❌ |
