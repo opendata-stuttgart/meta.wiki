@@ -8,7 +8,7 @@ Language: [EN](EN-Home)
 
 Das Ziel ist es einen massentauglichen Feinstaubsensor zu bauen.
 Dieser soll via WLAN seine Messwerte zu einem zentralen Server schicken, um eine bessere Datenabdeckung der Feinstaubbelastung unserer Umgebung zu erhalten. 
-Homepage: http://luftdaten.info/
+Homepage: https://sensor.community/ (formerly: http://luftdaten.info/)
   
 # INHALT  
 
