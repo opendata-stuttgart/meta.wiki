@@ -8,6 +8,7 @@
 * [Sensor-Konfiguration](/opendata-stuttgart/meta/wiki/Konfiguration-der-Sensoren), [EN](EN-Sensor-configuration)
 * [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank), [EN](EN-Registering-with-database)
 * [Links (Grafiken, Sensor-Infos)](/opendata-stuttgart/meta/wiki/Links-(Grafiken,-Sensor-Infos)), [EN](EN-Links-(data-visualisation,-sensor-data))
+* [Translations](https://github.com/opendata-stuttgart/meta/wiki/Translations)
   
 # Dokumentation
 * [APIs](/opendata-stuttgart/meta/wiki/APIs),  [EN](EN-APIs)
