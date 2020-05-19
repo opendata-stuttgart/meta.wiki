@@ -22,7 +22,7 @@ For further instructions on translating one of the repositories please click on 
 | Português      | PT | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Русский        | RU | ❌ | ✅ | ❌ | ✅ | ✅ |
-| Slovenský      | SK | ❌ | ( ✅ ) | ✅ | ✅ | ❌ |
+| Slovenský      | SK | ✅ | ( ✅ ) | ✅ | ✅ | ❌ |
 | Svenska        | SE | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ❌ | ✅ | ❌ | ❌ | ❌ |
