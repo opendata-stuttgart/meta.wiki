@@ -10,21 +10,21 @@ For further instructions on translating one of the repositories please click on 
 | Deutsch        | DE | ✅ | ✅ | ✅ | ✅ | ✅ |
 | English        | EN | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Français       | FR | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Bulgarian      | BG | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Český          | CZ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Bulgarian      | BG | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Dansk          | DK | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Español        | ES | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Italiano       | IT | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Italiano       | IT | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Nederlands     | NL | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Magyar         | HU | ❌ | ( ✅ ) | ❌ | ❌ | ❌ |
 | Polski         | PL | ❌ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Русский        | RU | ❌ | ✅ | ❌ | ✅ | ✅ |
+| Русский        | RU | ✅ | ✅ | ❌ | ✅ | ✅ |
 | Slovenský      | SK | ✅ | ( ✅ ) | ✅ | ✅ | ❌ |
 | Svenska        | SE | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ❌ | ✅ | ❌ | ❌ | ❌ |
 | | | | | | | |
-|                | 19 | 3 | 17 (19) | 6 | 7 | 5 |
+|                | 19 | 8 | 17 (19) | 6 | 7 | 5 |
