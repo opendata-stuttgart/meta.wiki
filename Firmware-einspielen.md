@@ -61,7 +61,9 @@ error: espcomm_open failed
 error: espcomm_upload_mem failed
 ```
 
-Für den Fall, dass die Zugriffsrechte fehlen, kann es helfen den Benutzer zur entsprechenden Benutzergruppe hinzuzufügen (`sudo usermod -a -G dialout $USER`) und den Benutzer neu anmelden.
+Für den Fall, dass die Zugriffsrechte fehlen, kann es helfen den Benutzer zur entsprechenden Benutzergruppe hinzuzufügen. Je nach Distribution den folgenden Befehl ausführen und anschließend den den Benutzer erneut anmelden. 
+Debian, Ubuntu, Linux Mint, CentOS, OpenSuse und RedHat: `sudo usermod -a -G dialout $USER`
+Manjaro, Arch und Gentoo: `sudo usermod -a -G uucp $USER`
 
 ### Variante 1 "Arduino IDE"
 In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firmware selber zu kompilieren zu übertragen.
