@@ -33,13 +33,7 @@ Bemerkung für MacOS 10.9 oder neuer: Wenn ein nicht-signierter Treiber installi
   
 **Achtung:** Für das Flashen (Aufspielen des Sensor-Programms) der NodeMCU ein USB-Kabel mit nicht mehr als 1m Länge benutzen.  
 
-Es werden im Folgenden zwei Varianten beschrieben, mit denen sich dir Firmware auf den NodeMCU übertragen lassen. Beide beginnen mit den gleichen Schritten:
-
-1. [Arduino IDE](https://www.arduino.cc/en/Main/Software) downloaden und installieren.
-2. Erweiterung für ESP8266 gemäß [Anleitung zur Installation mit Boards Manager](https://github.com/esp8266/Arduino#installing-with-boards-manager) installieren.
-3. Arduino IDE beenden.
-
-*Fortsetzung siehe Variante...*
+Es werden im Folgenden drei Varianten beschrieben, mit denen sich dir Firmware auf den NodeMCU übertragen lassen. Aktuell wird die Variante 1 empfohlen, weil mit dieser Methode Tests und Auslieferungen durchgeführt werden.
 
 ### Port identifizieren
 Die Kommunikation zwischen Rechner und NodeMCU erfolgt über einen Anschluss ("Port"), welcher vom Betriebssystem unter einem bestimmten Namen angesprochen wird. Den Namen des Ports muss man wissen um die Software übertragen zu können.
@@ -65,9 +59,23 @@ Für den Fall, dass die Zugriffsrechte fehlen, kann es helfen den Benutzer zur e
 * Debian, Ubuntu, Linux Mint, CentOS, OpenSuse und RedHat: `sudo usermod -a -G dialout $USER`
 * Manjaro, Arch und Gentoo: `sudo usermod -a -G uucp $USER`
 
-### Variante 1 "Arduino IDE"
+### Variante 1 "PlatformIO und VSCode"
+[PlatformIO](https://platformio.org/install/cli) bietet eine einfache Möglichkeit alle Abhängigkeiten in der korrekten Version herunterzuladen. In dem folgenden Beispiel werden die Schritte für die freie IDE Visual Studio Code beschrieben. PlattformIO bietet auch [Erweiterungen für andere IDEs](https://platformio.org/install/integration) an und kann auch per CLI ausgeführt werden. Das Vorgehen sollte dabei immer ähnlich sein.
+
+1. [Visual Studio Code](https://code.visualstudio.com/) installieren.
+2. [PlatformIO Core](https://platformio.org/install/cli) installieren.
+3. Die [PlatformIO VSCode Erweiterung](https://platformio.org/install/ide?install=vscode) installieren.
+4. Das [Sensor Software](https://github.com/opendata-stuttgart/sensors-software) Repository clonen.
+5. In VSCode unter <kbd>File</kbd> → <kbd>Open Folder...</kbd> den Ordner [airrohr-firmware](https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware) von dem geklonten Repository öffnen.
+6. In den PlatformIO Einstellungen unter <kbd>Device</kbd> den Port des NodeMCU auswählen.
+7. Auf der linken Seite die PlatformIO Erweiterung auswählen, den `PROJECT TASKS` Tab öffnen und bei der gewünschten Environment (je nach Sprache) <kbd>Upload</kbd> auswählen. Anschließend sollte die Firmware kompiliert werden und auf den NodeMCU geschrieben werden. 
+
+### Variante 2 "Arduino IDE"
 In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firmware selber zu kompilieren zu übertragen.
 
+1. [Arduino IDE](https://www.arduino.cc/en/Main/Software) downloaden und installieren.
+2. Erweiterung für ESP8266 gemäß [Anleitung zur Installation mit Boards Manager](https://github.com/esp8266/Arduino#installing-with-boards-manager) installieren.
+3. Arduino IDE beenden.
 4. Arduino IDE starten (die IDE soll nach der Installation der Erweiterungen neu gestartet werden).
 7. Alle [in der Contributing.md aufgelisteten Bibliotheken]([Contributing.md](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Contributing.md#build-using-arduino-ide) installieren. *Dabei auf die angegebenen Versionen achten.*
 5. In der IDE unter <kbd>Werkzeuge</kbd> → <kbd>Board: ...</kbd> auswählen: 
@@ -84,9 +92,12 @@ In dieser Anleitung werden die Schritte gezeigt, um mit der Arduino IDE die Firm
 [Repository]: https://github.com/opendata-stuttgart/sensors-software/
 [Repository als Archiv]: https://github.com/opendata-stuttgart/sensors-software/archive/master.zip
 
-### Variante 2 "Kommandozeile"
+### Variante 3 "Kommandozeile"
 In dieser Variante wird die Firmware per Kommandozeile hochgeladen. Die Arduino IDE muss trotzdem installiert sein.
 
+1. [Arduino IDE](https://www.arduino.cc/en/Main/Software) downloaden und installieren.
+2. Erweiterung für ESP8266 gemäß [Anleitung zur Installation mit Boards Manager](https://github.com/esp8266/Arduino#installing-with-boards-manager) installieren.
+3. Arduino IDE beenden.
 4. Download der [fertig übersetzten Firmware](https://firmware.sensor.community/airrohr/update/latest_de.bin)
 5. Unter Windows die Kommandozeile, unter Linux/MacOS ein Terminal öffnen 
 6. Bitte im folgenden Schritt beachten: Je nach Version der Arduino-IDE kann sich die Version des ESPTools unterscheiden. In unserem Beispiel war Version 0.4.12 aktuell. Gegebenenfalls muss dann im Pfad die Versionsnummer angepasst werden:
@@ -114,11 +125,11 @@ Beschreibung der Parameter:
 Für Linux (MacOs ungetestet, evtl. mit Pfadanpassung) gibt es [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) ein Skript, das auch die Konfiguration löschen kann (s.u.).
 
 ## Löschen der Konfiguration
-### Variante 1
+### Variante 2
 Über die Arduino IDE lässt sich die gespeicherte Konfiguration mit dem Plugin [ESP8266 Sketch data upload](https://github.com/esp8266/arduino-esp8266fs-plugin) löschen. Das Plugin nach Anleitung installieren. Beim Ausführen des Plugins kommt eine Meldung, dass das Daten-Verzeichnis leer ist, und ob man ein leeres SPIFFS Image hochladen möchte. Diese Meldung mit "Ja" beantworten. Der Upload der 3 MB kann dann etwas dauern. Wenn der Upload fertig ist, kann die NodeMCU neu gestartet werden.  
   
-### Variante 2
-Das Vorgehen entspricht Variante 2 des Firmware Einspielens. Als "Firmware"-Datei [diese Datei](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) herunterladen. Der Aufruf des esptool muss dann geändert werden bei `-ca 0x00000` auf `-ca 0x100000` und der Pfad zur "Firmware"-Datei auf den eben erfolgten Download. Implementiert in einem Skript [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) zu finden.
+### Variante 3
+Das Vorgehen entspricht Variante 3 des Firmware Einspielens. Als "Firmware"-Datei [diese Datei](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) herunterladen. Der Aufruf des esptool muss dann geändert werden bei `-ca 0x00000` auf `-ca 0x100000` und der Pfad zur "Firmware"-Datei auf den eben erfolgten Download. Implementiert in einem Skript [hier](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash) zu finden.
 
 ## Überprüfen der Sensor-Aktivität
 In der Arduino IDE <kbd>Werkzeuge</kbd> → <kbd>Serieller Monitor</kbd> aktivieren, damit man über USB Schnittstelle die aktuellen Daten lokal anschauen kann. Hierzu im Monitor die Baudrate auf 9600 stellen.  
