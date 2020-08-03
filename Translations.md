@@ -14,7 +14,7 @@ For further instructions on translating one of the repositories please click on 
 | Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Dansk          | DK | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Español        | ES | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Italiano       | IT | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Italiano       | IT | ⚠ | ✅ | ❌ | ❌ | ❌ |
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Nederlands     | NL | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Magyar         | HU | ❌ | ( ✅ ) | ❌ | ❌ | ❌ |
@@ -28,3 +28,5 @@ For further instructions on translating one of the repositories please click on 
 | Український    | UA | ❌ | ✅ | ❌ | ❌ | ❌ |
 | | | | | | | |
 |                | 19 | 8 | 17 (19) | 6 | 7 | 5 |
+
+⚠ Missing Guide
