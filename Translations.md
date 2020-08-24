@@ -13,8 +13,8 @@ For further instructions on translating one of the repositories please click on 
 | Bulgarian      | BG | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Dansk          | DK | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Español        | ES | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Italiano       | IT | ⚠ | ✅ | ❌ | ❌ | ❌ |
+| Español        | ES | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Italiano       | IT | ⚠  | ✅ | ❌ | ❌ | ❌ |
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Nederlands     | NL | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Magyar         | HU | ❌ | ( ✅ ) | ❌ | ❌ | ❌ |
