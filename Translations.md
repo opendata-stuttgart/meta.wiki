@@ -16,7 +16,7 @@ For further instructions on translating one of the repositories please click on 
 | Español        | ES | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Italiano       | IT | ⚠  | ✅ | ❌ | ❌ | ❌ |
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Nederlands     | NL | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Nederlands     | NL | ⚠ | ✅ | ❌ | ❌ | ❌ |
 | Magyar         | HU | ❌ | ( ✅ ) | ❌ | ❌ | ❌ |
 | Polski         | PL | ❌ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ❌ | ✅ | ❌ | ❌ | ❌ |
