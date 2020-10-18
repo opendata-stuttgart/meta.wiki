@@ -17,12 +17,12 @@ For further instructions on translating one of the repositories please click on 
 | Italiano       | IT | ⚠  | ✅ | ❌ | ❌ | ❌ |
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Nederlands     | NL | ⚠ | ✅ | ❌ | ❌ | ❌ |
-| Magyar         | HU | ❌ | ( ✅ ) | ❌ | ❌ | ❌ |
+| Magyar         | HU | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Polski         | PL | ❌ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Русский        | RU | ✅ | ✅ | ❌ | ✅ | ✅ |
-| Slovenský      | SK | ✅ | ( ✅ ) | ✅ | ✅ | ❌ |
+| Slovenský      | SK | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Svenska        | SE | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ❌ | ✅ | ❌ | ❌ | ❌ |
