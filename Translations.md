@@ -27,6 +27,6 @@ For further instructions on translating one of the repositories please click on 
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ❌ | ✅ | ❌ | ❌ | ❌ |
 | | | | | | | |
-|                | 19 | 8 | 17 (19) | 6 | 7 | 5 |
+|                | 19 | 8 | 19 | 6 | 7 | 5 |
 
 ⚠ Missing Guide
