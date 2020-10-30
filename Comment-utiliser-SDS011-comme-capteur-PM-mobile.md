@@ -98,11 +98,11 @@ Le capteur SDS011 est connecté via un adaptateur de câble USB à un appareil A
     - Sous Windows 10, vous pouvez créer un hotspot en accédant à Paramètres> Réseau et Internet> Point d'accès mobile
     - Sur Android, accédez à Paramètres> Sans fil et réseaux> Plus> Partage de connexion et point d'accès portable
 
-_Si vous pouvez accéder à votre capteur via son adresse IP_ (ex: votre capteur est déjà connecté à votre wifi domestique):
+_Si vous pouvez accéder à votre capteur via son adresse IP_   (ex: votre capteur est déjà connecté à votre wifi domestique):
       - Accédez à la page de configuration (cela devrait être quelque chose comme http://192.168.1.15/config)
       - Remplacez le nom et le mot de passe sous "Paramètres WiFi" par le nom et le mot de passe de votre hotspot
 
-_Si vous ne pouvez pas accéder à la page de configuration de votre capteur: _
+_Si vous ne pouvez pas accéder à la page de configuration de votre capteur:_   
       - Si votre capteur est connecté à un Wifi, éteignez le wifi, ou changez le mot de passe wifi ou éloignez le capteur pour qu'il soit hors portée du wifi
       - Redémarrez votre NodeMCU (en le débranchant / rebranchant ou en appuyant sur le bouton "reset"). Le NodeMCU créera un hotspot (il passera en "mode point d'accès")
       - Sur votre appareil (smartphone, ordinateur portable ...), accédez à la liste des Wifi disponibles et cliquez sur «Feinstaubsensor-ID», (c'est le mode "point d'accès") 
@@ -110,7 +110,7 @@ _Si vous ne pouvez pas accéder à la page de configuration de votre capteur: _
       - Entrez le nom et le mot de passe de votre hotspot et cliquez sur "enregistrer et redémarrer", attendez 30 secondes.
 - Débranchez votre NodeMCU, allumez votre hotspot, branchez le NodeMCU et attendez 30 sec.
 - Pour voir si le NodeMCU est connecté à votre hotspot:
-    - sur un Android: ouvrez une application de terminal (vous pouvez utilisez [celle-ci](https://play.google.com/store/apps/details?id=jackpal.androidterm) qui est open-source) et entrez ʻip neigh`, vous devriez voir quelque chose comme ça https://i.stack.imgur.com/lR8Qxl.png. Copiez l'adresse IP (dans cet exemple 192.168.43.72) [pour d'autres méthodes pour récupérer l'adresse IP: voir [StackExchange](https://android.stackexchange.com/questions/172837/how-to-view-devices-connected-to-hotspot-on-google-pixel) ou [StackExchange](https://android.stackexchange.com/questions/205898/how-to-view-who-is-connected-to-my-wi-fi-hotspot?noredirect=1&lq=1)]
+    - sur un Android: ouvrez une application de terminal (vous pouvez utilisez [celle-ci](https://play.google.com/store/apps/details?id=jackpal.androidterm) qui est open-source) et entrez `ip neigh`, vous devriez voir quelque chose comme ça https://i.stack.imgur.com/lR8Qxl.png. Copiez l'adresse IP (dans cet exemple 192.168.43.72) [pour d'autres méthodes pour récupérer l'adresse IP: voir [StackExchange](https://android.stackexchange.com/questions/172837/how-to-view-devices-connected-to-hotspot-on-google-pixel) ou [StackExchange](https://android.stackexchange.com/questions/205898/how-to-view-who-is-connected-to-my-wi-fi-hotspot?noredirect=1&lq=1)]
 - Sur votre appareil, ouvrez un navigateur, entrez l'adresse IP de votre capteur: vous devriez voir la page d'accueil de Luftdaten où vous pouvez obtenir les valeurs PM en cliquant sur "Données actuelles" (les données et le formatage HTML sont générés par le NodeMCU)
 - Si vous disposez d'une connexion Internet sur votre appareil (ex: 3G / 4G / 5G), la mesure sera transmise à Madavi (et à Luftdaten map si vous vous êtes inscrit) et aux autres API que vous avez ajoutées (comme OpenSenseMap). S'il n'y a pas de connexion, les mesures seront uniquement affichées mais pas enregistrées.
 
