@@ -99,8 +99,8 @@ Le capteur SDS011 est connecté via un adaptateur de câble USB à un appareil A
     - Sur Android, accédez à Paramètres> Sans fil et réseaux> Plus> Partage de connexion et point d'accès portable
 
 _Si vous pouvez accéder à votre capteur via son adresse IP_   (ex: votre capteur est déjà connecté à votre wifi domestique):
-      - Accédez à la page de configuration (cela devrait être quelque chose comme http://192.168.1.15/config)
-      - Remplacez le nom et le mot de passe sous "Paramètres WiFi" par le nom et le mot de passe de votre hotspot
+      - Accédez à la page de configuration (cela devrait être quelque chose comme http://192.168.1.15/config)   
+      - Remplacez le nom et le mot de passe sous "Paramètres WiFi" par le nom et le mot de passe de votre hotspot   
 
 _Si vous ne pouvez pas accéder à la page de configuration de votre capteur:_   
       - Si votre capteur est connecté à un Wifi, éteignez le wifi, ou changez le mot de passe wifi ou éloignez le capteur pour qu'il soit hors portée du wifi  
