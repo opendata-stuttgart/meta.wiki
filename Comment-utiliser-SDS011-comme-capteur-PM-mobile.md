@@ -17,12 +17,15 @@ Vous pouvez également ajouter un écran:
 
 
 # Comment obtenir les données PM de votre capteur utilisé de façon mobile
-## Option 1: avec un écran
+## Option 1
+**Avec un écran**  
+
+
 ● Vous pouvez simplement afficher les données du capteur sur un écran.  
 <img src = "https://user-images.githubusercontent.com/15843700/61891188-67a5db00-af09-11e9-9ecc-276c8d3f0ec8.jpg" width = "600px">
 
 ● Vous devez choisir l'écran que vous utilisez parmi les 4 écrans donnés dans la configuration:  
-![](https://i.imgur.com/E7tXxxl.png)
+![](https://i.imgur.com/E7tXxxl.png)   
 ● Si vous cochez les deux options du bas, alors l'écran affichera d'abord le réseau Wifi puis les informations de l'appareil et enfin les données PM puis à nouveau le réseau Wifi et ainsi de suite… Si vous ne voulez pas attendre la boucle pour voir les données PM, décochez ces 2 options. 
 
 ● Vous devez également connecter l'écran au NodeMCU:
@@ -42,7 +45,10 @@ SDA | -> | Broche D3 (GPIO0)
 - un SDS011 et un NodeMCU avec le firmware Luftdaten installé
 - un moyen d'alimenter le capteur (ex: batterie, chargeur USB ...)
 
-## Option 2: lisez le capteur avec votre appareil Android à l'aide d'un câble USB
+## Option 2
+**Lisez le capteur avec votre appareil Android à l'aide d'un câble USB**
+  
+
 **Comment ça marche (en bref)?**:
 Le capteur SDS011 est connecté via un adaptateur de câble USB à un appareil Android et les données sont récupérées dans une application.  
 <img src = "https://user-images.githubusercontent.com/15843700/61788888-8c1f8b80-ae13-11e9-821a-26f148d8d048.png" width = "800px">
@@ -68,7 +74,9 @@ Le capteur SDS011 est connecté via un adaptateur de câble USB à un appareil A
 3) Ouvrez l'application MobileFeinstaub. Si nécessaire, autorisez la connexion USB
 
 
-## Option 3: lire les données du capteur via votre téléphone (ou autre appareil ayant un point d'accès wifi). Pas besoin de connexion Internet pour lire les données
+## Option 3
+**Lire les données du capteur via votre téléphone (ou autre appareil ayant un point d'accès wifi). Pas besoin de connexion Internet pour lire les données**  
+  
 **Comment ça marche (en bref)?**: Dans cette option on utilise le SDS011 connecté à un NodeMCU (qui a déjà programme Luftdaten installé) ainsi qu'un téléphone (ou autre appareil qui peut faire un hotspot). Le téléphone doit avoir un hotspot Wifi activé. Le NodeMCU se connecte au hotspot wifi du téléphone (si vous n'avez pas besoin d'enregistrer les valeurs des PM sur le serveur luftdaten, vous n'avez pas besoin de connexion à Internet).  
 
 <img src = "https://user-images.githubusercontent.com/15843700/61788982-c7ba5580-ae13-11e9-98ee-7473d81cd1bf.png" width = "800px">
