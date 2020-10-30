@@ -22,7 +22,7 @@ Vous pouvez également ajouter un écran:
 <img src = "https://user-images.githubusercontent.com/15843700/61891188-67a5db00-af09-11e9-9ecc-276c8d3f0ec8.jpg" width = "600px">
 
 ● Vous devez choisir l'écran que vous utilisez parmi les 4 écrans donnés dans la configuration:  
-![](https://imgur.com/E7tXxxl)
+![](https://i.imgur.com/E7tXxxl.png)
 ● Si vous cochez les deux options du bas, alors l'écran affichera d'abord le réseau Wifi puis les informations de l'appareil et enfin les données PM puis à nouveau le réseau Wifi et ainsi de suite… Si vous ne voulez pas attendre la boucle pour voir les données PM, décochez ces 2 options. 
 
 ● Vous devez également connecter l'écran au NodeMCU:
@@ -36,7 +36,7 @@ SDA | -> | Broche D3 (GPIO0)
 
 
 **Inconvénients**:
-- S'il n'y a pas de réseau wifi auquel le NodeMCU peut se connecter, il passera d'abord en mode "point d'accès". Par défaut, il restera 10 minutes dans ce mode avant de commencer à mesurer la valeur des PM. Le temps passé en mode "point d'accès" peut être réglé à une valeur inférieure dans Configuration> "≈Durée du mode routeur" (mais dans certaines circonstances, si vous définissez une valeur trop faible, ça peut entraîner une situation indésirable: cf. ce [problème](https://github.com/opendata-stuttgart/sensors-software/issues/430#issuecomment-514592512)
+- S'il n'y a pas de réseau wifi auquel le NodeMCU peut se connecter, il passera d'abord en mode "point d'accès". Par défaut, il restera 10 minutes dans ce mode avant de commencer à mesurer la valeur des PM. Le temps passé en mode "point d'accès" peut être réglé à une valeur inférieure dans Configuration> "≈Durée du mode routeur" (mais dans certaines circonstances, si vous définissez une valeur trop faible, ça peut entraîner une situation indésirable: cf. ce [problème](https://github.com/opendata-stuttgart/sensors-software/issues/430#issuecomment-514592512))
 
 **Vous avez besoin**:
 - un SDS011 et un NodeMCU avec le firmware Luftdaten installé
@@ -54,8 +54,7 @@ Le capteur SDS011 est connecté via un adaptateur de câble USB à un appareil A
 
 **Inconénients**:
 - le capteur est toujours allumé et il n'y a pas d'intervalle entre les mesures - **⚠ ça réduit considérablement la durée de vie du capteur ⚠** - mais vous pouvez simplement brancher le câble USB pendant quelques secondes pour obtenir une lecture, puis le débrancher.
-
-- il ne sauvegarde pas les données
+- pas de sauvegarde des données
 
 **Vous avez besoin**:
 - un SDS011 avec sa clé USB + câble data
@@ -69,7 +68,7 @@ Le capteur SDS011 est connecté via un adaptateur de câble USB à un appareil A
 3) Ouvrez l'application MobileFeinstaub. Si nécessaire, autorisez la connexion USB
 
 
-## Option 3: lire les données du capteur à votre téléphone (ou autre appareil ayant un point d'accès wifi). pas besoin de connexion Internet pour lire les données)
+## Option 3: lire les données du capteur via votre téléphone (ou autre appareil ayant un point d'accès wifi). Pas besoin de connexion Internet pour lire les données
 **Comment ça marche (en bref)?**: Dans cette option on utilise le SDS011 connecté à un NodeMCU (qui a déjà programme Luftdaten installé) ainsi qu'un téléphone (ou autre appareil qui peut faire un hotspot). Le téléphone doit avoir un hotspot Wifi activé. Le NodeMCU se connecte au hotspot wifi du téléphone (si vous n'avez pas besoin d'enregistrer les valeurs des PM sur le serveur luftdaten, vous n'avez pas besoin de connexion à Internet).  
 
 <img src = "https://user-images.githubusercontent.com/15843700/61788982-c7ba5580-ae13-11e9-98ee-7473d81cd1bf.png" width = "800px">
