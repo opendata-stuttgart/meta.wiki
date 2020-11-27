@@ -18,15 +18,15 @@ For further instructions on translating one of the repositories please click on 
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Nederlands     | NL | ⚠ | ✅ | ❌ | ❌ | ❌ |
 | Magyar         | HU | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Polski         | PL | ❌ | ✅ | ✅ | ✅ | ❌ |
+| Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Русский        | RU | ✅ | ✅ | ❌ | ✅ | ✅ |
 | Slovenský      | SK | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Svenska        | SE | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Svenska        | SE | ⚠  | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ✅ | ✅ | ❌ | ❌ | ❌ |
 | | | | | | | |
-|                | 19 | 8 | 19 | 6 | 7 | 5 |
+|                | 19 | 13 | 19 | 6 | 7 | 5 |
 
 ⚠ Missing Guide
