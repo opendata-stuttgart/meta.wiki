@@ -29,16 +29,17 @@ Noch ein Beispiel: ein Python Script als Systemd Service empfängt die Daten und
 https://github.com/joba-1/airrohr2domoticz
 
 **Hinweis:** Wenn eine HTTPS-Verschlüsselung genutzt werden soll, muss dies über Port 443 geschehen. Das auf dem Server verwendete SSL-Zertifikat darf max. 2048 Bit groß sein, da der Speicher der NodeMCU nicht mehr verkraftet. Dabei werden (u.a. aus Performancegründen) nur folgende SSL/TLS ciphers unterstützt:
-TLS_RSA_WITH_AES_128_CBC_SHA256,
-TLS_RSA_WITH_AES_256_CBC_SHA256,
-TLS_RSA_WITH_AES_128_CBC_SHA,
-TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256\
+TLS_RSA_WITH_AES_256_CBC_SHA256\
+TLS_RSA_WITH_AES_128_CBC_SHA\
+TLS_RSA_WITH_AES_256_CBC_SHA\
 
 ### InfluxDB
 InfluxDB ist eine spezielle Datenbank für zeitbasierte Messungen oder Events. Ist ein eigener InfluxDB-Server vorhanden, können die Daten des Sensors auch direkt an diesen geschickt werden. 
 Die Voreinstellungen müssen für eigene Anwendung entsprechend angepasst werden. (Server, Port, Pfad, Benutzer) Dabei muss beim Server lediglich die Adresse, ohne Zusätze wie HTTP oder HTTPS eingegeben werden, wobei letzteres eh nicht unterstützt wird. <br>
 Weitergehende Infos zu InfluxDB<br>
-https://www.influxdata.com/
+https://www.influxdata.com/  
+(Für HTTPS gelten die gleichen Einschränkungen wie für "An eigene API senden")
   
 ## Ausführlichere Beschreibung
 ### API Luftdaten.info
