@@ -102,6 +102,8 @@ In addition to numerous projects that supply data to this platform, the fine dus
 data to this platform. Users can display their values there and have them processed as a graph.
 A "box" created there has its own ID, which must be entered on the configuration page of the fine dust sensor. 
 Then the API point must be activated in the configuration. 
+Detailed description of the API:
+https://api.opensensemap.org/
 
 ### aircms.online
 Russian private air monitoring project. Consist of data receiving server and closed source map for displaying collected data. Data license is not currently specified. Archive data is not currently available. The data can be collected using API:
