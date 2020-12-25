@@ -1,8 +1,8 @@
 vorherige Seite: [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank)
   
 ### Seiten des Projekts  
-Offizielle Projekt-Homepage: (http://luftdaten.info)  
-Archiv der Messwerte: (http://archive.luftdaten.info)  
+Offizielle Projekt-Homepage: (https://sensor.community)  
+Archiv der Messwerte: (https://archive.sensor.community)  
   
 ### Kartendarstellungen  
 Offizielle Kartendarstellung: (http://opendata-stuttgart.github.io/feinstaub-map/)  
