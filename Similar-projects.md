@@ -1,4 +1,4 @@
-Change language: [DE](Similar-projects)
+Change language: [DE](ähnliche-Projekte)
 
 previous page: [studies](/opendata-stuttgart/meta/wiki/studies)  
   
