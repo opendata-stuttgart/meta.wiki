@@ -21,7 +21,7 @@ For further instructions on translating one of the repositories please click on 
 | Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Русский        | RU | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Slovenský      | SK | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Svenska        | SE | ⚠  | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
