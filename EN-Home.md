@@ -20,7 +20,7 @@ To provide a cheap and easy [particulate matter](https://en.wikipedia.org/wiki/P
 * [Data sheet, specifications](EN-Data-sheet,-specifications)
 * [Studies](EN-Studies)
 * [Similar projects](EN-Similar-projects)
-* [Correction for humidity](EN Correction for humidity)
+* [Correction for humidity](EN-Correction-for-humidity)
 
 # Status
 https://github.com/opendata-stuttgart/meta/issues
