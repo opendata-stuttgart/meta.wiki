@@ -7,5 +7,5 @@ The spec sheet curve parameters seems to stem from http://www.howmuchsnow.com/ar
 In [Field calibrations of a low-cost aerosol sensor (Holstius)]http://www.atmos-meas-tech-discuss.net/7/605/2014/amtd-7-605-2014.pdf) Fig. 4 shows a comparison of lowpulseoccupancy (only range 0-4%) with PM2.5 of a reference measurement, which is more like `P2=5+(330*lowpulseoccupancyP2)` with P2 unit `[µg*m^-3]`  
 [SDS011](https://github.com/opendata-stuttgart/meta/blob/master/files/SDS011-V1.3.pdf)  
   
-## weitere Infos zu den Sensoren  
+## more info about the sensors    
 [Analyse Aufbau PPD42](https://github.com/opendata-stuttgart/meta/blob/master/files/ShinyeiPPD42NS_Deconstruction_TracyAllen.pdf)  
