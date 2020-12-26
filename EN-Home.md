@@ -13,7 +13,7 @@ To provide a cheap and easy [particulate matter](https://en.wikipedia.org/wiki/P
 * [Assembly of components-(circuit)](EN-Assembly-of-components-(circuit))
 * [Assembly of parts](EN-Assembly-of-parts)
 * [Sensor configuration](EN-Sensor-configuration)
-* [Registering with database](EN-Registering-with-database)
+* [Registering with database](Registering-with-database)
 * [Links (data visualization, sensor data)](EN-Links-(data-visualisation,-sensor-data))
 * [APIs](EN-APIs)
 * [NodeMCU Pinouts v2, v3](EN-NodeMCU-Pinouts-v2,-v3)
