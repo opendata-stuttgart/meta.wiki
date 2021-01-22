@@ -47,7 +47,7 @@ An endpoint covering data in the last minute is updated every minute. While an e
 - https://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.
 
 ## More detailed description
-### API airdata.info
+### API sensor.commnunity
 For the NodeMCU, the chipID is used as the ID. For other systems, X-Sensor is composed of a name for the system (e.g. raspi for Raspberry) and a unique ID (Raspberry: Serial in /proc/cpuinfo).  
   
 Example POST for SDS011:  
