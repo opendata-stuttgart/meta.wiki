@@ -91,23 +91,22 @@ PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1
 Die Adresse des API-Endpunkts zum Abliefern der Daten ist https://api.sensor.community/v1/push-sensor-data/ (bzw. https://api-rrd.madavi.de/data.php fuer Madavi.de).
 
 #### API Endpunkte für den Abruf von Daten
-#####V1
+##### V1
 
-    https://data.sensor.community/static/v1/data.json - all measurements of the last 5 minutes for all sensors.
+https://data.sensor.community/static/v1/data.json - alle Messwerte aller Sensoren der letzten 5 Minuten  
 
-    https://data.sensor.community/airrohr/v1/filter/{query} - all measurements of the last 5 minutes filtered by query
-        type={sensor type} : comma-separated list of sensor types, e.g. SDS011,BME280
-        area={lat,lon,distance} : all sensors within a max radius e.g. 52.5200,13.4050,10 (Berlin)
-        box={lat1,lon1,lat2,lon2} : all sensors in a 'box' with the given coordinates e.g. 52.1,13.0,53.5,13.5
-        country={country code} : comma-separated list of country codes. Example BE,DE,NL
+https://data.sensor.community/airrohr/v1/filter/{query} - alle Messwerte der letzten 5 Minuten gefiltert nach
+* type={sensor type} : komma-getrennte Liste von Sensortypen, z.B. SDS011,BME280
+* area={lat,lon,distance} : alle Sensoren in einem Radius e.g. 52.5200,13.4050,10 (Berlin) - Bitte nur nutzen wenn unbedingt nötig und 'box' nicht möglich!!!
+* box={lat1,lon1,lat2,lon2} : alle Sensoren in einem 'Rechteck' mit den angegebenen Koordinaten e.g. 52.1,13.0,53.5,13.5
+* country={country code} : komma-getrennte Liste von Länder-Codes, z.B. BE,DE,NL
 
-    https://data.sensor.community/airrohr/v1/sensor/{apiID}/ - all measurements of the last 5 minutes for one sensor.
+https://data.sensor.community/airrohr/v1/sensor/{apiID}/ - alle Messwerte der letzten 5 Minuten für den Sensor mit der angegebenen API-ID (NICHT die chipID).
 
-#####V2
-
-    https://data.sensor.community/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors.
-    https://data.sensor.community/static/v2/data.1h.json - average of all measurements per sensor of the last hour.
-    https://data.sensor.community/static/v2/data.24h.json - average of all measurements per sensor of the 24 hours.
-    https://api.luftdaten.info/static/v2/data.dust.min.json - same as data.json but dust sensors only .
-    https://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.
+##### V2
+https://data.sensor.community/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors.  
+https://data.sensor.community/static/v2/data.1h.json - average of all measurements per sensor of the last hour.  
+https://data.sensor.community/static/v2/data.24h.json - average of all measurements per sensor of the 24 hours.  
+https://api.luftdaten.info/static/v2/data.dust.min.json - same as data.json but dust sensors only.  
+https://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.  
 
