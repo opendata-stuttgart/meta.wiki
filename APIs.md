@@ -42,7 +42,7 @@ https://www.influxdata.com/
 (Für HTTPS gelten die gleichen Einschränkungen wie für "An eigene API senden")
   
 ## Ausführlichere Beschreibung
-### API Luftdaten.info
+### API Sensor.Community (vormals Luftdaten.info)
 Für die NodeMCU wird als ID die chipID genutzt. Für andere Systeme setzt sich X-Sensor aus einem Namen für das System (z.B. raspi für Raspberry) und einer eindeutigen ID zusammen (Raspberry: Serial in /proc/cpuinfo) zusammen.  
   
 Beispiel POST für SDS011:  
@@ -89,3 +89,25 @@ BME280: value_types: temperature, humidity, pressure; X-Pin: 11
 PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1 
   
 Die Adresse des API-Endpunkts zum Abliefern der Daten ist https://api.sensor.community/v1/push-sensor-data/ (bzw. https://api-rrd.madavi.de/data.php fuer Madavi.de).
+
+#### API Endpunkte für den Abruf von Daten
+#####V1
+
+    https://data.sensor.community/static/v1/data.json - all measurements of the last 5 minutes for all sensors.
+
+    https://data.sensor.community/airrohr/v1/filter/{query} - all measurements of the last 5 minutes filtered by query
+        type={sensor type} : comma-separated list of sensor types, e.g. SDS011,BME280
+        area={lat,lon,distance} : all sensors within a max radius e.g. 52.5200,13.4050,10 (Berlin)
+        box={lat1,lon1,lat2,lon2} : all sensors in a 'box' with the given coordinates e.g. 52.1,13.0,53.5,13.5
+        country={country code} : comma-separated list of country codes. Example BE,DE,NL
+
+    https://data.sensor.community/airrohr/v1/sensor/{apiID}/ - all measurements of the last 5 minutes for one sensor.
+
+#####V2
+
+    https://data.sensor.community/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors.
+    https://data.sensor.community/static/v2/data.1h.json - average of all measurements per sensor of the last hour.
+    https://data.sensor.community/static/v2/data.24h.json - average of all measurements per sensor of the 24 hours.
+    https://api.luftdaten.info/static/v2/data.dust.min.json - same as data.json but dust sensors only .
+    https://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.
+
