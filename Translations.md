@@ -5,7 +5,7 @@
 3. Follow the steps and commit your result.
 
 Note for airRohr firmware: check marks in brackets means that this language is only available in the beta branch yet.
-Note for Sensor.Community: ⚠ means DNMS guide is missing.
+Note for Sensor.Community: ⚠️ means DNMS guide is missing. 
 
 | language       | ISO code | [sensor. community website](/opendata-stuttgart/sensor.community/#sensorcommunity-website) | [airRohr firmware](https://github.com/opendata-stuttgart/sensors-software/blob/beta/airrohr-firmware/Contributing.md#translations) | [flashing tool](/opendata-stuttgart/airrohr-firmware-flasher) | [devices. sensor. community](https://github.com/opendata-stuttgart/meine-luftdaten-info/blob/develop/README.md#translations) | [maps. sensor. community](https://github.com/opendata-stuttgart/feinstaub-map-v2#translation)|
 |----------------|:--:|:--:|:--:|:--:|:--:|:--:| 
@@ -16,16 +16,16 @@ Note for Sensor.Community: ⚠ means DNMS guide is missing.
 | Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Dansk          | DK | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Español        | ES | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Italiano       | IT | ⚠  | ✅ | ❌ | ❌ | ❌ |
+| Italiano       | IT | ⚠️  | ✅ | ❌ | ❌ | ❌ |
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Nederlands     | NL | ⚠ | ✅ | ❌ | ❌ | ❌ |
+| Nederlands     | NL | ⚠️ | ✅ | ❌ | ❌ | ❌ |
 | Magyar         | HU | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Slovenský      | SK | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Svenska        | SE | ⚠  | ✅ | ❌ | ❌ | ❌ |
+| Svenska        | SE | ⚠️  | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ✅ | ✅ | ❌ | ❌ | ❌ |
 | | | | | | | |
