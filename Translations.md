@@ -1,9 +1,10 @@
 ## Translations
 
-Please check the Readme in every repo what you need to do to add your translation or change an existing one.  
-(AirRohr firmware: check marks in brackets means that this language is only available in the beta branch yet)
+1. Click in the header the blue link to the repo. This should open the 'Translations' section of the appropriate Readme file.
+2. Check the `Readme.md` in the repo what you need to do to add your translation or change an existing one
+3. Follow the steps and commit your result
 
-For further instructions on translating one of the repositories please click on the link in the first row. This should open the 'Translations' section of the appropriate Readme file.
+(AirRohr firmware: check marks in brackets means that this language is only available in the beta branch yet)
 
 | language       | ISO code | [sensor. community website](/opendata-stuttgart/sensor.community/) | [airRohr firmware](https://github.com/opendata-stuttgart/sensors-software/blob/beta/airrohr-firmware/Contributing.md#translations) | [flashing tool](/opendata-stuttgart/airrohr-firmware-flasher) | [devices. sensor. community](https://github.com/opendata-stuttgart/meine-luftdaten-info/blob/develop/README.md#translations) | [maps. sensor. community](https://github.com/opendata-stuttgart/feinstaub-map-v2#translation)|
 |----------------|:--:|:--:|:--:|:--:|:--:|:--:| 
