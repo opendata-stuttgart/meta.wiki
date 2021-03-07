@@ -19,7 +19,7 @@ For further instructions on translating one of the repositories please click on 
 | Nederlands     | NL | ⚠ | ✅ | ❌ | ❌ | ❌ |
 | Magyar         | HU | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Português      | PT | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Português      | PT | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Slovenský      | SK | ✅ | ✅ | ✅ | ✅ | ❌ |
