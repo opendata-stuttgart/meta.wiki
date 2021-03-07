@@ -29,4 +29,4 @@ For further instructions on translating one of the repositories please click on 
 | | | | | | | |
 |                | 19 | 13 | 19 | 6 | 7 | 5 |
 
-⚠ Missing DNMS Guide
+⚠ DNMS Guide is missing
