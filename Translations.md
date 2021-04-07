@@ -7,7 +7,7 @@
 Note for airRohr firmware: check marks in brackets means that this language is only available in the beta branch yet.<br>
 Note for Sensor.Community: ⚠️ means DNMS guide is missing. 
 
-| language       | ISO code | [sensor. community website](/opendata-stuttgart/sensor.community/#sensorcommunity-website) | [airRohr firmware](https://github.com/opendata-stuttgart/sensors-software/blob/beta/airrohr-firmware/Contributing.md#translations) | [flashing tool](/opendata-stuttgart/airrohr-firmware-flasher) | [devices. sensor. community](https://github.com/opendata-stuttgart/meine-luftdaten-info/blob/develop/README.md#translations) | [maps. sensor. community](https://github.com/opendata-stuttgart/feinstaub-map-v2#translation)|
+| language       | ISO code | [sensor. community website](/opendata-stuttgart/sensor.community/#sensorcommunity-website) | [airRohr firmware](https://github.com/opendata-stuttgart/sensors-software/blob/beta/airrohr-firmware/Contributing.md#translations) | [flashing tool](/opendata-stuttgart/airrohr-firmware-flasher) | [devices. sensor. community](https://github.com/opendata-stuttgart/devices.sensor.community/blob/develop/README.md#translations) | [maps. sensor. community](https://github.com/opendata-stuttgart/feinstaub-map-v2#translation)|
 |----------------|:--:|:--:|:--:|:--:|:--:|:--:| 
 | Deutsch        | DE | ✅ | ✅ | ✅ | ✅ | ✅ |
 | English        | EN | ✅ | ✅ | ✅ | ✅ | ✅ |
