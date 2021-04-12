@@ -13,7 +13,7 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | English        | EN | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Français       | FR | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Bulgarian      | BG | ⚠️ | ✅ | ✅ | ✅ | ✅ |
-| 中文           | CN | ✅ | ❌ | (✅) | ❌ | ❌ |
+| 中文           | CN | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Dansk          | DK | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Eesti keel     | EE | ✅ | (✅) | ❌ | ❌ | ❌ |
