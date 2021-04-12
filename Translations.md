@@ -13,21 +13,28 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | English        | EN | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Français       | FR | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Bulgarian      | BG | ⚠️ | ✅ | ✅ | ✅ | ✅ |
+| 中文           | CN | ✅ | ❌ | (✅) | ❌ | ❌ |
 | Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Dansk          | DK | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Dansk          | DK | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Eesti keel     | EE | ✅ | ❌ | (✅) | ❌ | ❌ |
 | Español        | ES | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Italiano       | IT | ⚠️  | ✅ | ❌ | ❌ | ❌ |
+| Ελληνικά       | GR | ✅ | ❌ | (✅) | ❌ | ❌ |
+| Italiano       | IT | ⚠️ | ✅ | ❌ | ❌ | ❌ |
+| 日本語          | JP | ✅ | ❌ | (✅) | ❌ | ❌ |
+| Lietuvių kalba | LT | ✅ | ❌ | (✅) | ❌ | ❌ |
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Nederlands     | NL | ⚠️ | ✅ | ❌ | ❌ | ❌ |
-| Magyar         | HU | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Latviešu valoda | LV | ✅ | ❌ | (✅) | ❌ | ❌ |
+| Nederlands     | NL | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Magyar         | HU | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Română         | RO | ✅ | ❌ | (✅) | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Slovenský      | SK | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Svenska        | SE | ⚠️  | ✅ | ❌ | ❌ | ❌ |
+| Slovenščina    | SI | ✅ | ❌ | (✅) | ❌ | ❌ |
+| Slovenský      | SK | ⚠️ | ✅ | ✅ | ✅ | ❌ |
+| Svenska        | SE | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ✅ | ✅ | ❌ | ❌ | ✅ |
 | | | | | | | |
-|                | 19 | 13 | 19 | 6 | 7 | 6 |
-
+|                | 27 | 13 | 19 | 6 | 7 | 6 |
