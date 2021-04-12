@@ -37,4 +37,4 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ✅ | ✅ | ❌ | ❌ | ✅ |
 | | | | | | | |
-|                | 27 | 13 | 19 | 6 | 7 | 6 |
+|                | 27 | 24 | 19 (27) | 6 | 7 | 6 |
