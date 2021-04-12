@@ -16,22 +16,22 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | 中文           | CN | ✅ | ❌ | (✅) | ❌ | ❌ |
 | Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Dansk          | DK | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Eesti keel     | EE | ✅ | ❌ | (✅) | ❌ | ❌ |
+| Eesti keel     | EE | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Español        | ES | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Ελληνικά       | GR | ✅ | ❌ | (✅) | ❌ | ❌ |
+| Ελληνικά       | GR | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Italiano       | IT | ⚠️ | ✅ | ❌ | ❌ | ❌ |
-| 日本語          | JP | ✅ | ❌ | (✅) | ❌ | ❌ |
-| Lietuvių kalba | LT | ✅ | ❌ | (✅) | ❌ | ❌ |
+| 日本語          | JP | ✅ | (✅) | ❌ | ❌ | ❌ |
+| Lietuvių kalba | LT | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Latviešu valoda | LV | ✅ | ❌ | (✅) | ❌ | ❌ |
+| Latviešu valoda | LV | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Nederlands     | NL | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Magyar         | HU | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Română         | RO | ✅ | ❌ | (✅) | ❌ | ❌ |
+| Română         | RO | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Slovenščina    | SI | ✅ | ❌ | (✅) | ❌ | ❌ |
+| Slovenščina    | SI | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Slovenský      | SK | ⚠️ | ✅ | ✅ | ✅ | ❌ |
 | Svenska        | SE | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
