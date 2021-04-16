@@ -12,14 +12,14 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | Deutsch        | DE | ✅ | ✅ | ✅ | ✅ | ✅ |
 | English        | EN | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Français       | FR | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Bulgarian      | BG | ⚠️ | ✅ | ✅ | ✅ | ✅ |
+| Bulgarian      | BG | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 中文           | CN | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Dansk          | DK | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Eesti keel     | EE | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Español        | ES | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Ελληνικά       | GR | ✅ | (✅) | ❌ | ❌ | ❌ |
-| Italiano       | IT | ⚠️ | ✅ | ❌ | ❌ | ❌ |
+| Italiano       | IT | ✅ | ✅ | ❌ | ❌ | ❌ |
 | 日本語          | JP | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Lietuvių kalba | LT | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
@@ -32,7 +32,7 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Slovenščina    | SI | ✅ | (✅) | ❌ | ❌ | ❌ |
-| Slovenský      | SK | ⚠️ | ✅ | ✅ | ✅ | ❌ |
+| Slovenský      | SK | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Svenska        | SE | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ✅ | ✅ | ❌ | ❌ | ✅ |
