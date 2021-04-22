@@ -13,6 +13,8 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | English        | EN | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Français       | FR | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Bulgarian      | BG | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
 | 中文           | CN | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Dansk          | DK | ✅ | ✅ | ❌ | ❌ | ❌ |
@@ -26,11 +28,9 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | Latviešu valoda | LV | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Nederlands     | NL | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Magyar         | HU | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Română         | RO | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Slovenščina    | SI | ✅ | (✅) | ❌ | ❌ | ❌ |
 | Slovenský      | SK | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Svenska        | SE | ✅ | ✅ | ❌ | ❌ | ❌ |
