@@ -101,7 +101,7 @@ https://data.sensor.community/airrohr/v1/filter/{query} - alle Messwerte der let
 * box={lat1,lon1,lat2,lon2} : alle Sensoren in einem 'Rechteck' mit den angegebenen Koordinaten e.g. 52.1,13.0,53.5,13.5
 * country={country code} : komma-getrennte Liste von Länder-Codes, z.B. BE,DE,NL
 
-https://data.sensor.community/airrohr/v1/sensor/{apiID}/ - alle Messwerte der letzten 5 Minuten für den Sensor mit der angegebenen API-ID (NICHT die chipID).
+https://data.sensor.community/airrohr/v1/sensor/{apiID}/ - alle Messwerte der letzten 5 Minuten für den Sensor mit der angegebenen API-ID (NICHT die chipID. API-ID kann auf der [Karte](https://maps.sensor.community) bei Klick auf den Sensor gefunden werden).
 
 ##### V2
 https://data.sensor.community/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors.  
