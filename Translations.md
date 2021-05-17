@@ -12,29 +12,29 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | Deutsch        | DE | ✅ | ✅ | ✅ | ✅ | ✅ |
 | English        | EN | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Français       | FR | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Bulgarian      | BG | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
-| 中文           | CN | ✅ | (✅) | ❌ | ❌ | ❌ |
-| Český          | CZ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Dansk          | DK | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Eesti keel     | EE | ✅ | (✅) | ❌ | ❌ | ❌ |
-| Español        | ES | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Ελληνικά       | GR | ✅ | (✅) | ❌ | ❌ | ❌ |
-| Italiano       | IT | ✅ | ✅ | ❌ | ❌ | ❌ |
-| 日本語          | JP | ✅ | (✅) | ❌ | ❌ | ❌ |
-| Lietuvių kalba | LT | ✅ | (✅) | ❌ | ❌ | ❌ |
-| Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Latviešu valoda | LV | ✅ | (✅) | ❌ | ❌ | ❌ |
-| Nederlands     | NL | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Български      | BG | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 中文           | CN | ✅ | (✅) | ❌ | ✅ | ❌ |
+| Český          | CZ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Dansk          | DK | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Español        | ES | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Eesti keel     | EE | ✅ | (✅) | ❌ | ✅ | ❌ |
+| Ελληνικά       | GR | ✅ | (✅) | ❌ | ✅ | ❌ |
 | Magyar         | HU | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Português      | PT | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Română         | RO | ✅ | (✅) | ❌ | ❌ | ❌ |
+| Italiano       | IT | ✅ | ✅ | ❌ | ✅ | ❌ |
+| 日本語          | JP | ✅ | (✅) | ❌ | ✅ | ❌ |
+| Lietuvių kalba | LT | ✅ | (✅) | ❌ | ✅ | ❌ |
+| Lëtzebuergesch | LU | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Latviešu valoda | LV | ✅ | (✅) | ❌ | ✅ | ❌ |
+| Nederlands     | NL | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Português      | PT | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Română         | RO | ✅ | (✅) | ❌ | ✅ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Slovenščina    | SI | ✅ | (✅) | ❌ | ❌ | ❌ |
+| Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Svenska        | SE | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Slovenščina    | SI | ✅ | (✅) | ❌ | ✅ | ❌ |
 | Slovenský      | SK | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Svenska        | SE | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Türkçe         | TR | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Український    | UA | ✅ | ✅ | ❌ | ❌ | ✅ |
 | | | | | | | |
-|                | 27 | 24 | 19 (27) | 6 | 7 | 6 |
+|                | 27 | 24 | 19 (27) | 6 | 22 | 6 |
