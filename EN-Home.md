@@ -18,6 +18,7 @@ To provide a cheap and easy [particulate matter](https://en.wikipedia.org/wiki/P
 * [APIs](EN-APIs)
 * [NodeMCU Pinouts v2, v3](EN-NodeMCU-Pinouts-v2,-v3)
 * [PCB designs](PCB-designs)
+* [Case designs](Case-designs)
 * [Data sheet, specifications](EN-Data-sheet,-specifications)
 * [Studies](EN-Studies)
 * [Similar projects](EN-Similar-projects)
