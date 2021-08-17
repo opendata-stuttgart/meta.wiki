@@ -59,9 +59,9 @@ X-Sensor: esp8266-12345678
 ```
 
 **Data
-```  
+```json
 {
-  "}, "software_version": ``your_version", 
+  "software_version": "your_version", 
   "sensordatavalues":[
     {"value_type":"P1","value":"66.04"},
     {"value_type":"P2","value":"53.32"}
@@ -78,7 +78,7 @@ X-Sensor: esp8266-12345678
 ```
 
 **Data  
-```
+```json
 {
    "software_version": "your_version", 
    "sensordatavalues":[
