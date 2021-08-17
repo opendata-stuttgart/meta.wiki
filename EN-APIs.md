@@ -80,7 +80,7 @@ X-Sensor: esp8266-12345678
 **Data  
 ```
 {
-  "}, "software_version": ``your_version", 
+   "software_version": "your_version", 
    "sensordatavalues":[
      {"value_type":"temperature","value":"22.30"},
      {"value_type":"humidity","value":"34.70"}
