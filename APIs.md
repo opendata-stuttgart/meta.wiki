@@ -88,7 +88,18 @@ BMP180: value_types: temperature, pressure; X-Pin: 3
 BME280: value_types: temperature, humidity, pressure; X-Pin: 11  
 PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1 
   
-Die Adresse des API-Endpunkts zum Abliefern der Daten ist https://api.sensor.community/v1/push-sensor-data/ (bzw. https://api-rrd.madavi.de/data.php fuer Madavi.de).
+Die Adresse des API-Endpunkts zum Abliefern der Daten ist https://api.sensor.community/v1/push-sensor-data/ (bzw. https://api-rrd.madavi.de/data.php fuer Madavi.de). Für Madavi.de wird ein Präfix benötigt, `BME_280` für BME280 Werte bzw. `SDS_`, siehe https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/airrohr-firmware.ino#L4423 
+Beispiel: 
+
+```  
+{
+  "software_version": "your_version", 
+  "sensordatavalues":[
+    {"value_type":"SDS_P1","value":"66.04"},
+    {"value_type":"SDS_P2","value":"53.32"}
+  ]
+}  
+```
 
 #### API Endpunkte für den Abruf von Daten
 ##### V1
