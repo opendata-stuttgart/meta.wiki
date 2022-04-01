@@ -22,7 +22,7 @@ CH340G Bridge Treiber
 
 * [Treiberseite des Herstellers (chinesisch)](http://www.wch.cn/download/CH341SER_ZIP.html)
 * [Treiber für Mac](http://www.wch.cn/download/CH341SER_MAC_ZIP.html) oder für Sierrra siehe [diese erfolgreich getesteten Instruktionen](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver)
-* [Treiber für Windows](http://www.arduined.eu/files/CH341SER.zip)
+* [Treiber für Windows](https://bit.ly/3J1uQ51)
 * [Treiber für Raspberry Pi](https://github.com/aperepel/raspberrypi-ch340-driver)
 
 Nach der Installation der Treiber Rechner neu starten.
