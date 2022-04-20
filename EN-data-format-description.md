@@ -18,6 +18,6 @@ The _value_types_ represent the following values:
 * signal: RSSI value in dBa (Received Signal Strength Indicator i.e. Wi-Fi strength)
 
 ## Notes on air pressure
-The barometric pressure value is as is and not converted to sea level. The values may deviate significantly from the information provided by the weather services. Depending on the temperature, installation altitude, and humidity, an individual correction factor must be calculated for the sensor. Further information on the subject: https://en.wikipedia.org/wiki/Atmospheric_pressure#Altitude_variation 
+The barometric pressure value delivered as-is and not converted to sea level. The values may deviate significantly from the information provided by the weather services. Depending on the temperature, installation altitude, and humidity, an individual correction factor must be calculated for the sensor. Further information on the subject: https://en.wikipedia.org/wiki/Atmospheric_pressure#Altitude_variation 
 
 
