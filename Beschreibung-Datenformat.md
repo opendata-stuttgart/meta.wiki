@@ -1,3 +1,5 @@
+Change language: [EN](EN-data-format-description)
+
 # +++ noch in Arbeit +++
 
 Der Feinstaubsensor liefert die gemessenen Daten im json-Format aus.
