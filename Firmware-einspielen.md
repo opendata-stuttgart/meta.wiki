@@ -13,12 +13,12 @@ Wenn man die Version der vorliegenden NodeMCU nicht kennt, kann man sie umdrehen
 [comment]: # "CP2102 und CH340G sind jeweils UART zu USB Transciever"
 
 ### Für CP2102 (NodeMCU v2)
-CP210x USB TO UART Bridge Treiber
+CP210x-USB-to-UART-Bridge-Treiber
 
-* [Treiber für Mac / Win](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
+* [Treiber für Mac / Win](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads)
 
 ### Für CH340G (NodeMCU v3)
-CH340G Bridge Treiber
+CH340G-Bridge-Treiber
 
 * [Treiberseite des Herstellers (chinesisch)](http://www.wch.cn/download/CH341SER_ZIP.html)
 * [Treiber für Mac](http://www.wch.cn/download/CH341SER_MAC_ZIP.html) oder für Sierrra siehe [diese erfolgreich getesteten Instruktionen](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver)
