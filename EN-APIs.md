@@ -36,7 +36,7 @@ An endpoint covering data in the last minute is updated every minute. While an e
     * `box={lat1,lon1,lat2,lon2}` : all sensors in a 'box' with the given coordinates e.g. [52.1,13.0,53.5,13.5](https://data.sensor.community/airrohr/v1/filter/box=52.1,13.0,53.5,13.5)
     * `country={country code}` : comma-separated list of country codes. Example [BE,DE,NL](https://data.sensor.community/airrohr/v1/filter/country=BE,DE,NL)  
   
-**Important: The client needs to send a user agent header. In the best case the user agent string should give us a chance to contact the source of i.e. excessive requests.**  
+**Important: The client needs to send a user agent header. In the best case the user agent string should give us a chance to contact the source of i.e. excessive requests. (since 2022/11/04)**  
   
 - `https://data.sensor.community/airrohr/v1/sensor/{apiID}/` - all measurements of the last 5 minutes for one sensor (NOT chipID. API-ID can be found by clicking on your sensor on the [Map](https://maps.sensor.community/)).
 
