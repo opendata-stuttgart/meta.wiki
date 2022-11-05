@@ -110,7 +110,9 @@ https://data.sensor.community/airrohr/v1/filter/{query} - alle Messwerte der let
 * type={sensor type} : komma-getrennte Liste von Sensortypen, z.B. SDS011,BME280
 * area={lat,lon,distance} : alle Sensoren in einem Radius e.g. 52.5200,13.4050,10 (Berlin) - Bitte nur nutzen wenn unbedingt nötig und 'box' nicht möglich!!!
 * box={lat1,lon1,lat2,lon2} : alle Sensoren in einem 'Rechteck' mit den angegebenen Koordinaten e.g. 52.1,13.0,53.5,13.5
-* country={country code} : komma-getrennte Liste von Länder-Codes, z.B. BE,DE,NL
+* country={country code} : komma-getrennte Liste von Länder-Codes, z.B. BE,DE,NL  
+  
+**Wichtig: Der Client muss bei Anfragen einen User-Agent mitschicken. Am besten einen solchen, der uns bei Problemen mit einzelnen User-Agents einen Kontakt zur Quelle der Anfragen ermöglicht.**  
 
 https://data.sensor.community/airrohr/v1/sensor/{apiID}/ - alle Messwerte der letzten 5 Minuten für den Sensor mit der angegebenen API-ID (NICHT die chipID. API-ID kann auf der [Karte](https://maps.sensor.community) bei Klick auf den Sensor gefunden werden).
 
