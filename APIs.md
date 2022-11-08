@@ -2,11 +2,11 @@ Change language: [EN](EN-APIs)
 
 nächste Seite: [Pinouts NodeMCU v2, v3](/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3)  
 
-### API Luftdaten.info (aka dusti.api)  
-Die API nimmt die Sensordaten entgegen und dient als Basis für die grafische Darstellung auf http://maps.luftdaten.info/ . Zudem werden die Daten der "öffentlichen" Sensoren einmal täglich (gegen 8:00 Uhr) als CSV exportiert und unter http://archive.luftdaten.info/ zur Verfügung gestellt.  
+### API Sensor.Community (aka dusti.api, ehemals Luftdaten.info)  
+Die API nimmt die Sensordaten entgegen und dient als Basis für die grafische Darstellung auf http://maps.sensor.community/ . Zudem werden die Daten der "öffentlichen" Sensoren einmal täglich (gegen 8:00 Uhr) als CSV exportiert und unter http://archive.sensor.community/ zur Verfügung gestellt.  
 
 ### API Madavi.de  
-Die API nimmt ebenfalls die Sensordaten entgegen und speichert diese in ein CSV-Dateien (jeweils eine Datei pro Sensor und Tag). Desweiteren werden die Daten in einer RoundRobin-Datenbank abgelegt und via RRDTools grafisch aufbereitet. Das Dateiarchiv kann unter https://www.madavi.de/sensor/csvfiles.php abgerufen werden, die grafische Darstellung unter https://www.madavi.de/sensor/graph.php .  
+Die API nimmt ebenfalls die Sensordaten entgegen und speichert diese in ein CSV-Dateien (jeweils eine Datei pro Sensor und Tag). Desweiteren werden die Daten in einer InfluxDB abgelegt und via Grafana grafisch aufbereitet. Das Dateiarchiv kann unter https://api-rrd.madavi.de/sensor/csvfiles.php abgerufen werden, die grafische Darstellung unter https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1 .  
 
 ### OpenSenseMap
 Opensensemap ist eine freie Plattform für offene Sensordaten. Webseite sowie API sind quelloffen.
@@ -42,7 +42,7 @@ https://www.influxdata.com/
 (Für HTTPS gelten die gleichen Einschränkungen wie für "An eigene API senden")
   
 ## Ausführlichere Beschreibung
-### API Sensor.Community (vormals Luftdaten.info)
+### API Sensor.Community (ehemals Luftdaten.info)
 Für die NodeMCU wird als ID die chipID genutzt. Für andere Systeme setzt sich X-Sensor aus einem Namen für das System (z.B. raspi für Raspberry) und einer eindeutigen ID zusammen (Raspberry: Serial in /proc/cpuinfo) zusammen.  
   
 Beispiel POST für SDS011:  
@@ -120,6 +120,6 @@ https://data.sensor.community/airrohr/v1/sensor/{apiID}/ - alle Messwerte der le
 https://data.sensor.community/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors.  
 https://data.sensor.community/static/v2/data.1h.json - average of all measurements per sensor of the last hour.  
 https://data.sensor.community/static/v2/data.24h.json - average of all measurements per sensor of the 24 hours.  
-https://api.luftdaten.info/static/v2/data.dust.min.json - same as data.json but dust sensors only.  
-https://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.  
+https://data.sensor.community/static/v2/data.dust.min.json - same as data.json but dust sensors only.  
+https://data.sensor.community/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.  
 
