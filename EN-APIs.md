@@ -8,15 +8,15 @@ We have some API endpoints to access the sensor data using GET requests and no c
 
 #### Domains
 
-### API airdata.info (aka dusti.api)  
+### API sensor.community (aka dusti.api, formerly known as Luftdaten.info)  
 The API accepts the sensor data and serves as a basis for the graphical representation on https://maps.sensor.community/ . In addition, the data from the "public" sensors is exported as CSV once a day (around 8:00 am) and made available at http://archive.sensor.community/.  
 
 ### API Madavi.de  
-The API also receives the sensor data and saves it in a CSV file (one file per sensor and day). Furthermore, the data is stored in a RoundRobin database and graphically processed via RRDTools. The file archive can be accessed at https://www.madavi.de/sensor/csvfiles.php, the graphical representation at https://www.madavi.de/sensor/graph.php .  
+The API also receives the sensor data and saves it in a CSV file (one file per sensor and day). Furthermore, the data is stored in an InfluxDB database and graphically processed via Grafana. The file archive can be accessed at https://api-rrd.madavi.de/csvfiles.php, the graphical representation at https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1 .  
 
 ### API sensor.comunity
 There are two domains where the same data is served.
-- https://api.luftdaten.info - This is optimized for receiving data. DON'T use this to request data.
+- https://api.sensor.community - This is optimized for receiving data. DON'T use this to request data.
 - https://data.sensor.community - This is faster and more reliable for serving data, so should be used for reporting cases. Where it is not supported for a certain endpoint, the previous domain must be used.
 
 #### Update frequency
@@ -45,8 +45,8 @@ An endpoint covering data in the last minute is updated every minute. While an e
 - https://data.sensor.community/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors.
 - https://data.sensor.community/static/v2/data.1h.json - average of all measurements per sensor of the last hour.  
 - https://data.sensor.community/static/v2/data.24h.json - average of all measurements per sensor of the 24 hours. 
-- https://api.luftdaten.info/static/v2/data.dust.min.json - same as data.json but dust sensors only .
-- https://api.luftdaten.info/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.
+- https://data.sensor.community/static/v2/data.dust.min.json - same as data.json but dust sensors only .
+- https://data.sensor.community/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only.
 
 ## More detailed description
 ### API sensor.commnunity
