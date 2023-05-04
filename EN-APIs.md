@@ -100,8 +100,7 @@ The address of the API endpoint for delivering the data is https://api.sensor.co
 #### 3rd party APIs
 ### OpenSenseMap
 Opensensemap is a free platform for open sensor data. The website and API are open source.
-In addition to numerous projects that supply data to this platform, the fine dust sensor can also transfer its data to this platform. 
-data to this platform. Users can display their values there and have them processed as a graph.
+In addition to numerous projects that supply data to this platform, the fine dust sensor can also transfer its data to this platform. Users can display their values there and have them processed as a graph.
 A "box" created there has its own ID, which must be entered on the configuration page of the fine dust sensor. 
 Then the API point must be activated in the configuration. 
 Detailed description of the API:
