@@ -2,3 +2,4 @@ Here is a list of different enclosure designs for sensor station AirRohr
 
 * [samsam's design from the forum](https://www.thingiverse.com/thing:4929197)
 * [jstrum's design from the forum](https://www.thingiverse.com/thing:3181167)
+* [LeJohn's design from the forum](https://www.printables.com/fr/model/583459-sensor-community-case)
