@@ -23,7 +23,7 @@ Wenn Sie für einen der Sensoren auf BetterPlace.de gespendet haben, nehmen Sie 
   * Kabelbinder zur Befestigung der Platinen miteinander und zum Fixieren der Kabel. 
   * Panzerband (Ducktape/Gaffertape) oder Heißklebepistole.
 
-## in Asien (AliExpres)
+## in Asien (AliExpress)
 
 Wenn Sie sich mit den Bauteilen auskennen und möglichst günstig bestellen möchten, können Sie dies über die Website von AliExpress tun. Bitte beachten Sie, dass bei Bestellungen über 26 Euro Zahlungen an den Zoll nötig sind. Folgend eine Teileliste mit entsprechenden Links:
   
