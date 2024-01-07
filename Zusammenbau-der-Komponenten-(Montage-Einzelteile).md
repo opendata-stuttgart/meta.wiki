@@ -4,7 +4,10 @@ Language: [EN](EN-Assembly-of-parts)
 |---|---|
 |[Zusammenbau der Komponenten (Schaltung)](Zusammenbau-der-Komponenten-(Schaltung))|[Sensor-Konfiguration](Konfiguration-der-Sensoren)  
   
-> **_AKTUELLE ANLEITUNG:_**  Die aktuelle Anleitung (mit BME280) ist unter [https://sensor.community/de/sensors/](https://sensor.community/de/sensors/) zu finden.
+> **_SENOR BME280 (AKTUELL):_**  Die aktuelle Anleitung ist unter [https://sensor.community/de/sensors/](https://sensor.community/de/sensors/) zu finden.
+
+  
+
 Diese Teile sollten vorhanden sein (hier mit DHT22):  
   
 ![Alle benötigten Teile](/opendata-stuttgart/meta/raw/master/images/zusammenbau/1_-_alle_Teile.jpg)  
