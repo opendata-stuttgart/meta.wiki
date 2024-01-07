@@ -25,6 +25,12 @@ SDS011 Pin 4 -> unused
 SDS011 Pin 5 -> VU (NodeMCU v3) / VIN (NodeMCU v1,v2)  
 SDS011 Pin 6 -> unused  
 SDS011 Pin 7 -> unused  
+
+### Anschluß des BME280
+BME280 VIN -> Stift 3V3 (3,3V)
+BME280 GND -> GND/G
+BME280 SDA -> PIN D3
+BME280 SCL -> Stift D4
   
 ### Anschluß des DHT22  
 Pins sind von LINKS nach RECHTS nummeriert, Vorderseite ist das "Gitter"  
