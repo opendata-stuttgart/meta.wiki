@@ -3,6 +3,9 @@
 |Previous page|Next page|
 |---|---|
 |[Assembly of components (circuit)](EN-Assembly-of-components-(circuit))|[Sensor configuration](EN-Sensor-configuration)
+> **_UPDDATE:_** Please take a look at [https://sensor.community/en/sensors/](https://sensor.community/en/sensors/) for up to date instructions. 
+
+  
 
 These components should be at hand (example with DHT22): 
   
