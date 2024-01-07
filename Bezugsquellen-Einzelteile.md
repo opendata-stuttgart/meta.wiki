@@ -29,7 +29,7 @@ Wenn Sie sich mit den Bauteilen auskennen und möglichst günstig bestellen möc
 
 Folgend eine Teileliste mit entsprechenden Links:
   
-###Liste mit Hardware die man braucht um loszulegen (mit AliExpress-Links)  
+**Liste mit Hardware die man braucht um loszulegen (mit AliExpress-Links)**
 
 * [**NodeMCU** (ESP8266, CPU/WLAN)](http://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=nodemcu+v3+esp8266+ch340&CatId=400103)
 Preis ca. 2,40 Euro (Stand 05.01.2018)
