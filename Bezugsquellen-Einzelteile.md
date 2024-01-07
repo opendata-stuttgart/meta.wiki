@@ -25,7 +25,9 @@ Wenn Sie für einen der Sensoren auf BetterPlace.de gespendet haben, nehmen Sie 
 
 ## in Asien (AliExpress)
 
-Wenn Sie sich mit den Bauteilen auskennen und möglichst günstig bestellen möchten, können Sie dies über die Website von AliExpress tun. Bitte beachten Sie, dass bei Bestellungen über 26 Euro Zahlungen an den Zoll nötig sind. Folgend eine Teileliste mit entsprechenden Links:
+Wenn Sie sich mit den Bauteilen auskennen und möglichst günstig bestellen möchten, können Sie dies über die Website von AliExpress tun. Bitte beachten Sie, dass bei Bestellungen ggf. Zahlungen an den Zoll nötig sind. AliExpress wendet für Privatpersonen das Verfahren "Import-One-Stop-Shop" an.
+
+  Folgend eine Teileliste mit entsprechenden Links:
   
 ###Liste mit Hardware die man braucht um loszulegen (mit AliExpress-Links)  
 
