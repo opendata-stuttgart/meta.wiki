@@ -19,7 +19,7 @@ _Before ordering with AliExpress, please inform yourself of how customs are hand
   
 * [**SDS011** (particulate matter sensor)](http://aliexpress.com/wholesale?SortType=price_asc&SearchText=sds011&CatId=523) US $17.00 (June 2018)
 
-* [**BME280** (temp3rature, humidity and pressure)](https://aliexpress.ru/item/32862421810.html) US $2.60 (June 2018)
+* [**BME280** (temperature, humidity and pressure)](https://aliexpress.ru/item/32862421810.html) US $2.60 (June 2018)
   
 * [**Dupont cable** (female-female, approx. 20cm)](https://aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html) US $0.90 (June 2018)
 
