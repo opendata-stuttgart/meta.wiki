@@ -4,7 +4,7 @@ Language: [EN](EN-Assembly-of-parts)
 |---|---|
 |[Zusammenbau der Komponenten (Schaltung)](Zusammenbau-der-Komponenten-(Schaltung))|[Sensor-Konfiguration](Konfiguration-der-Sensoren)  
   
-> **_SENOR BME280 (AKTUELL):_**  Die aktuelle Anleitung ist unter [https://sensor.community/de/sensors/](https://sensor.community/de/sensors/) zu finden.
+> **_SENSOR BME280 (AKTUELL):_**  Die aktuelle Anleitung ist unter [https://sensor.community/de/sensors/](https://sensor.community/de/sensors/) zu finden.
 
   
 
