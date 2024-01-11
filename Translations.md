@@ -28,6 +28,7 @@ Note for Sensor.Community: ⚠️ means DNMS guide is missing.
 | Nederlands     | NL | ✅ | ✅ | ❌ | ✅ | ❌ |
 | Polski         | PL | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Português      | PT | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Português      | BR | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Română         | RO | ✅ | (✅) | ❌ | ✅ | ❌ |
 | Srpski         | RS | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Русский        | RU | ✅ | ✅ | ✅ | ✅ | ✅ |
