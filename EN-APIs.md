@@ -95,7 +95,8 @@ BMP180: value_types: temperature, pressure; X-Pin: 3
 BME280: value_types: temperature, humidity, pressure; X-Pin: 11  
 PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1 
   
-The address of the API endpoint for delivering the data is https://api.sensor.community/v1/push-sensor-data/ (or https://api-rrd.madavi.de/data.php for Madavi.de).
+The address of the API endpoint for delivering the data is https://api.sensor.community/v1/push-sensor-data/ (or https://api-rrd.madavi.de/data.php for Madavi.de).  
+**Don't send a timstamp with the data. This should be set by the server.**  
 
 #### 3rd party APIs
 ### OpenSenseMap
